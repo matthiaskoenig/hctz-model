@@ -9,6 +9,7 @@ Physiologically based pharmacokinetic/pharmacodynamic (PBPK/PD) model of the diu
 - `fitting/`: the fit problems of the pharmacokinetics (`PK`) and the pharmacodynamics (`PD`), the report, the identifiability analysis and the PEtab export of a fit.
 - `sensitivity/`: the sensitivity analysis of the pharmacokinetic and pharmacodynamic parameters.
 - `thesis/`: the supplementary figures of the thesis.
+- `pipeline.py`: the pipeline of the complete analysis from the adopted fits (`run_pipeline`): the experiments, their bands, the sensitivity, the credibility, the visual predictive check, the refits and the check of the factory, timed and logged.
 - `data/`: the data of the studies, a subset of the PK-DB studies (`data/collect_data.py`).
 
 ## Commands
@@ -21,18 +22,25 @@ run_simulation pkdb_models.models.hctz --action simulate --experiments all
 run_simulation pkdb_models.models.hctz --action simulate --experiments all --uncertainty
 
 # fits, adoption of a fit, reports of stored parameters, identifiability, PEtab
-run_fit pkdb_models.models.hctz --subset=PK --runs=10 --cores=10
+run_fit pkdb_models.models.hctz --subset=PK --runs=48 --seed=1234 --cores=12
 run_fit pkdb_models.models.hctz --adopt PK_<fit id>
 run_report pkdb_models.models.hctz --subset=PK results/fit/PK_<fit id>/parameters.json
 run_identifiability pkdb_models.models.hctz --subset=PK results/fit/PK_<fit id>/parameters.json
 python -m pkdb_models.models.hctz.fitting.petab_problem --subset=PK
 
-# sensitivity analysis (local by default) and the supplementary figures
-python -m pkdb_models.models.hctz.sensitivity.sensitivity_analysis
+# sensitivity analyses (sampling and chaos by default) and the supplementary figures
+run_sensitivity pkdb_models.models.hctz
 python -m pkdb_models.models.hctz.thesis.supplementary_figures
+
+# the complete analysis from the adopted fits, timed and logged (pipeline.py)
+run_pipeline pkdb_models.models.hctz --list
+run_pipeline pkdb_models.models.hctz
 ```
 
-The results are written into `results/` of the model.
+The results are written into `results/` of the model, a run of the pipeline
+into `results/pipeline/<time>/` (the log of every step, `timings.tsv` with the
+time, the CPU time and the peak memory of every step, and `pipeline.json` with
+the versions and the machine).
 
 ## Adopted fits and uncertainty
 

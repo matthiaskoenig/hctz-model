@@ -154,10 +154,11 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +182,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -267,11 +266,702 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">Fig1___Tab2</span>
       <span class="exp">
-<a href="Howes1991_Fig1___Tab2.svg">svg</a>      </span>
+<a href="Howes1991_Fig1___Tab2.svg">svg</a><a href="Howes1991_Fig1___Tab2.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Howes1991_Fig1___Tab2.svg" alt="Fig1___Tab2">
-    </figure>
+    <figure data-figure="Fig1___Tab2">
+<svg width="1008" height="360" viewBox="0 0 1008 360" class="sbmlsim-figure" role="img" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>Howes1991 Fig1 &amp; Tab2</title><defs><clipPath id="sbmlsim-0700f8b7d1f0-p0-clip-0"><rect x="59.47" y="0" width="400.01" height="243"/></clipPath><rect id="sbmlsim-0700f8b7d1f0-p0-marker-0" x="-3" y="-3" width="6" height="6" fill="#000000" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-0700f8b7d1f0-p0-marker-1" x="-3" y="-3" width="6" height="6" fill="#1f77b4" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-0700f8b7d1f0-p0-marker-2" x="-3" y="-3" width="6" height="6" fill="#ff7f0e" stroke="#000000" stroke-width="1"/><clipPath id="sbmlsim-0700f8b7d1f0-p1-clip-0"><rect x="55.15" y="0" width="400.01" height="243"/></clipPath><rect id="sbmlsim-0700f8b7d1f0-p1-marker-0" x="-3" y="-3" width="6" height="6" fill="#000000" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-0700f8b7d1f0-p1-marker-1" x="-3" y="-3" width="6" height="6" fill="#1f77b4" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-0700f8b7d1f0-p1-marker-2" x="-3" y="-3" width="6" height="6" fill="#ff7f0e" stroke="#000000" stroke-width="1"/></defs><g class="charton-background"><rect x="0" y="0" width="1008" height="360" fill="#ffffff"/></g><g class="sbmlsim-figure-title"><text x="527.48" y="25" font-size="25" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1b1f24">Howes1991 Fig1 &amp; Tab2</text></g><svg class="sbmlsim-plot" data-plot="p0" x="8" y="58" width="472" height="294" overflow="visible"><g class="charton-plot" clip-path="url(#sbmlsim-0700f8b7d1f0-p0-clip-0)"><g class="sbmlsim-element sbmlsim-curve" data-element="e0" data-legend="Sim"><g class="charton-mark charton-mark-path"><path d="M77.66 231.95L77.77 231.94L77.85 231.88L77.97 231.48L78.23 228.98L78.48 223.8L78.75 215.57L79.23 196.09L80.93 115.76L81.58 91.7L82.26 71.86L82.94 57.27L83.33 51.03L83.69 46.55L84.04 43.14L84.45 40.44L84.86 38.86L85.06 38.45L85.17 38.34L85.32 38.27L85.42 38.29L85.57 38.42L85.83 38.89L86.14 39.81L86.44 41.08L87.06 44.55L87.74 49.59L88.89 59.74L91.81 88.53L93.32 102.49L94.94 116.05L96.67 128.76L98.41 139.73L100.14 149.21L101.01 153.45L102.05 158.17L103.09 162.51L104.13 166.51L105.34 170.8L106.73 175.25L108.04 179.04L109.6 183.14L111.17 186.82L112.73 190.11L114.3 193.08L115.87 195.74L117.69 198.5L119.54 200.97L121.51 203.31L123.49 205.36L125.47 207.16L126.66 208.13L127.85 209.03L130.22 210.65L132.59 212.04L133.78 212.66L135.36 213.43L136.55 213.95L138.33 214.68L141.3 215.74L143.08 216.3L144.86 216.81L148.42 217.71L152.58 218.59L157.33 219.44L162.08 220.17L169.2 221.12L177.51 222.09L188.2 223.23L200.41 224.44L211.13 225.43L221.85 226.33L232.57 227.15L242.4 227.82L250.44 228.3L258.48 228.74L266.53 229.12L275.47 229.49L284.88 229.82L294.29 230.11L303.7 230.35L314.45 230.58L337.3 230.94L364.9 231.22L399.39 231.45L441.3 231.61" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e1" data-legend="25 mg HCTZ alone (n=12)"><g class="charton-mark charton-mark-path"><path d="M79.47 183.87L81.29 83.75L83.11 21.52L84.93 21.52L88.57 40.19L92.2 76.96L99.47 137.49L106.75 169.73L121.29 198.01L164.93 218.94" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.7 1.6" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-0700f8b7d1f0-p0-marker-0" x="79.47" y="183.87"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-0" x="81.29" y="83.75"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-0" x="83.11" y="21.52"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-0" x="84.93" y="21.52"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-0" x="88.57" y="40.19"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-0" x="92.2" y="76.96"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-0" x="99.47" y="137.49"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-0" x="106.75" y="169.73"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-0" x="121.29" y="198.01"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-0" x="164.93" y="218.94"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e2" data-legend="25 mg HCTZ + 10mg ENA separate (n=12)"><g class="charton-mark charton-mark-path"><path d="M79.47 173.69L81.29 91.1L83.11 11.05L84.93 16.43L88.57 40.19L92.2 84.88L99.47 145.97L106.75 179.35L121.29 201.97L164.93 223.47" fill="none" stroke="#1f77b4" stroke-width="1" stroke-dasharray="3.7 1.6" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-0700f8b7d1f0-p0-marker-1" x="79.47" y="173.69"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-1" x="81.29" y="91.1"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-1" x="83.11" y="11.05"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-1" x="84.93" y="16.43"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-1" x="88.57" y="40.19"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-1" x="92.2" y="84.88"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-1" x="99.47" y="145.97"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-1" x="106.75" y="179.35"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-1" x="121.29" y="201.97"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-1" x="164.93" y="223.47"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e3" data-legend="25 mg HCTZ + 10mg ENA combi (n=12)"><g class="charton-mark charton-mark-path"><path d="M79.47 150.5L81.29 67.34L83.11 13.04L84.93 30.57L88.57 56.59L92.2 80.35L99.47 149.37L106.75 179.35L121.29 201.97L164.93 221.77" fill="none" stroke="#ff7f0e" stroke-width="1" stroke-dasharray="3.7 1.6" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-0700f8b7d1f0-p0-marker-2" x="79.47" y="150.5"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-2" x="81.29" y="67.34"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-2" x="83.11" y="13.04"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-2" x="84.93" y="30.57"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-2" x="88.57" y="56.59"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-2" x="92.2" y="80.35"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-2" x="99.47" y="149.37"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-2" x="106.75" y="179.35"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-2" x="121.29" y="201.97"/><use href="#sbmlsim-0700f8b7d1f0-p0-marker-2" x="164.93" y="221.77"/></g></g></g><g class="charton-axis charton-axis-x" data-axis="x"><g class="charton-axis-line"><path d="M59.47 243L459.48 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M77.66 243L77.66 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M150.38 243L150.38 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M223.11 243L223.11 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M295.84 243L295.84 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M368.57 243L368.57 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M441.3 243L441.3 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="77.66" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">0</text><text x="150.38" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">20</text><text x="223.11" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">40</text><text x="295.84" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">60</text><text x="368.57" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">80</text><text x="441.3" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">100</text></g><g class="charton-axis-title"><text x="259.48" y="276" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="hanging">time [h]</text></g></g><g class="charton-axis charton-axis-y" data-axis="y"><g class="charton-axis-line"><path d="M59.47 0L59.47 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M59.47 231.95L54.47 231.95" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M59.47 189.33L54.47 189.33" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M59.47 146.7L54.47 146.7" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M59.47 104.07L54.47 104.07" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M59.47 61.45L54.47 61.45" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M59.47 18.82L54.47 18.82" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="51.47" y="231.95" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">0</text><text x="51.47" y="189.33" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">0.1</text><text x="51.47" y="146.7" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">0.2</text><text x="51.47" y="104.07" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">0.3</text><text x="51.47" y="61.45" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">0.4</text><text x="51.47" y="18.82" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">0.5</text></g><g class="charton-axis-title"><text x="9" y="121.5" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 9 121.5)">HCTZ [μM]</text></g></g></svg><svg class="sbmlsim-plot" data-plot="p1" x="532.33" y="58" width="468" height="294" overflow="visible"><g class="charton-plot" clip-path="url(#sbmlsim-0700f8b7d1f0-p1-clip-0)"><g class="sbmlsim-element sbmlsim-curve" data-element="e4" data-legend="Sim"><g class="charton-mark charton-mark-path"><path d="M73.33 231.95L74.02 231.92L74.26 231.85L74.47 231.74L74.9 231.35L75.33 230.67L75.76 229.69L76.2 228.38L76.68 226.64L77.15 224.61L77.9 220.92L78.78 216.01L82.66 192.23L84.72 180.44L85.8 174.86L86.91 169.47L88.07 164.32L89.23 159.58L90.27 155.64L91.42 151.59L92.58 147.86L93.74 144.4L94.95 141.04L96.16 137.93L97.38 135.05L98.77 132L100.5 128.51L102.23 125.35L103.97 122.46L106.06 119.32L108.15 116.48L110.24 113.92L112.59 111.31L114.82 109.06L117.19 106.88L119.96 104.58L122.73 102.49L125.5 100.58L128.67 98.57L132.23 96.51L135.79 94.61L139.35 92.85L141.73 91.74L144.7 90.42L150.04 88.18L155.97 85.88L161.91 83.75L168.44 81.56L174.97 79.54L181.5 77.65L188.04 75.91L194.3 74.36L201.45 72.74L207.7 71.44L214.85 70.08L222 68.86L229.14 67.76L236.29 66.77L244.33 65.78L251.48 65L259.52 64.22L267.56 63.53L276.52 62.87L285.93 62.26L295.34 61.73L304.75 61.27L315.51 60.82L327.6 60.38L339.7 60.01L353.15 59.66L366.66 59.35L382.89 59.04L399.12 58.78L417.38 58.53L436.97 58.31" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e5" data-legend="25 mg HCTZ alone ± SD (n=12)"><g class="charton-mark charton-mark-path"><path d="M422.43 60.83L422.43 11.05" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-0700f8b7d1f0-p1-marker-0" x="422.43" y="35.94"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e6" data-legend="25 mg HCTZ + 10mg ENA separate ± SD (n=12)"><g class="charton-mark charton-mark-path"><path d="M422.43 97.13L422.43 39.05" fill="none" stroke="#1f77b4" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-0700f8b7d1f0-p1-marker-1" x="422.43" y="68.09"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e7" data-legend="25 mg HCTZ + 10mg ENA combi ± SD (n=12)"><g class="charton-mark charton-mark-path"><path d="M422.43 90.9L422.43 16.23" fill="none" stroke="#ff7f0e" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-0700f8b7d1f0-p1-marker-2" x="422.43" y="53.57"/></g></g></g><g class="charton-axis charton-axis-x" data-axis="x"><g class="charton-axis-line"><path d="M55.15 243L455.16 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M73.33 243L73.33 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M146.06 243L146.06 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M218.79 243L218.79 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M291.52 243L291.52 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M364.25 243L364.25 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M436.97 243L436.97 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="73.33" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">0</text><text x="146.06" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">20</text><text x="218.79" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">40</text><text x="291.52" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">60</text><text x="364.25" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">80</text><text x="436.97" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">100</text></g><g class="charton-axis-title"><text x="255.15" y="276" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="hanging">time [h]</text></g></g><g class="charton-axis charton-axis-y" data-axis="y"><g class="charton-axis-line"><path d="M55.15 0L55.15 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M55.15 231.95L50.15 231.95" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M55.15 170.2L50.15 170.2" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M55.15 108.45L50.15 108.45" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M55.15 46.7L50.15 46.7" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="47.15" y="231.95" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">0</text><text x="47.15" y="170.2" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">20</text><text x="47.15" y="108.45" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">40</text><text x="47.15" y="46.7" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">60</text></g><g class="charton-axis-title"><text x="9" y="121.5" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 9 121.5)">HCTZ urine [μmol]</text></g></g></svg><g class="sbmlsim-legend" data-plot="p0"><rect class="sbmlsim-legend-frame" x="221.75" y="64" width="239.73" height="76" rx="2" fill="#ffffff" fill-opacity="0.85" stroke="#e3e6ea" stroke-width="1"/><g class="sbmlsim-legend-entry" data-legend="Sim"><g class="sbmlsim-legend-swatch" transform="translate(227.75 78)"><path d="M0 0L24 0" fill="none" stroke="#000000" stroke-width="2"/></g><text class="sbmlsim-legend-label" x="257.75" y="78" font-size="10" fill="#1b1f24" dominant-baseline="central">Sim</text></g><g class="sbmlsim-legend-entry" data-legend="25 mg HCTZ alone (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(227.75 94)"><path d="M0 0L24 0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.7 1.6"/><rect x="9" y="-3" width="6" height="6" fill="#000000" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="257.75" y="94" font-size="10" fill="#1b1f24" dominant-baseline="central">25 mg HCTZ alone (n=12)</text></g><g class="sbmlsim-legend-entry" data-legend="25 mg HCTZ + 10mg ENA separate (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(227.75 110)"><path d="M0 0L24 0" fill="none" stroke="#1f77b4" stroke-width="1" stroke-dasharray="3.7 1.6"/><rect x="9" y="-3" width="6" height="6" fill="#1f77b4" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="257.75" y="110" font-size="10" fill="#1b1f24" dominant-baseline="central">25 mg HCTZ + 10mg ENA separate (n=12)</text></g><g class="sbmlsim-legend-entry" data-legend="25 mg HCTZ + 10mg ENA combi (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(227.75 126)"><path d="M0 0L24 0" fill="none" stroke="#ff7f0e" stroke-width="1" stroke-dasharray="3.7 1.6"/><rect x="9" y="-3" width="6" height="6" fill="#ff7f0e" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="257.75" y="126" font-size="10" fill="#1b1f24" dominant-baseline="central">25 mg HCTZ + 10mg ENA combi (n=12)</text></g></g><g class="sbmlsim-legend" data-plot="p1"><rect class="sbmlsim-legend-frame" x="715.88" y="219" width="265.61" height="76" rx="2" fill="#ffffff" fill-opacity="0.85" stroke="#e3e6ea" stroke-width="1"/><g class="sbmlsim-legend-entry" data-legend="Sim"><g class="sbmlsim-legend-swatch" transform="translate(721.88 233)"><path d="M0 0L24 0" fill="none" stroke="#000000" stroke-width="2"/></g><text class="sbmlsim-legend-label" x="751.88" y="233" font-size="10" fill="#1b1f24" dominant-baseline="central">Sim</text></g><g class="sbmlsim-legend-entry" data-legend="25 mg HCTZ alone ± SD (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(721.88 249)"><path d="M12 -5.5L12 5.5" fill="none" stroke="#000000" stroke-width="1"/><rect x="9" y="-3" width="6" height="6" fill="#000000" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="751.88" y="249" font-size="10" fill="#1b1f24" dominant-baseline="central">25 mg HCTZ alone ± SD (n=12)</text></g><g class="sbmlsim-legend-entry" data-legend="25 mg HCTZ + 10mg ENA separate ± SD (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(721.88 265)"><path d="M12 -5.5L12 5.5" fill="none" stroke="#1f77b4" stroke-width="1"/><rect x="9" y="-3" width="6" height="6" fill="#1f77b4" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="751.88" y="265" font-size="10" fill="#1b1f24" dominant-baseline="central">25 mg HCTZ + 10mg ENA separate ± SD (n=12)</text></g><g class="sbmlsim-legend-entry" data-legend="25 mg HCTZ + 10mg ENA combi ± SD (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(721.88 281)"><path d="M12 -5.5L12 5.5" fill="none" stroke="#ff7f0e" stroke-width="1"/><rect x="9" y="-3" width="6" height="6" fill="#ff7f0e" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="751.88" y="281" font-size="10" fill="#1b1f24" dominant-baseline="central">25 mg HCTZ + 10mg ENA combi ± SD (n=12)</text></g></g></svg>
+  <script type="application/json" data-figure-spec="Fig1___Tab2">{
+  "contract": "figure/1",
+  "width": 1008.0,
+  "height": 360.0,
+  "title": "Howes1991 Fig1 & Tab2",
+  "fonts": {
+    "title": 25.0,
+    "label": 18.0,
+    "tick": 15.0,
+    "tick_y": 15.0,
+    "legend": 10.0,
+    "title_weight": "bold",
+    "label_weight": "bold"
+  },
+  "grid": {
+    "rows": 1,
+    "columns": 2,
+    "wspace": 0.3,
+    "hspace": 0.3
+  },
+  "legend": {
+    "scope": "plot",
+    "position": "inside"
+  },
+  "plots": [
+    {
+      "id": "p0",
+      "row": 0,
+      "column": 0,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time",
+        "unit": "h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "HCTZ",
+        "unit": "\u03bcM",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e0",
+          "kind": "curve",
+          "label": "Sim",
+          "legend": "Sim",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            0.03146911111831955,
+            0.051973535323266665,
+            0.08608202581539685,
+            0.15646781660042364,
+            0.22685360738545027,
+            0.30137973880489044,
+            0.4318212580694517,
+            0.901140973887429,
+            1.0786324681462278,
+            1.265465619997597,
+            1.4522987718489666,
+            1.55975418862697,
+            1.6580260745932005,
+            1.756297960559431,
+            1.8686086873779804,
+            1.9809194141965296,
+            2.0370747776058042,
+            2.0651524593104416,
+            2.1072689818673975,
+            2.1353466635720353,
+            2.1774631861289917,
+            2.2476573903905863,
+            2.3319174588631215,
+            2.4161775273356563,
+            2.5846976642807262,
+            2.77428281834393,
+            3.090258075115936,
+            3.8934879381941068,
+            4.306817897973298,
+            4.751942470043201,
+            5.228861654403812,
+            5.705856956589838,
+            6.182871288232218,
+            6.421378454053408,
+            6.707587053038836,
+            6.9937956520242635,
+            7.280004251009691,
+            7.613914283159358,
+            7.995525748473261,
+            8.354363360948014,
+            8.784968495917722,
+            9.215573630887432,
+            9.646178765857142,
+            10.076783900826852,
+            10.507389035796562,
+            11.009761693261224,
+            11.516809174326482,
+            12.060909122539366,
+            12.605009070752251,
+            13.149109018965135,
+            13.475568987892865,
+            13.802028956820594,
+            14.454948894676056,
+            15.107868832531517,
+            15.434328801459246,
+            15.869640855807832,
+            16.19613292051384,
+            16.68587101757285,
+            17.50210117933787,
+            17.991839276396885,
+            18.481577373455895,
+            19.46105356757392,
+            20.60377579404495,
+            21.90974405286898,
+            23.21571231169301,
+            25.17466469992906,
+            27.460109152871116,
+            30.39853773522519,
+            33.75600859132907,
+            36.704523813253005,
+            39.65303903517694,
+            42.60155425710087,
+            45.30435987719782,
+            47.51574629364077,
+            49.72713271008372,
+            51.93851912652667,
+            54.39781836356179,
+            56.98548044842334,
+            59.57314253328489,
+            62.160804618146436,
+            65.11813271513105,
+            71.40245492122332,
+            78.990704406929,
+            88.47439972676946,
+            100.0
+          ],
+          "y": [
+            0.0,
+            2.3608413664086988e-05,
+            0.00018585601440298372,
+            0.0011109441398299267,
+            0.006976648490286529,
+            0.019119264337081356,
+            0.03844734604695355,
+            0.084129447732518,
+            0.27259719792442016,
+            0.3290263153474389,
+            0.37558341537770595,
+            0.40978848322952327,
+            0.4244335210754866,
+            0.4349415761417784,
+            0.44293664831703383,
+            0.449291236986813,
+            0.452992359201576,
+            0.45394587754962584,
+            0.4542148293531084,
+            0.45437127188286675,
+            0.45431738108835723,
+            0.45401011923458956,
+            0.45292934291852327,
+            0.45077141208080984,
+            0.4477731234554565,
+            0.4396422476424867,
+            0.4278195620407957,
+            0.4040075637861412,
+            0.3364686412596267,
+            0.3037119793244954,
+            0.27191460241326093,
+            0.2420946514943145,
+            0.21634310813874202,
+            0.19412088205770528,
+            0.18415832623291709,
+            0.17309524218818215,
+            0.16291224839391066,
+            0.15352193602802247,
+            0.14346678247686837,
+            0.1330348692942781,
+            0.12414309311351937,
+            0.11451292582884451,
+            0.10588845660135493,
+            0.09815343961610544,
+            0.09120821982529109,
+            0.08496635211080283,
+            0.07847264622229909,
+            0.07267831148088186,
+            0.06720318292815154,
+            0.062398536133324835,
+            0.058176863344418524,
+            0.05589160759386351,
+            0.05377395321490722,
+            0.04998843066708218,
+            0.04672445629339979,
+            0.045262139608617045,
+            0.0434677840235436,
+            0.042228091761228465,
+            0.04052141372519252,
+            0.038030571342108556,
+            0.03671704819048212,
+            0.03551903128233911,
+            0.03341401298393674,
+            0.03134607206498199,
+            0.02935611079520411,
+            0.02764617039270221,
+            0.025422371300366918,
+            0.02313600056747147,
+            0.020459504957103598,
+            0.017624674204757378,
+            0.015311613813956662,
+            0.013184291310170303,
+            0.01126610948150353,
+            0.009703522247654126,
+            0.008565720183658934,
+            0.007551198620551061,
+            0.006653815239087367,
+            0.005783401192836138,
+            0.004998739974822684,
+            0.00433279067458752,
+            0.00376960890983602,
+            0.0032325514037772497,
+            0.0023826810239782423,
+            0.001713617864092159,
+            0.0011901489105211804,
+            0.0007974957719750223
+          ]
+        },
+        {
+          "id": "e1",
+          "kind": "curve",
+          "label": "25 mg HCTZ alone (n=12)",
+          "legend": "25 mg HCTZ alone (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            3.0,
+            4.0,
+            6.0,
+            8.0,
+            12.0,
+            24.0
+          ],
+          "y": [
+            0.11279894831568762,
+            0.3476861701024724,
+            0.49366127968747747,
+            0.49366127968747747,
+            0.44986874681197525,
+            0.36361072751174345,
+            0.22161675727905686,
+            0.14597510958500776,
+            0.0796227870463675,
+            0.030522068367774383
+          ]
+        },
+        {
+          "id": "e2",
+          "kind": "curve",
+          "label": "25 mg HCTZ + 10mg ENA separate (n=12)",
+          "legend": "25 mg HCTZ + 10mg ENA separate (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            3.0,
+            4.0,
+            6.0,
+            8.0,
+            12.0,
+            24.0
+          ],
+          "y": [
+            0.13668578442959795,
+            0.33043456624242634,
+            0.5182398387638564,
+            0.5056046977444341,
+            0.44986874681197525,
+            0.3450320772009272,
+            0.20171106051746496,
+            0.12341531992187003,
+            0.07033346189095804,
+            0.019905696761591943
+          ]
+        },
+        {
+          "id": "e3",
+          "kind": "curve",
+          "label": "25 mg HCTZ + 10mg ENA combi (n=12)",
+          "legend": "25 mg HCTZ + 10mg ENA combi (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#ff7f0e",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#ff7f0e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            3.0,
+            4.0,
+            6.0,
+            8.0,
+            12.0,
+            24.0
+          ],
+          "y": [
+            0.19109468891128287,
+            0.3861705171748809,
+            0.5135669764490698,
+            0.4724285364751127,
+            0.4113843997395668,
+            0.35564844880710794,
+            0.1937487818128284,
+            0.12341531992187003,
+            0.07033346189095804,
+            0.02388683611391025
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1",
+      "row": 0,
+      "column": 1,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time",
+        "unit": "h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "HCTZ urine",
+        "unit": "\u03bcmol",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e4",
+          "kind": "curve",
+          "label": "Sim",
+          "legend": "Sim",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            0.1895905416757303,
+            0.2558359918263436,
+            0.31380076070813057,
+            0.4318212580694517,
+            0.54985135048333,
+            0.6678814428972083,
+            0.7890410827766087,
+            0.9198242890725656,
+            1.0506074953685225,
+            1.2561239624050287,
+            1.499007059811809,
+            2.5636326471625925,
+            3.132388109352204,
+            3.427298349006076,
+            3.734514876740572,
+            4.052460999647641,
+            4.370407122554712,
+            4.656558633171079,
+            4.974504756078153,
+            5.2924508789852265,
+            5.610454090261362,
+            5.944364122411028,
+            6.278274154560694,
+            6.612184186710359,
+            6.9937956520242635,
+            7.470809983666643,
+            7.947824315309023,
+            8.426130883442966,
+            9.000271063402577,
+            9.57441124336219,
+            10.148551423321804,
+            10.794459125776369,
+            11.407989184683906,
+            12.060909122539366,
+            12.822649050037404,
+            13.584388977535442,
+            14.34612890503348,
+            15.216688822174094,
+            16.19613292051384,
+            17.175609114631865,
+            18.15508530874989,
+            18.808069438161905,
+            19.624299599926925,
+            21.09351389110396,
+            22.725974214634,
+            24.35843453816404,
+            26.154140894047085,
+            27.94984724993013,
+            29.74555360581317,
+            31.544622174886157,
+            33.264589387675095,
+            35.230266202291034,
+            36.95023341508,
+            38.91591022969595,
+            40.881587044311914,
+            42.84726385892787,
+            44.81294067354383,
+            47.02432708998678,
+            48.99000390460274,
+            51.201390321045686,
+            53.412776737488635,
+            55.8764824120541,
+            58.46414449691565,
+            61.0518065817772,
+            63.63946866663875,
+            66.59679676362337,
+            69.92379087273103,
+            73.25078498183868,
+            76.94744510306938,
+            80.66429769866555,
+            85.12721314329636,
+            89.59012858792717,
+            94.61090846313682,
+            100.0
+          ],
+          "y": [
+            0.0,
+            0.011083328000579252,
+            0.03326529410167716,
+            0.06809942422075366,
+            0.19677616361625289,
+            0.4164355437556082,
+            0.7335298426645996,
+            1.1584434776240313,
+            1.72147431151451,
+            2.379995765923201,
+            3.572816981511471,
+            5.1656607416096865,
+            12.865707408154927,
+            16.685080519969535,
+            18.490343064685806,
+            20.23707485054563,
+            21.90511559315882,
+            23.439738611273174,
+            24.715789382493117,
+            26.027307977294495,
+            27.23760659067312,
+            28.357123375125934,
+            29.444759994655985,
+            30.451620775284233,
+            31.38591448595568,
+            32.3739425951074,
+            33.502690968950176,
+            34.52744030876628,
+            35.463409590465105,
+            36.481168705808294,
+            37.398647320987564,
+            38.229440683524174,
+            39.07481839192668,
+            39.80252416751262,
+            40.50797040501279,
+            41.254576642869225,
+            41.931911939416885,
+            42.55129686462527,
+            43.20005783148195,
+            43.86785565068651,
+            44.48196159201224,
+            45.052096604474485,
+            45.41154118735936,
+            45.840783685746544,
+            46.56539643178454,
+            47.31012725486527,
+            48.0016817965175,
+            48.70902119326461,
+            49.36578084142693,
+            49.975391879633385,
+            50.54117950360822,
+            51.041686846548565,
+            51.5672527715659,
+            51.988202530984324,
+            52.42703775966708,
+            52.82340445297058,
+            53.1802078452014,
+            53.50048674519974,
+            53.820994234868,
+            54.07390265402777,
+            54.326285684543095,
+            54.548492360480815,
+            54.765042624085105,
+            54.96218978119704,
+            55.132954544817125,
+            55.28143451937906,
+            55.42829071612616,
+            55.569509120007645,
+            55.69006489139449,
+            55.80448553210355,
+            55.9027927141233,
+            56.00306432826823,
+            56.08775107343054,
+            56.16808737109804,
+            56.240115556714095
+          ]
+        },
+        {
+          "id": "e5",
+          "kind": "curve",
+          "label": "25 mg HCTZ alone \u00b1 SD (n=12)",
+          "legend": "25 mg HCTZ alone \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            96.0
+          ],
+          "y": [
+            63.486731609002355
+          ],
+          "yerr": [
+            8.061807188444742
+          ]
+        },
+        {
+          "id": "e6",
+          "kind": "curve",
+          "label": "25 mg HCTZ + 10mg ENA separate \u00b1 SD (n=12)",
+          "legend": "25 mg HCTZ + 10mg ENA separate \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            96.0
+          ],
+          "y": [
+            53.07356399059456
+          ],
+          "yerr": [
+            9.4054417198522
+          ]
+        },
+        {
+          "id": "e7",
+          "kind": "curve",
+          "label": "25 mg HCTZ + 10mg ENA combi \u00b1 SD (n=12)",
+          "legend": "25 mg HCTZ + 10mg ENA combi \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#ff7f0e",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#ff7f0e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            96.0
+          ],
+          "y": [
+            57.77628485052065
+          ],
+          "yerr": [
+            12.092710782667114
+          ]
+        }
+      ]
+    }
+  ]
+}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -501,8 +1191,8 @@ if __name__ == &#34;__main__&#34;:
 <footer>
 <a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/hctz/experiments/studies/howes1991.py" title="../../../src/pkdb_models/models/hctz/experiments/studies/howes1991.py">howes1991.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -616,14 +1306,31 @@ if __name__ == &#34;__main__&#34;:
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

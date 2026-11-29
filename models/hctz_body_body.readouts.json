@@ -376,49 +376,11 @@
   },
   "la": {
    "label": "large intestine",
-   "readouts": [
-    {
-     "id": "[LA__Cpl_hctz]",
-     "label": "hydrochlorothiazide, large intestine plasma",
-     "unit": "mmole/liter",
-     "kind": "concentration"
-    },
-    {
-     "id": "[LA__Cti_hctz]",
-     "label": "hydrochlorothiazide, large intestine tissue",
-     "unit": "mmole/liter",
-     "kind": "concentration"
-    },
-    {
-     "id": "LA__Cu_ti_hctz",
-     "label": "hydrochlorothiazide, large intestine tissue unbound",
-     "unit": "mmole/liter",
-     "kind": "concentration"
-    }
-   ]
+   "readouts": []
   },
   "la/sub:hctz": {
    "label": "hydrochlorothiazide, large intestine",
-   "readouts": [
-    {
-     "id": "[LA__Cpl_hctz]",
-     "label": "hydrochlorothiazide, large intestine plasma",
-     "unit": "mmole/liter",
-     "kind": "concentration"
-    },
-    {
-     "id": "[LA__Cti_hctz]",
-     "label": "hydrochlorothiazide, large intestine tissue",
-     "unit": "mmole/liter",
-     "kind": "concentration"
-    },
-    {
-     "id": "LA__Cu_ti_hctz",
-     "label": "hydrochlorothiazide, large intestine tissue unbound",
-     "unit": "mmole/liter",
-     "kind": "concentration"
-    }
-   ]
+   "readouts": []
   },
   "sp": {
    "label": "spleen",
@@ -861,8 +823,74 @@
    "label": "intestinal lumen",
    "readouts": [
     {
-     "id": "Alumen_hctz",
-     "label": "hydrochlorothiazide, lumen amount",
+     "id": "GU__Clumen_st_hctz",
+     "label": "hydrochlorothiazide, stomach amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_du_hctz",
+     "label": "hydrochlorothiazide, duodenum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_jej1_hctz",
+     "label": "hydrochlorothiazide, upper jejunum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_jej2_hctz",
+     "label": "hydrochlorothiazide, lower jejunum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_ile1_hctz",
+     "label": "hydrochlorothiazide, upper ileum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_ile2_hctz",
+     "label": "hydrochlorothiazide, lower ileum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_cae_hctz",
+     "label": "hydrochlorothiazide, caecum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_asc_hctz",
+     "label": "hydrochlorothiazide, ascending colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_tra_hctz",
+     "label": "hydrochlorothiazide, transverse colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_des_hctz",
+     "label": "hydrochlorothiazide, descending colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_sig_hctz",
+     "label": "hydrochlorothiazide, sigmoid colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_rec_hctz",
+     "label": "hydrochlorothiazide, rectum amount",
      "unit": "mmole",
      "kind": "amount"
     }
@@ -872,8 +900,74 @@
    "label": "hydrochlorothiazide, intestinal lumen",
    "readouts": [
     {
-     "id": "Alumen_hctz",
-     "label": "hydrochlorothiazide, lumen amount",
+     "id": "GU__Clumen_st_hctz",
+     "label": "hydrochlorothiazide, stomach amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_du_hctz",
+     "label": "hydrochlorothiazide, duodenum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_jej1_hctz",
+     "label": "hydrochlorothiazide, upper jejunum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_jej2_hctz",
+     "label": "hydrochlorothiazide, lower jejunum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_ile1_hctz",
+     "label": "hydrochlorothiazide, upper ileum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_ile2_hctz",
+     "label": "hydrochlorothiazide, lower ileum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_cae_hctz",
+     "label": "hydrochlorothiazide, caecum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_asc_hctz",
+     "label": "hydrochlorothiazide, ascending colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_tra_hctz",
+     "label": "hydrochlorothiazide, transverse colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_des_hctz",
+     "label": "hydrochlorothiazide, descending colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_sig_hctz",
+     "label": "hydrochlorothiazide, sigmoid colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_rec_hctz",
+     "label": "hydrochlorothiazide, rectum amount",
      "unit": "mmole",
      "kind": "amount"
     }
@@ -937,12 +1031,6 @@
      "label": "hydrochlorothiazide, feces amount",
      "unit": "mmole",
      "kind": "amount"
-    },
-    {
-     "id": "Rfeces_hctz",
-     "label": "hydrochlorothiazide, feces rate",
-     "unit": "mmole/min",
-     "kind": "rate"
     }
    ]
   },
@@ -954,12 +1042,6 @@
      "label": "hydrochlorothiazide, feces amount",
      "unit": "mmole",
      "kind": "amount"
-    },
-    {
-     "id": "Rfeces_hctz",
-     "label": "hydrochlorothiazide, feces rate",
-     "unit": "mmole/min",
-     "kind": "rate"
     }
    ]
   },

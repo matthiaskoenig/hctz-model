@@ -53,10 +53,10 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             </rdf:Bag>
           </dcterms:creator>
           <dcterms:created rdf:parseType="Resource">
-            <dcterms:W3CDTF>2026-11-20T16:25:27Z</dcterms:W3CDTF>
+            <dcterms:W3CDTF>2026-11-29T11:25:16Z</dcterms:W3CDTF>
           </dcterms:created>
           <dcterms:modified rdf:parseType="Resource">
-            <dcterms:W3CDTF>2026-11-20T16:25:27Z</dcterms:W3CDTF>
+            <dcterms:W3CDTF>2026-11-29T11:25:16Z</dcterms:W3CDTF>
           </dcterms:modified>
           <bqbiol:hasTaxon>
             <rdf:Bag>
@@ -74,7 +74,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </bqbiol:hasProperty>
           <bqbiol:is>
             <rdf:Bag>
-              <rdf:li rdf:resource="PBPKO_00003"/>
+              <rdf:li rdf:resource="https://bioregistry.io/PBPKO:00003"/>
               <rdf:li rdf:resource="https://identifiers.org/ncit:C29098"/>
             </rdf:Bag>
           </bqbiol:is>
@@ -308,7 +308,7 @@ loop of Henle.</p>
       </compartment>
     </listOfCompartments>
     <listOfSpecies>
-      <species metaid="meta_na" sboTerm="SBO:0000247" id="na" name="Sodium (Na+) (ECF)" compartment="ECF" initialConcentration="139.941046660775" substanceUnits="mmole" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false">
+      <species metaid="meta_na" sboTerm="SBO:0000247" id="na" name="Sodium (Na+) (ECF)" compartment="ECF" initialConcentration="139.941051142325" substanceUnits="mmole" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
             <p>Concentration in mM corresponding to mEq/l; it starts at the
@@ -321,14 +321,14 @@ drug-free steady state of the default individual (<code>steady_state</code>).</p
               <bqbiol:is>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/CHEBI:29101"/>
-                  <rdf:li rdf:resource="COB_0000013"/>
+                  <rdf:li rdf:resource="https://bioregistry.io/COB:0000013"/>
                 </rdf:Bag>
               </bqbiol:is>
             </rdf:Description>
           </rdf:RDF>
         </annotation>
       </species>
-      <species metaid="meta_na_loop" sboTerm="SBO:0000247" id="na_loop" name="Sodium (Na+) (renal tubule)" compartment="Vloop" initialConcentration="140.295139436904" substanceUnits="mmole" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false">
+      <species metaid="meta_na_loop" sboTerm="SBO:0000247" id="na_loop" name="Sodium (Na+) (renal tubule)" compartment="Vloop" initialConcentration="140.295116972459" substanceUnits="mmole" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
             <p>Concentration in mM corresponding to mEq/l; it starts at the
@@ -341,7 +341,7 @@ drug-free steady state of the default individual (<code>steady_state</code>).</p
               <bqbiol:is>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/CHEBI:29101"/>
-                  <rdf:li rdf:resource="COB_0000013"/>
+                  <rdf:li rdf:resource="https://bioregistry.io/COB:0000013"/>
                 </rdf:Bag>
               </bqbiol:is>
             </rdf:Description>
@@ -361,14 +361,14 @@ drug-free steady state of the default individual (<code>steady_state</code>).</p
               <bqbiol:is>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/CHEBI:29101"/>
-                  <rdf:li rdf:resource="COB_0000013"/>
+                  <rdf:li rdf:resource="https://bioregistry.io/COB:0000013"/>
                 </rdf:Bag>
               </bqbiol:is>
             </rdf:Description>
           </rdf:RDF>
         </annotation>
       </species>
-      <species metaid="meta_cl" sboTerm="SBO:0000247" id="cl" name="Chloride (Cl-) (ECF)" compartment="ECF" initialConcentration="102.375558447522" substanceUnits="mmole" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false">
+      <species metaid="meta_cl" sboTerm="SBO:0000247" id="cl" name="Chloride (Cl-) (ECF)" compartment="ECF" initialConcentration="102.376241960077" substanceUnits="mmole" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
             <p>Concentration in mM corresponding to mEq/l; it starts at the
@@ -381,14 +381,14 @@ drug-free steady state of the default individual (<code>steady_state</code>).</p
               <bqbiol:is>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/CHEBI:17996"/>
-                  <rdf:li rdf:resource="COB_0000013"/>
+                  <rdf:li rdf:resource="https://bioregistry.io/COB:0000013"/>
                 </rdf:Bag>
               </bqbiol:is>
             </rdf:Description>
           </rdf:RDF>
         </annotation>
       </species>
-      <species metaid="meta_cl_loop" sboTerm="SBO:0000247" id="cl_loop" name="Chloride (Cl-) (renal tubule)" compartment="Vloop" initialConcentration="100.142772655399" substanceUnits="mmole" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false">
+      <species metaid="meta_cl_loop" sboTerm="SBO:0000247" id="cl_loop" name="Chloride (Cl-) (renal tubule)" compartment="Vloop" initialConcentration="100.139429695792" substanceUnits="mmole" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
             <p>Concentration in mM corresponding to mEq/l; it starts at the
@@ -401,7 +401,7 @@ drug-free steady state of the default individual (<code>steady_state</code>).</p
               <bqbiol:is>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/CHEBI:17996"/>
-                  <rdf:li rdf:resource="COB_0000013"/>
+                  <rdf:li rdf:resource="https://bioregistry.io/COB:0000013"/>
                 </rdf:Bag>
               </bqbiol:is>
             </rdf:Description>
@@ -421,7 +421,7 @@ drug-free steady state of the default individual (<code>steady_state</code>).</p
               <bqbiol:is>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/CHEBI:17996"/>
-                  <rdf:li rdf:resource="COB_0000013"/>
+                  <rdf:li rdf:resource="https://bioregistry.io/COB:0000013"/>
                 </rdf:Bag>
               </bqbiol:is>
             </rdf:Description>
@@ -581,44 +581,44 @@ without the loss the urine was the whole intake.</p>
           </body>
         </notes>
       </parameter>
-      <parameter sboTerm="SBO:0000009" id="k_na" value="0.00065800648455606" units="l_per_min" constant="true">
+      <parameter sboTerm="SBO:0000009" id="k_na" name="sodium excretion constant (urine)" value="0.000658030345475343" units="l_per_min" constant="true">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
             <p>Excretion rate sodium urine.</p>
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit PD_20261110_084942__d8038">
+          <distrib:uncertainty distrib:name="fit PD_20261125_184142__0bd7f">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
-                <p>The value of <code>FLUID__k_na</code> is the result of the fit <code>PD_20261110_084942__d8038</code>, its uncertainty is the profile likelihood of the fit.</p>
+                <p>The value of <code>FLUID__k_na</code> is the result of the fit <code>PD_20261125_184142__0bd7f</code>, its uncertainty is the profile likelihood of the fit.</p>
                 <p>| | |
 |---|---|
-| fit | <code>PD_20261110_084942__d8038</code> |
-| record | <code>PD_20261110_084942__d8038/</code> |
-| cost | 55.4707 |
+| fit | <code>PD_20261125_184142__0bd7f</code> |
+| record | <code>PD_20261125_184142__0bd7f/</code> |
+| cost | 55.3721 |
 | data points | 166 |
-| value | 0.000658006 l/min |
+| value | 0.00065803 l/min |
 | bounds | [0.00025, 0.0015] |
 | scale | LOG10 |
 | method | profile likelihood |
 | identifiability | identifiable |
-| 95 % confidence interval | [0.000559655, 0.000758923] |
-| Fisher confidence interval | [0.000576176, 0.000751459] |
-| distribution of the draws | <code>lognormal(-7.3262957717390975, 0.07770028073915836, 0.00025, 0.0015)</code> |</p>
+| 95 % confidence interval | [0.000559641, 0.00075897] |
+| Fisher confidence interval | [0.000576268, 0.000751394] |
+| distribution of the draws | <code>lognormal(-7.326259509958665, 0.07772233117484285, 0.00025, 0.0015)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="l_per_min" distrib:type="confidenceInterval" distrib:valueLower="0.000559654798060713" distrib:valueUpper="0.000758922500874171"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="4.42495202168911e-05" distrib:units="l_per_min" distrib:type="standardError"/>
+            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="l_per_min" distrib:type="confidenceInterval" distrib:valueLower="0.000559641242678364" distrib:valueUpper="0.000758969718596892"/>
+            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="4.42102881643463e-05" distrib:units="l_per_min" distrib:type="standardError"/>
             <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
                   <apply>
                     <minus/>
-                    <cn> 7.3262957717391 </cn>
+                    <cn> 7.32625950995866 </cn>
                   </apply>
-                  <cn> 0.0777002807391584 </cn>
+                  <cn> 0.0777223311748429 </cn>
                   <cn> 0.00025 </cn>
                   <cn> 0.0015 </cn>
                 </apply>
@@ -627,44 +627,44 @@ without the loss the urine was the whole intake.</p>
           </distrib:uncertainty>
         </distrib:listOfUncertainties>
       </parameter>
-      <parameter sboTerm="SBO:0000009" id="k_cl" value="0.00376049881572118" units="l_per_min" constant="true">
+      <parameter sboTerm="SBO:0000009" id="k_cl" name="chloride excretion constant (urine)" value="0.00376561783985886" units="l_per_min" constant="true">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
             <p>Excretion rate chloride urine.</p>
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit PD_20261110_084942__d8038">
+          <distrib:uncertainty distrib:name="fit PD_20261125_184142__0bd7f">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
-                <p>The value of <code>FLUID__k_cl</code> is the result of the fit <code>PD_20261110_084942__d8038</code>, its uncertainty is the profile likelihood of the fit.</p>
+                <p>The value of <code>FLUID__k_cl</code> is the result of the fit <code>PD_20261125_184142__0bd7f</code>, its uncertainty is the profile likelihood of the fit.</p>
                 <p>| | |
 |---|---|
-| fit | <code>PD_20261110_084942__d8038</code> |
-| record | <code>PD_20261110_084942__d8038/</code> |
-| cost | 55.4707 |
+| fit | <code>PD_20261125_184142__0bd7f</code> |
+| record | <code>PD_20261125_184142__0bd7f/</code> |
+| cost | 55.3721 |
 | data points | 166 |
-| value | 0.0037605 l/min |
+| value | 0.00376562 l/min |
 | bounds | [0.00034, 0.007] |
 | scale | LOG10 |
 | method | profile likelihood |
 | identifiability | identifiable |
-| 95 % confidence interval | [0.00248117, 0.00506899] |
-| Fisher confidence interval | [0.0028145, 0.00502446] |
-| distribution of the draws | <code>lognormal(-5.583203666623758, 0.1822505932722298, 0.00034, 0.007)</code> |</p>
+| 95 % confidence interval | [0.00248316, 0.00507205] |
+| Fisher confidence interval | [0.00282004, 0.00502825] |
+| distribution of the draws | <code>lognormal(-5.581843330301232, 0.18220083930338424, 0.00034, 0.007)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="l_per_min" distrib:type="confidenceInterval" distrib:valueLower="0.00248117466007433" distrib:valueUpper="0.00506898854282302"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.000551783799708935" distrib:units="l_per_min" distrib:type="standardError"/>
+            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="l_per_min" distrib:type="confidenceInterval" distrib:valueLower="0.00248315905421398" distrib:valueUpper="0.00507205330999159"/>
+            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.000551378795507923" distrib:units="l_per_min" distrib:type="standardError"/>
             <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
                   <apply>
                     <minus/>
-                    <cn> 5.58320366662376 </cn>
+                    <cn> 5.58184333030123 </cn>
                   </apply>
-                  <cn> 0.18225059327223 </cn>
+                  <cn> 0.182200839303384 </cn>
                   <cn> 0.00034 </cn>
                   <cn> 0.007 </cn>
                 </apply>
@@ -673,7 +673,7 @@ without the loss the urine was the whole intake.</p>
           </distrib:uncertainty>
         </distrib:listOfUncertainties>
       </parameter>
-      <parameter id="k_h2o" value="NaN" units="l_per_ml" constant="false">
+      <parameter sboTerm="SBO:0000002" id="k_h2o" name="baseline fractional excretion of water" value="NaN" units="l_per_ml" constant="true">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
             <p>Excretion rate water urine.</p>
@@ -681,14 +681,14 @@ without the loss the urine was the whole intake.</p>
         </notes>
       </parameter>
       <parameter sboTerm="SBO:0000002" id="h2o_reabsorption" name="H2O reabsorption from the renal tubule" value="NaN" units="l_per_min" constant="false"/>
-      <parameter id="diuresis" value="NaN" units="l_per_min" constant="false">
+      <parameter sboTerm="SBO:0000002" id="diuresis" name="urine flow (diuresis)" value="NaN" units="l_per_min" constant="false">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
             <p>Excretion rate water urine.</p>
           </body>
         </notes>
       </parameter>
-      <parameter id="f_h2o_max" name="maximal fractional excretion of water" value="0.3" units="dimensionless" constant="true">
+      <parameter sboTerm="SBO:0000002" id="f_h2o_max" name="maximal fractional excretion of water" value="0.3" units="dimensionless" constant="true">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
             <p>The urine is at most this fraction of the filtration, the rest of
@@ -701,51 +701,51 @@ reached.</p>
           </body>
         </notes>
       </parameter>
-      <parameter id="counter_gamma" value="5" units="dimensionless" constant="true">
+      <parameter sboTerm="SBO:0000002" id="counter_gamma" name="exponent of the counter-regulation" value="5" units="dimensionless" constant="true">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
             <p>Counter-regulation feedback.</p>
           </body>
         </notes>
       </parameter>
-      <parameter sboTerm="SBO:0000287" id="E50_hctz_nacl" value="7.47394627108756e-05" units="mM" constant="true">
+      <parameter sboTerm="SBO:0000287" id="E50_hctz_nacl" name="EC50 of HCTZ on the sodium and chloride excretion" value="7.44909490761744e-05" units="mM" constant="true">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
             <p>E50 for HCTZ effect on sodium and chloride excretion.</p>
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit PD_20261110_084942__d8038">
+          <distrib:uncertainty distrib:name="fit PD_20261125_184142__0bd7f">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
-                <p>The value of <code>FLUID__E50_hctz_nacl</code> is the result of the fit <code>PD_20261110_084942__d8038</code>, its uncertainty is the profile likelihood of the fit.</p>
+                <p>The value of <code>FLUID__E50_hctz_nacl</code> is the result of the fit <code>PD_20261125_184142__0bd7f</code>, its uncertainty is the profile likelihood of the fit.</p>
                 <p>| | |
 |---|---|
-| fit | <code>PD_20261110_084942__d8038</code> |
-| record | <code>PD_20261110_084942__d8038/</code> |
-| cost | 55.4707 |
+| fit | <code>PD_20261125_184142__0bd7f</code> |
+| record | <code>PD_20261125_184142__0bd7f/</code> |
+| cost | 55.3721 |
 | data points | 166 |
-| value | 7.47395e-05 mmol/l |
+| value | 7.44909e-05 mmol/l |
 | bounds | [1e-06, 0.01] |
 | scale | LOG10 |
 | method | profile likelihood |
 | identifiability | identifiable |
-| 95 % confidence interval | [2.70463e-05, 0.000180373] |
-| Fisher confidence interval | [3.29663e-05, 0.000169445] |
-| distribution of the draws | <code>lognormal(-9.501502322708857, 0.48405866623503035, 1e-06, 0.01)</code> |</p>
+| 95 % confidence interval | [2.70274e-05, 0.000179251] |
+| Fisher confidence interval | [3.28717e-05, 0.000168805] |
+| distribution of the draws | <code>lognormal(-9.504832928869547, 0.4826446816105091, 1e-06, 0.01)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="2.70463138905747e-05" distrib:valueUpper="0.000180372801809258"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="3.09781294475422e-05" distrib:units="mM" distrib:type="standardError"/>
+            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="2.70274420429498e-05" distrib:valueUpper="0.000179250650481904"/>
+            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="3.08579482636244e-05" distrib:units="mM" distrib:type="standardError"/>
             <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
                   <apply>
                     <minus/>
-                    <cn> 9.50150232270886 </cn>
+                    <cn> 9.50483292886955 </cn>
                   </apply>
-                  <cn> 0.48405866623503 </cn>
+                  <cn> 0.482644681610509 </cn>
                   <cn type="e-notation"> 1 <sep/> -6 </cn>
                   <cn> 0.01 </cn>
                 </apply>
@@ -754,41 +754,41 @@ reached.</p>
           </distrib:uncertainty>
         </distrib:listOfUncertainties>
       </parameter>
-      <parameter sboTerm="SBO:0000002" id="Emax_hctz_na" value="1.82023051317122" units="dimensionless" constant="true">
+      <parameter sboTerm="SBO:0000002" id="Emax_hctz_na" name="Emax of HCTZ on the sodium excretion" value="1.81903476964787" units="dimensionless" constant="true">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
             <p>Emax for HCTZ effect on sodium excretion.</p>
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit PD_20261110_084942__d8038">
+          <distrib:uncertainty distrib:name="fit PD_20261125_184142__0bd7f">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
-                <p>The value of <code>FLUID__Emax_hctz_na</code> is the result of the fit <code>PD_20261110_084942__d8038</code>, its uncertainty is the profile likelihood of the fit.</p>
+                <p>The value of <code>FLUID__Emax_hctz_na</code> is the result of the fit <code>PD_20261125_184142__0bd7f</code>, its uncertainty is the profile likelihood of the fit.</p>
                 <p>| | |
 |---|---|
-| fit | <code>PD_20261110_084942__d8038</code> |
-| record | <code>PD_20261110_084942__d8038/</code> |
-| cost | 55.4707 |
+| fit | <code>PD_20261125_184142__0bd7f</code> |
+| record | <code>PD_20261125_184142__0bd7f/</code> |
+| cost | 55.3721 |
 | data points | 166 |
-| value | 1.82023 dimensionless |
+| value | 1.81903 dimensionless |
 | bounds | [0.1, 5] |
 | scale | LOG10 |
 | method | profile likelihood |
 | identifiability | identifiable |
-| 95 % confidence interval | [1.37309, 2.4438] |
-| Fisher confidence interval | [1.43269, 2.3126] |
-| distribution of the draws | <code>lognormal(0.5989631486571461, 0.14706678743888563, 0.1, 5.0)</code> |</p>
+| 95 % confidence interval | [1.37295, 2.43897] |
+| Fisher confidence interval | [1.43275, 2.30946] |
+| distribution of the draws | <code>lognormal(0.5983060140580143, 0.14658776251418304, 0.1, 5.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="dimensionless" distrib:type="confidenceInterval" distrib:valueLower="1.37308872936211" distrib:valueUpper="2.44379940773607"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.220669810004094" distrib:units="dimensionless" distrib:type="standardError"/>
+            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="dimensionless" distrib:type="confidenceInterval" distrib:valueLower="1.37294938861535" distrib:valueUpper="2.43896735464201"/>
+            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.219878574387989" distrib:units="dimensionless" distrib:type="standardError"/>
             <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
-                  <cn> 0.598963148657146 </cn>
-                  <cn> 0.147066787438886 </cn>
+                  <cn> 0.598306014058014 </cn>
+                  <cn> 0.146587762514183 </cn>
                   <cn> 0.1 </cn>
                   <cn> 5 </cn>
                 </apply>
@@ -797,44 +797,44 @@ reached.</p>
           </distrib:uncertainty>
         </distrib:listOfUncertainties>
       </parameter>
-      <parameter sboTerm="SBO:0000002" id="Emax_hctz_cl" value="0.511521048025687" units="dimensionless" constant="true">
+      <parameter sboTerm="SBO:0000002" id="Emax_hctz_cl" name="Emax of HCTZ on the chloride excretion" value="0.510123336583211" units="dimensionless" constant="true">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
             <p>Emax for HCTZ effect on chloride excretion.</p>
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit PD_20261110_084942__d8038">
+          <distrib:uncertainty distrib:name="fit PD_20261125_184142__0bd7f">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
-                <p>The value of <code>FLUID__Emax_hctz_cl</code> is the result of the fit <code>PD_20261110_084942__d8038</code>, its uncertainty is the profile likelihood of the fit.</p>
+                <p>The value of <code>FLUID__Emax_hctz_cl</code> is the result of the fit <code>PD_20261125_184142__0bd7f</code>, its uncertainty is the profile likelihood of the fit.</p>
                 <p>| | |
 |---|---|
-| fit | <code>PD_20261110_084942__d8038</code> |
-| record | <code>PD_20261110_084942__d8038/</code> |
-| cost | 55.4707 |
+| fit | <code>PD_20261125_184142__0bd7f</code> |
+| record | <code>PD_20261125_184142__0bd7f/</code> |
+| cost | 55.3721 |
 | data points | 166 |
-| value | 0.511521 dimensionless |
+| value | 0.510123 dimensionless |
 | bounds | [0.1, 5] |
 | scale | LOG10 |
 | method | profile likelihood |
 | identifiability | identifiable |
-| 95 % confidence interval | [0.354439, 0.785891] |
-| Fisher confidence interval | [0.365332, 0.716208] |
-| distribution of the draws | <code>lognormal(-0.670366544826741, 0.20313711059622921, 0.1, 5.0)</code> |</p>
+| 95 % confidence interval | [0.353914, 0.783822] |
+| Fisher confidence interval | [0.364645, 0.713641] |
+| distribution of the draws | <code>lognormal(-0.6731027460638146, 0.2028428086079138, 0.1, 5.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="dimensionless" distrib:type="confidenceInterval" distrib:valueLower="0.354438706366214" distrib:valueUpper="0.785891129509"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.0871824554855593" distrib:units="dimensionless" distrib:type="standardError"/>
+            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="dimensionless" distrib:type="confidenceInterval" distrib:valueLower="0.353913747520003" distrib:valueUpper="0.783822374200712"/>
+            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.0867234416870825" distrib:units="dimensionless" distrib:type="standardError"/>
             <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
                   <apply>
                     <minus/>
-                    <cn> 0.670366544826741 </cn>
+                    <cn> 0.673102746063815 </cn>
                   </apply>
-                  <cn> 0.203137110596229 </cn>
+                  <cn> 0.202842808607914 </cn>
                   <cn> 0.1 </cn>
                   <cn> 5 </cn>
                 </apply>
@@ -843,7 +843,7 @@ reached.</p>
           </distrib:uncertainty>
         </distrib:listOfUncertainties>
       </parameter>
-      <parameter sboTerm="SBO:0000002" id="f_ECF_start" name="extracellular fluid at the start over its reference" value="0.999840620430365" units="dimensionless" constant="true">
+      <parameter sboTerm="SBO:0000002" id="f_ECF_start" name="extracellular fluid at the start over its reference" value="0.999840632549689" units="dimensionless" constant="true">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
             <p>The extracellular fluid of the drug-free steady state of the
@@ -852,25 +852,25 @@ the start of <code>ECF</code>; the ratio does not depend on the body weight.</p>
           </body>
         </notes>
       </parameter>
-      <parameter id="na_ref" value="140" units="mM" constant="true">
+      <parameter sboTerm="SBO:0000472" id="na_ref" name="reference sodium concentration" value="140" units="mM" constant="true">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
             <p>reference sodium concentration.</p>
           </body>
         </notes>
       </parameter>
-      <parameter id="cl_ref" value="102" units="mM" constant="true">
+      <parameter sboTerm="SBO:0000472" id="cl_ref" name="reference chloride concentration" value="102" units="mM" constant="true">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
             <p>reference chloride concentration.</p>
           </body>
         </notes>
       </parameter>
-      <parameter id="GFR" name="glomerular filtration rate" units="ml_per_min" constant="false"/>
-      <parameter id="vout_na" units="mg_per_min" constant="false"/>
-      <parameter id="vout_cl" units="mg_per_min" constant="false"/>
-      <parameter id="H2O_UPTAKE" units="l_per_min" constant="false"/>
-      <parameter id="hctz_urine_excretion" name="HCTZ concentration in excreted urine" units="mM" constant="false"/>
+      <parameter sboTerm="SBO:0000002" id="GFR" name="glomerular filtration rate" units="ml_per_min" constant="false"/>
+      <parameter sboTerm="SBO:0000002" id="vout_na" name="sodium excretion rate (mass)" units="mg_per_min" constant="false"/>
+      <parameter sboTerm="SBO:0000002" id="vout_cl" name="chloride excretion rate (mass)" units="mg_per_min" constant="false"/>
+      <parameter sboTerm="SBO:0000002" id="H2O_UPTAKE" name="water uptake (counter-regulated)" units="l_per_min" constant="false"/>
+      <parameter sboTerm="SBO:0000472" id="hctz_urine_excretion" name="HCTZ concentration in excreted urine" units="mM" constant="false"/>
     </listOfParameters>
     <listOfInitialAssignments>
       <initialAssignment symbol="Vki">

@@ -2,10 +2,8 @@
 
 from typing import ClassVar, override
 
-import matplotlib
 import numpy as np
 import pandas as pd
-from matplotlib.colors import LogNorm, to_hex
 from pkpdsim.metadata import (
     ApplicationForm,
     Coadministration,
@@ -19,6 +17,7 @@ from pkpdsim.metadata import (
 )
 from sbmlsim import Q
 from sbmlsim.data import DataSet
+from sbmlsim.engine import import_core
 from sbmlsim.fit import FitData, FitMapping
 from sbmlsim.plot import Axis, Figure
 from sbmlsim.simulation import Change, Dimension, Scan, Simulation
@@ -412,8 +411,6 @@ class Knauf1995(HCTZSimulationExperiment):
         )
         plots[0].set_yaxis("Net sodium\nurine 0-12 hr", unit="mmole")
         renal_scan = HCTZParameterScan.scan_map["renal_scan"]
-        cmap = matplotlib.colormaps[renal_scan["colormap"]]
-        norm = LogNorm(vmin=renal_scan["range"][0], vmax=renal_scan["range"][-1])
         renal_functions = {
             label: df["x_value"] / self.healthy_gfr().m_as("ml/min")
             for label, df in self._fig3().items()
@@ -430,13 +427,20 @@ class Knauf1995(HCTZSimulationExperiment):
             )
             # every subject in the color of its renal function, the colormap
             # of the renal scan; a subject is a single person, without a count
-            for kp, renal_function in enumerate(renal_functions[label]):
+            colors = import_core().color_scale(
+                renal_scan["colormap"],
+                float(renal_scan["range"][0]),
+                float(renal_scan["range"][-1]),
+                [float(v) for v in renal_functions[label]],
+                log=True,
+            )
+            for kp, color in enumerate(colors):
                 plots[k].add_data(
                     dataset=f"Fig3_{label}_s{kp + 1:02d}",
                     xid="x",
                     yid="y",
                     label="Fig3 subjects" if kp == 0 else None,
-                    color=to_hex(cmap(norm(renal_function))),
+                    color=color,
                     linestyle="",
                 )
             plots[k].add_data(

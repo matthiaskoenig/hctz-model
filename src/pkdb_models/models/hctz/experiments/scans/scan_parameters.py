@@ -1,18 +1,12 @@
 """Parameter scans hydrochlorothiazide."""
 
-from typing import Any, ClassVar, TypedDict, override
+from typing import Any, ClassVar, Literal, TypedDict, override
 
-import matplotlib.axes
-import matplotlib.cm as cm
-import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-from matplotlib.colors import Colormap, ListedColormap
-from matplotlib.typing import ColorType
 from sbmlsim import Q
-from sbmlsim.plot.serialization_matplotlib import (
-    FigureMPL,
-)
+from sbmlsim.engine import import_core
+from sbmlsim.plot.chart import Chart, ChartAxis, ChartPlot
 from sbmlsim.result import ScanResult
 from sbmlsim.result.scan import (
     point_band,
@@ -34,21 +28,23 @@ from pkdb_models.models.hctz.experiments.base_experiment import (
 from pkdb_models.models.hctz.hctz_pk import summarize
 
 
-def visible_colormap(name: str, lightest: float = 0.25) -> Colormap:
-    """Get a colormap without its lightest part.
+def visible_part(name: str, lightest: float = 0.25) -> tuple[float, float]:
+    """Get the part of a colormap without its lightest part.
 
     The light end of a sequential colormap is almost white, a curve of the
     point of the scan at that end (the renal function 2, the dose of 1 mg)
     does not show on the white axes.
 
     Args:
-        name: the name of the colormap of matplotlib.
+        name: the name of the colormap, a colour scale of sbmlsim-core.
         lightest: the fraction of the colormap left out at its light end.
+
+    Returns:
+        The start and the end of the visible part, from 0 to 1.
     """
-    cmap = matplotlib.colormaps[name]
-    light_start = sum(cmap(0.0)[:3]) > sum(cmap(1.0)[:3])
-    low, high = (lightest, 1.0) if light_start else (0.0, 1.0 - lightest)
-    return ListedColormap(cmap(np.linspace(low, high, 256)), name=f"{name}_visible")
+    ends = import_core().color_scale(name, 0.0, 1.0, [0.0, 1.0])
+    low, high = (sum(int(c[k : k + 2], 16) for k in (1, 3, 5)) for c in ends)
+    return (lightest, 1.0) if low > high else (0.0, 1.0 - lightest)
 
 
 class ScanSpec(TypedDict):
@@ -57,7 +53,7 @@ class ScanSpec(TypedDict):
     parameter: str
     default: float
     range: np.ndarray
-    scale: str
+    scale: Literal["linear", "log"]
     colormap: str
     units: str
     label: str
@@ -141,7 +137,7 @@ class HCTZParameterScan(HCTZSimulationExperiment):
                 np.append(np.logspace(-1, np.log10(2), num=num_points), [1.0])
             ),
             "scale": "log",
-            "colormap": "Greens_r",
+            "colormap": "greens_r",
             "units": "dimensionless",
             "label": "renal function [-]",
         },
@@ -155,7 +151,7 @@ class HCTZParameterScan(HCTZSimulationExperiment):
             # as the old scan of f_cirrhosis
             "range": np.linspace(0, 3, 10),
             "scale": "linear",
-            "colormap": "Blues",
+            "colormap": "blues",
             "units": "dimensionless",
             "label": "Child-Pugh severity [-]",
         },
@@ -166,7 +162,7 @@ class HCTZParameterScan(HCTZSimulationExperiment):
             # coarser than the 11 of the old scan of f_cardiac_function
             "range": np.linspace(0, 4, 13),
             "scale": "linear",
-            "colormap": "Reds",
+            "colormap": "reds",
             "units": "dimensionless",
             "label": "heart failure severity [-]",
         },
@@ -181,7 +177,7 @@ class HCTZParameterScan(HCTZSimulationExperiment):
             #     np.append(np.logspace(1, 2, num=num_points), [50])
             # ),  # [10^-1=0.1, 10^1=10]
             "scale": "linear",
-            "colormap": "Purples",
+            "colormap": "purples",
             "units": "mg",
             "label": "HCTZ dose [mg]",
         },
@@ -253,11 +249,11 @@ class HCTZParameterScan(HCTZSimulationExperiment):
 
     def _timecourse(
         self,
-        ax: matplotlib.axes.Axes,
+        plot: ChartPlot,
         res: ScanResult,
         sid: str,
         point: dict[str, int],
-        color: ColorType,
+        color: str,
     ) -> tuple[Quantity, Quantity]:
         """Get the timecourse of a point of a scan, drawing the band of its draws.
 
@@ -278,13 +274,13 @@ class HCTZParameterScan(HCTZSimulationExperiment):
         time_plot = Q(time, res.units["time"]).to(self.units["time"]).magnitude
         shown = time_plot <= self.tend_plot
         if run is not None:
-            ax.fill_between(
+            plot.band(
                 time_plot[shown],
                 Q(lower[shown], res.units[sid]).to(self.units[sid]).magnitude,
                 Q(upper[shown], res.units[sid]).to(self.units[sid]).magnitude,
                 color=color,
-                alpha=self.band_alpha,
-                linewidth=0,
+                fill_opacity=self.band_alpha,
+                line="none",
             )
         return (
             Q(time_plot[shown], self.units["time"]),
@@ -304,7 +300,7 @@ class HCTZParameterScan(HCTZSimulationExperiment):
         if run is None:
             return Q(df[key].to_numpy(dtype=float), unit).to(target), None, None
         summary = summarize(df, key, run.quantiles)
-        return tuple(  # ty: ignore[invalid-return-type]
+        return tuple(  # ty: ignore[invalid-explicit-return]
             Q(summary[column].to_numpy(), unit).to(target)
             for column in ["median", "lower", "upper"]
         )
@@ -373,8 +369,12 @@ class HCTZParameterScan(HCTZSimulationExperiment):
         return pd.DataFrame(rows)
 
     @override
-    def figures_mpl(self) -> dict[str, FigureMPL]:
-        """Matplotlib figures."""
+    def figures_mpl(self) -> dict[str, Chart]:
+        """Get the figures of the scans, charts of sbmlsim.
+
+        The timecourses have their lines and color bars in the sequential
+        colormaps of the scans, the parameters over the scans are black.
+        """
         # calculate pharmacokinetic parameters
         self.pk_dfs = self.calculate_hctz_pk()
         self.pd_dfs = self.calculate_hctz_pd()
@@ -385,273 +385,179 @@ class HCTZParameterScan(HCTZSimulationExperiment):
             **self._figures_mpl_pharmacodynamics(),
         }
 
-    def _figures_mpl_timecourses(self) -> dict[str, FigureMPL]:
-        """Timecourse plots for key variables depending on degree of renal impairment."""
+    def _figures_mpl_timecourses(self) -> dict[str, Chart]:
+        """Get the timecourses of the outputs at the points of every scan.
+
+        A point is drawn in the color of its value on the colormap of the scan
+        (without its lightest part), the default point in black on top; the
+        color bar of the scan is inside the first panel, upper right, with a
+        mark at the default, as matplotlib had it.
+        """
+        sids = [
+            "Carm_hctz",
+            "Aurine_hctz",
+            "Afeces_hctz",
+            "FLUID__NA_EXCRETION",
+            "FLUID__CL_EXCRETION",
+            "FLUID__diuresis",
+            "FLUID__ECF",
+            "FLUID__bp_systolic",
+            "FLUID__bp_diastolic",
+        ]
+        columns = 6
         figures = {}
         for scan_key, scan_data in self.scan_map.items():
-            range = scan_data["range"]
-            rmin, rmax = range[0], range[-1]
+            rmin, rmax = scan_data["range"][0], scan_data["range"][-1]
+            log = scan_data["scale"] == "log"
+            start, end = visible_part(scan_data["colormap"])
 
-            cmap = visible_colormap(scan_data["colormap"])
-
-            # -----------------------------------
-            # pharmacokinetics & pharmacodynamics
-            # -----------------------------------
-            sids = [
-                "Carm_hctz",
-                "Aurine_hctz",
-                "Afeces_hctz",
-                "FLUID__NA_EXCRETION",
-                "FLUID__CL_EXCRETION",
-                "FLUID__diuresis",
-                "FLUID__ECF",
-                "FLUID__bp_systolic",
-                "FLUID__bp_diastolic",
+            res = self.results[f"task_{self.scan_id(scan_key)}"]
+            scandim = self._scan_dimension(res)
+            par_vec = self._scanned(res, scan_data["parameter"]).magnitude
+            default = np.isclose(scan_data["default"], par_vec)
+            colors = [
+                "black" if is_default else color
+                for is_default, color in zip(
+                    default,
+                    import_core().color_scale(
+                        scan_data["colormap"],
+                        float(rmin),
+                        float(rmax),
+                        [float(v) for v in par_vec],
+                        log=log,
+                        start=start,
+                        end=end,
+                    ),
+                    strict=True,
+                )
             ]
 
-            f, axes = plt.subplots(
-                nrows=2, ncols=6, figsize=(6 * 6, 6 * 2), dpi=300, layout="constrained"
+            chart = Chart(
+                6 * 72 * columns,
+                6 * 72 * 2,
+                rows=2,
+                columns=columns,
+                fonts={
+                    "label": self.font["size"],
+                    "label_weight": self.font["weight"],
+                    "tick": self.tick_font_size,
+                },
             )
-
-            ymax = {}
             for ksid, sid in enumerate(sids):
-                ymax[sid] = 0.0
-                ax = axes.flatten()[ksid]
-
-                # get data
-                res = self.results[f"task_{self.scan_id(scan_key)}"]
-
-                # scanned dimension
-                scandim = self._scan_dimension(res)
-                parameter_id = scan_data["parameter"]
-                par_vec = self._scanned(res, parameter_id)
-
-                for k_par, par in enumerate(par_vec):
-                    # 0.1 - 1.9
-                    linewidth = 2.0
-                    default = bool(np.isclose(scan_data["default"], par.magnitude))
-                    if default:
-                        color = "black"
-                    else:
-                        # red less function, blue more function
-                        if scan_data["scale"] == "linear":
-                            cvalue = (par.magnitude - rmin) / np.abs(rmax - rmin)
-                        elif scan_data["scale"] == "log":
-                            cvalue = (
-                                np.log10(par.magnitude) - np.log10(rmin)
-                            ) / np.abs(np.log10(rmax) - np.log10(rmin))
-
-                        color = cmap(cvalue)
+                plot = chart.plot(
+                    ksid // columns,
+                    ksid % columns,
+                    x=ChartAxis(
+                        label=f"{self.label_time} [{self.units['time']}]",
+                        min=0.0,
+                        max=float(self.tend_plot),
+                        ticks=list(np.arange(0, self.tend_plot + 1, 24)),
+                    ),
+                    y=ChartAxis(
+                        label=f"{self.labels[sid]} "
+                        f"[{self.units[sid].replace('dimensionless', '-')}]"
+                    ),
+                    legend=False,
+                )
+                default_curve = None
+                for k_par, color in enumerate(colors):
                     t_vec, c_vec = self._timecourse(
-                        ax, res, sid, {scandim: k_par}, color
+                        plot, res, sid, {scandim: k_par}, color
                     )
-                    if default:
-                        t_vec_default = t_vec
-                        c_vec_default = c_vec
-
-                    # update ymax
-                    cmax = np.nanmax(c_vec.magnitude)
-                    if cmax > ymax[sid]:
-                        ymax[sid] = cmax
-
-                    ax.plot(
-                        t_vec.magnitude,
-                        c_vec.magnitude,
-                        color=color,
-                        linewidth=linewidth,
+                    if default[k_par]:
+                        default_curve = (t_vec, c_vec)
+                    plot.curve(t_vec.magnitude, c_vec.magnitude, color=color)
+                # the default point in black on top of the others
+                if default_curve is not None:
+                    t_vec, c_vec = default_curve
+                    plot.curve(t_vec.magnitude, c_vec.magnitude, color="black")
+                if ksid == 0:
+                    ticks = sorted({float(rmin), float(rmax), scan_data["default"]})
+                    plot.colorbar(
+                        scan_data["colormap"],
+                        float(rmin),
+                        float(rmax),
+                        label=scan_data["label"],
+                        log=log,
+                        start=start,
+                        end=end,
+                        ticks=ticks,
+                        tick_labels=[f"{t:g}" for t in ticks],
+                        marks=[scan_data["default"]],
+                        placement="inset",
                     )
 
-                # plot the reference line in black
-                ax.plot(
-                    t_vec_default.magnitude,
-                    c_vec_default.magnitude,
-                    color="black",
-                    linewidth=2.0,
-                )
-
-                ax.set_xlim(0, self.tend_plot)
-                ax.set_xticks(np.arange(0, self.tend_plot + 1, 24))
-                ax.set_xlabel(
-                    f"{self.label_time} [{self.units['time']}]",
-                    fontdict=self.font,
-                )
-                ax.set_ylabel(
-                    f"{self.labels[sid]} [{self.units[sid].replace('dimensionless', '-')}]",
-                    fontdict=self.font,
-                )
-                ax.tick_params(axis="x", labelsize=self.tick_font_size)
-                ax.tick_params(axis="y", labelsize=self.tick_font_size)
-
-            # the grid has more panels than outputs
-            for ax in axes.flatten()[len(sids) :]:
-                ax.set_visible(False)
-
-            # --- colorbar ---
-            # 4-tuple of floats rect = (left, bottom, width, height).
-            # A new Axes is added with dimensions rect in normalized (0, 1)
-            cb_ax = f.add_axes(rect=(0.07, 0.85, 0.07, 0.08))
-            cb_ax.set_in_layout(True)
-
-            # colorbar range
-            if scan_data["scale"] == "linear":
-                norm = matplotlib.colors.Normalize(vmin=rmin, vmax=rmax, clip=False)
-            elif scan_data["scale"] == "log":
-                norm = matplotlib.colors.LogNorm(vmin=rmin, vmax=rmax, clip=False)
-
-            cbar = f.colorbar(
-                cm.ScalarMappable(norm=norm, cmap=cmap),
-                cax=cb_ax,
-                orientation="horizontal",
-            )
-            # the gradient as vector cells: matplotlib rasterizes it into an
-            # embedded image, which some SVG viewers do not show; the edges of
-            # the cells in their color close the seams between them
-            if cbar.solids is not None:
-                cbar.solids.set_rasterized(False)
-                cbar.solids.set_edgecolor("face")
-
-            # label
-            cbar.ax.set_xlabel(scan_data["label"], fontsize=15, fontweight="bold")
-            cbar.ax.axvline(x=scan_data["default"], color="black", linewidth=2)
-
-            # ticks
-            ticks = [rmin, rmax]
-            if scan_data["default"] not in ticks:
-                ticks.append(scan_data["default"])
-                ticks = sorted(ticks)
-            cbar.set_ticks(ticks)
-            cbar.set_ticklabels([f"{t:g}" for t in ticks], fontsize=15)
-
-            figures[f"timecourse__pk__{scan_key}"] = f
+            figures[f"timecourse__pk__{scan_key}"] = chart
 
         return figures
 
-    def _figures_mpl_pharmacokinetics(self) -> dict[str, FigureMPL]:
+    def _figures_mpl_pharmacokinetics(self) -> dict[str, Chart]:
         """Visualize dependency of pharmacokinetics parameters."""
         figures = {}
-
-        parameters_info = {
-            "hctz": [
-                "auc_inf_obs",
-                # "cmax",
-                "lambda_z",
-                # "vz_f",
-                "thalf",
-                # "cl_f",
-                # "cl_renal",
-                # "cl_sys",
-                # "fe_urine",
-                # "fe_feces",
-            ],
-        }
-        colors = {
-            "hctz": "black",
-        }
+        # the pharmacokinetic parameters of hctz, black
+        pk_keys = ["auc_inf_obs", "lambda_z", "thalf"]
+        substance = "hctz"
+        color = "black"
 
         for scan_key, scan_data in self.scan_map.items():
-            parameters = parameters_info["hctz"]
-            f, axes = plt.subplots(
-                nrows=1,
-                ncols=len(parameters),
-                figsize=(6 * len(parameters), 5),
-                dpi=300,
-                layout="constrained",
+            chart = self._scan_chart(len(pk_keys))
+            sim_key = self.scan_id(scan_key)
+            res = self.results[f"task_{sim_key}"]
+            df = self.pk_dfs[sim_key]
+            df = df[df.substance == substance]
+            x = self._scanned(res, scan_data["parameter"])
+            # the points whose analysis has a warning (the flags of the NCA, a
+            # truncation at the limit of quantification aside), in a run over
+            # the draws the analysis of any draw
+            flagged = df["nca_flags"].map(
+                lambda flags: any(
+                    flag not in {"", "BLQ_TRUNCATED"} for flag in str(flags).split(", ")
+                )
             )
-            # f.suptitle(
-            #     f"{names[substance]}",
-            #     fontsize=self.suptitle_font_size,
-            # )
-            axes = axes.flatten()
+            warning = flagged.groupby(df["point"]).any().to_numpy()
 
-            for substance, parameters in parameters_info.items():
-                for k, pk_key in enumerate(parameters):
-                    ax = axes[k]
-                    ax.axvline(x=scan_data["default"], color="grey", linestyle="--")
-
-                    ymax = 0.0
-
-                    sim_key = self.scan_id(scan_key)
-                    res = self.results[f"task_{sim_key}"]
-                    df = self.pk_dfs[sim_key]
-                    df = df[df.substance == substance]  # get PK for substance
-
-                    # This was scanned
-                    parameter_id = scan_data["parameter"]
-                    x = self._scanned(res, parameter_id)
-                    y, y_lower, y_upper = self._summary(
-                        df,
-                        pk_key,
-                        df[f"{pk_key}_unit"].values[0],
-                        self.pk_units[pk_key],
+            for k, pk_key in enumerate(pk_keys):
+                plot = chart.plot(
+                    0,
+                    k,
+                    x=ChartAxis(label=scan_data["label"], scale=scan_data["scale"]),
+                    y=ChartAxis(
+                        label=f"{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]",
+                        min=0.0,
+                    ),
+                )
+                plot.rule(
+                    scan_data["default"],
+                    orientation="vertical",
+                    color="grey",
+                    line="dashed",
+                    width=1.5,
+                )
+                y, y_lower, y_upper = self._summary(
+                    df,
+                    pk_key,
+                    df[f"{pk_key}_unit"].values[0],
+                    self.pk_units[pk_key],
+                )
+                self._draw_scan_curve(
+                    plot, x, y, y_lower, y_upper, color=color, label=substance
+                )
+                if warning.any():
+                    plot.curve(
+                        x.magnitude[warning],
+                        y.magnitude[warning],
+                        line="none",
+                        marker="circle",
+                        size=9.0,
+                        color="tab:red",
+                        label="NCA warning",
+                        legend="NCA warning",
                     )
-                    if y_lower is not None and y_upper is not None:
-                        ax.fill_between(
-                            x.magnitude,
-                            y_lower.magnitude,
-                            y_upper.magnitude,
-                            color=colors[substance],
-                            alpha=self.band_alpha,
-                            linewidth=0,
-                        )
-                    ax.plot(
-                        x.magnitude,
-                        y.magnitude,
-                        marker="o",
-                        linestyle="-",
-                        linewidth=2.0,
-                        color=colors[substance],
-                        markeredgecolor=colors[substance],
-                        markeredgewidth=2.0,
-                        markerfacecolor="white",
-                        markersize=9,
-                        label=f"{substance}",
-                    )
-                    # the points whose analysis has a warning (the flags of the
-                    # NCA, a truncation at the limit of quantification aside),
-                    # in a run over the draws the analysis of any draw
-                    flagged = df["nca_flags"].map(
-                        lambda flags: any(
-                            flag not in {"", "BLQ_TRUNCATED"}
-                            for flag in str(flags).split(", ")
-                        )
-                    )
-                    warning = flagged.groupby(df["point"]).any().to_numpy()
-                    if warning.any():
-                        ax.plot(
-                            x.magnitude[warning],
-                            y.magnitude[warning],
-                            marker="o",
-                            linestyle="",
-                            color="tab:red",
-                            markersize=9,
-                            label="NCA warning",
-                        )
-                    ymax_value = np.nanmax(y.magnitude)
-                    if ymax_value > ymax:
-                        ymax = ymax_value
 
-                    # ax.set_xlabel(scan_data["label"], fontdict=EnalaprilSimulationExperiment.scan_font)
-                    ax.set_xlabel(
-                        scan_data["label"],
-                        fontdict=self.font,
-                    )
-                    ax.set_ylabel(
-                        f"{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]",
-                        fontdict=self.font,
-                    )
-                    ax.tick_params(axis="x", labelsize=self.tick_font_size)
-                    ax.tick_params(axis="y", labelsize=self.tick_font_size)
-
-                    # set axis
-                    ax.set_ylim(bottom=0.0, top=1.05 * ax.get_ylim()[1])
-                    # ax.set_ylim(bottom=0.0)
-                    ax.set_xscale(scan_data["scale"])
-                    ax.legend(fontsize=HCTZSimulationExperiment.legend_font_size)
-
-            figures[f"pk_{scan_key}"] = f
+            figures[f"pk_{scan_key}"] = chart
         return figures
 
-    def _figures_mpl_pharmacodynamics(self) -> dict[str, FigureMPL]:
+    def _figures_mpl_pharmacodynamics(self) -> dict[str, Chart]:
         """Visualize dependency of pharmacodynamic parameters."""
         figures = {}
 
@@ -664,28 +570,37 @@ class HCTZParameterScan(HCTZSimulationExperiment):
         }
 
         for scan_key, scan_data in self.scan_map.items():
-            f, axes = plt.subplots(
-                nrows=1, ncols=5, figsize=(6 * 5, 5), dpi=300, layout="constrained"
-            )
-            axes = axes.flatten()
-
-            for k, sid in enumerate(parameters):
-                pd_key = parameters[sid]
-
-                ax = axes[k]
-                ax.axvline(x=scan_data["default"], color="grey", linestyle="--")
+            chart = self._scan_chart(len(parameters))
+            for k, (sid, pd_key) in enumerate(parameters.items()):
+                plot = chart.plot(
+                    0,
+                    k,
+                    title="change against placebo" if sid in self.bp_effects else None,
+                    x=ChartAxis(label=scan_data["label"], scale=scan_data["scale"]),
+                    y=ChartAxis(
+                        label=f"{pd_key} {self.labels[sid]} "
+                        f"[{self.units[sid].replace('dimensionless', '-')}]"
+                    ),
+                )
+                plot.rule(
+                    scan_data["default"],
+                    orientation="vertical",
+                    color="grey",
+                    line="dashed",
+                    width=1.5,
+                )
 
                 if sid in self.bp_effects:
                     # the change against the matched placebo
+                    plot.rule(0.0, color="darkgray", line="dashed", width=1.5)
                     self._plot_pd(
-                        ax,
+                        plot,
                         scan_key,
                         self._bp_change(scan_key, sid),
                         pd_key,
                         sid,
                         "hctz",
                     )
-                    ax.axhline(y=0, color="darkgray", linestyle="--")
                 else:
                     for dose_key in self.doses_hctz:
                         sim_key = self.scan_id(scan_key, dose_key)
@@ -693,7 +608,7 @@ class HCTZParameterScan(HCTZSimulationExperiment):
                             # the dose scan has no placebo
                             continue
                         self._plot_pd(
-                            ax,
+                            plot,
                             scan_key,
                             self.pd_dfs[sim_key][sid],
                             pd_key,
@@ -701,32 +616,68 @@ class HCTZParameterScan(HCTZSimulationExperiment):
                             "hctz" if dose_key == "hctz25" else "placebo",
                         )
 
-                ax.set_xlabel(
-                    scan_data["label"],
-                    fontdict=self.font,
-                )
-                ax.set_ylabel(
-                    f"{pd_key} {self.labels[sid]} [{self.units[sid].replace('dimensionless', '-')}]",
-                    fontdict=self.font,
-                )
-                if sid in self.bp_effects:
-                    ax.set_title("change against placebo", fontdict=self.font)
-
-                ax.tick_params(axis="x", labelsize=self.tick_font_size)
-                ax.tick_params(axis="y", labelsize=self.tick_font_size)
-
-                # set axis
-                # ax.set_ylim(bottom=0.0, top=1.05 * ymax)
-                # ax.set_ylim(bottom=0.0)
-                ax.set_xscale(scan_data["scale"])
-                ax.legend(fontsize=HCTZSimulationExperiment.legend_font_size)
-
-            figures[f"pd_{scan_key}"] = f
+            figures[f"pd_{scan_key}"] = chart
         return figures
+
+    def _scan_chart(self, columns: int) -> Chart:
+        """Get a chart of a row of panels of parameters over a scan, 6 x 5 in each.
+
+        Every panel has its legend inside, where it covers the least data.
+        """
+        return Chart(
+            6 * 72 * columns,
+            5 * 72,
+            columns=columns,
+            fonts={
+                "title": self.font["size"],
+                "title_weight": self.font["weight"],
+                "label": self.font["size"],
+                "label_weight": self.font["weight"],
+                "tick": self.tick_font_size,
+                "legend": self.legend_font_size,
+            },
+        )
+
+    def _draw_scan_curve(
+        self,
+        plot: ChartPlot,
+        x: Quantity,
+        y: Quantity,
+        y_lower: Quantity | None,
+        y_upper: Quantity | None,
+        *,
+        color: str,
+        label: str,
+        line: Literal["solid", "dashed"] = "solid",
+    ) -> None:
+        """Draw a parameter over the points of a scan, with the band of the draws."""
+        if y_lower is not None and y_upper is not None:
+            plot.band(
+                x.magnitude,
+                y_lower.magnitude,
+                y_upper.magnitude,
+                color=color,
+                fill_opacity=self.band_alpha,
+                line="none",
+            )
+        plot.curve(
+            x.magnitude,
+            y.magnitude,
+            line=line,
+            width=2.0,
+            marker="circle",
+            size=9.0,
+            color=color,
+            marker_edge="black",
+            marker_edge_width=2.0,
+            marker_fill="white",
+            label=label,
+            legend=label,
+        )
 
     def _plot_pd(
         self,
-        ax: matplotlib.axes.Axes,
+        plot: ChartPlot,
         scan_key: str,
         df: pd.DataFrame,
         pd_key: str,
@@ -739,28 +690,15 @@ class HCTZParameterScan(HCTZSimulationExperiment):
         y, y_lower, y_upper = self._summary(
             df, pd_key, df["unit"].values[0], self.units[sid]
         )
-        color = "black" if label == "hctz" else "darkgray"
-        if y_lower is not None and y_upper is not None:
-            ax.fill_between(
-                x.magnitude,
-                y_lower.magnitude,
-                y_upper.magnitude,
-                color=color,
-                alpha=self.band_alpha,
-                linewidth=0,
-            )
-        ax.plot(
-            x.magnitude,
-            y.magnitude,
-            marker="o",
-            linestyle="-" if label == "hctz" else "--",
-            linewidth=2.0,
-            color=color,
-            markeredgecolor="black",
-            markeredgewidth=2.0,
-            markerfacecolor="white",
-            markersize=9,
+        self._draw_scan_curve(
+            plot,
+            x,
+            y,
+            y_lower,
+            y_upper,
+            color="black" if label == "hctz" else "darkgray",
             label=label,
+            line="solid" if label == "hctz" else "dashed",
         )
 
 

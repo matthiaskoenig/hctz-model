@@ -1,6 +1,6 @@
 # Hydrochlorothiazide (HCTZ) body model
 
-Model `hctz_body`, SBML Level 3 Version 2, read from hctz\_body\_flat.xml, written by sbmlode 0.3.2.
+Model `hctz_body`, SBML Level 3 Version 2, read from hctz\_body\_flat.xml, written by sbmlsim-core 0.46.0.
 
 Hydrochlorothiazide (HCTZ) body model
 
@@ -166,11 +166,11 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{BO}_{\mathrm{\_Cti\_hctz}}$ | `BO__Cti_hctz` | hydrochlorothiazide (tissue, bone) | $\mathrm{BO}_{\mathrm{\_Vti}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{GO}_{\mathrm{\_Cpl\_hctz}}$ | `GO__Cpl_hctz` | hydrochlorothiazide (plasma, gonads) | $\mathrm{GO}_{\mathrm{\_Vpl\_hctz}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{GO}_{\mathrm{\_Cti\_hctz}}$ | `GO__Cti_hctz` | hydrochlorothiazide (tissue, gonads) | $\mathrm{GO}_{\mathrm{\_Vti}}$ | $0$ | mmol/l | concentration |
-| $\mathrm{FLUID}_{\mathrm{\_na}}$ | `FLUID__na` | Sodium (Na+) (ECF) | $\mathrm{FLUID}_{\mathrm{\_ECF}}$ | $139.941046660775$ | mmol/l | concentration |
-| $\mathrm{FLUID}_{\mathrm{\_na\_loop}}$ | `FLUID__na_loop` | Sodium (Na+) (renal tubule) | $\mathrm{FLUID}_{\mathrm{\_Vloop}}$ | $140.295139436904$ | mmol/l | concentration |
+| $\mathrm{FLUID}_{\mathrm{\_na}}$ | `FLUID__na` | Sodium (Na+) (ECF) | $\mathrm{FLUID}_{\mathrm{\_ECF}}$ | $139.941051142325$ | mmol/l | concentration |
+| $\mathrm{FLUID}_{\mathrm{\_na\_loop}}$ | `FLUID__na_loop` | Sodium (Na+) (renal tubule) | $\mathrm{FLUID}_{\mathrm{\_Vloop}}$ | $140.295116972459$ | mmol/l | concentration |
 | $\mathrm{FLUID}_{\mathrm{\_na\_urine}}$ | `FLUID__na_urine` | Sodium (Na+) (urine) | $\mathrm{FLUID}_{\mathrm{\_Vurine}}$ | $0$ | mmol | amount |
-| $\mathrm{FLUID}_{\mathrm{\_cl}}$ | `FLUID__cl` | Chloride (Cl-) (ECF) | $\mathrm{FLUID}_{\mathrm{\_ECF}}$ | $102.375558447522$ | mmol/l | concentration |
-| $\mathrm{FLUID}_{\mathrm{\_cl\_loop}}$ | `FLUID__cl_loop` | Chloride (Cl-) (renal tubule) | $\mathrm{FLUID}_{\mathrm{\_Vloop}}$ | $100.142772655399$ | mmol/l | concentration |
+| $\mathrm{FLUID}_{\mathrm{\_cl}}$ | `FLUID__cl` | Chloride (Cl-) (ECF) | $\mathrm{FLUID}_{\mathrm{\_ECF}}$ | $102.376241960077$ | mmol/l | concentration |
+| $\mathrm{FLUID}_{\mathrm{\_cl\_loop}}$ | `FLUID__cl_loop` | Chloride (Cl-) (renal tubule) | $\mathrm{FLUID}_{\mathrm{\_Vloop}}$ | $100.139429695792$ | mmol/l | concentration |
 | $\mathrm{FLUID}_{\mathrm{\_cl\_urine}}$ | `FLUID__cl_urine` | Chloride (Cl-) (urine) | $\mathrm{FLUID}_{\mathrm{\_Vurine}}$ | $0$ | mmol | amount |
 
 ## Parameters
@@ -374,19 +374,19 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{fu}_{\mathrm{ref\_hctz}}$ | `fu_ref_hctz` | reference fraction unbound hctz | $1$ | \- | ✓ |
 | $\mathrm{fu}_{\mathrm{hctz}}$ | `fu_hctz` | fraction unbound hctz |  | \- | ✓ |
 | $f_{\mathrm{reabsorbed\_hctz}}$ | `f_reabsorbed_hctz` | fraction reabsorbed hctz | $0$ | \- | ✓ |
-| $\mathrm{Kp}_{\mathrm{hctz}}$ | `Kp_hctz` | tissue to plasma coefficient hctz | $1.36015667679099$ | \- | ✓ |
-| $\mathrm{ftissue}_{\mathrm{hctz}}$ | `ftissue_hctz` | whole-body exchange hctz \[l/min\] | $0.0317692988614749$ | l/min | ✓ |
+| $\mathrm{Kp}_{\mathrm{hctz}}$ | `Kp_hctz` | tissue to plasma coefficient hctz | $1.37477667260178$ | \- | ✓ |
+| $\mathrm{ftissue}_{\mathrm{hctz}}$ | `ftissue_hctz` | whole-body exchange hctz \[l/min\] | $0.0296173265675948$ | l/min | ✓ |
 | $\mathrm{Vti}_{\mathrm{total\_ref\_hctz}}$ | `Vti_total_ref_hctz` | reference tissue volume of the organs hctz enters \[l\] | $35.5281724463884$ | l | ✓ |
 | $\mathrm{BP}_{\mathrm{hctz}}$ | `BP_hctz` | blood to plasma ratio hctz | $1.7$ | \- | ✓ |
 | $k_{\mathrm{bile}}$ | `k_bile` | transit bile to intestinal lumen \[1/min\] | $0.01$ | 1/min | ✓ |
-| $\mathrm{ka}_{\mathrm{hctz}}$ | `ka_hctz` | absorption hctz \[1/hr\] | $0.307841020366845$ | 1/hr | ✓ |
+| $\mathrm{ka}_{\mathrm{hctz}}$ | `ka_hctz` | absorption hctz \[1/hr\] | $0.304820535650641$ | 1/hr | ✓ |
 | $\mathrm{FED}$ | `FED` | fed state (0 fasted, 1 fed) | $0$ | \- | ✓ |
 | $\mathrm{IVDOSE}_{\mathrm{hctz}}$ | `IVDOSE_hctz` | intravenous dose hctz \[mg\] | $0$ | mg |  |
 | $\mathrm{ti}_{\mathrm{hctz}}$ | `ti_hctz` | injection time hctz \[s\] | $10$ | s | ✓ |
 | $\mathrm{Kiv}_{\mathrm{hctz}}$ | `Kiv_hctz` | injection rate hctz \[1/min\] |  | 1/min |  |
 | $\mathrm{Ri}_{\mathrm{hctz}}$ | `Ri_hctz` | infusion rate hctz \[mg/min\] | $0$ | mg/min | ✓ |
 | $\mathrm{PODOSE}_{\mathrm{hctz}}$ | `PODOSE_hctz` | oral dose hctz (tablet) \[mg\] | $0$ | mg |  |
-| $\mathrm{Ka}_{\mathrm{dis\_hctz}}$ | `Ka_dis_hctz` | dissolution rate hctz \[1/hr\] | $1.46649187054811$ | 1/hr | ✓ |
+| $\mathrm{Ka}_{\mathrm{dis\_hctz}}$ | `Ka_dis_hctz` | dissolution rate hctz \[1/hr\] | $1.52257558547455$ | 1/hr | ✓ |
 | $\mathrm{SOLDOSE}_{\mathrm{hctz}}$ | `SOLDOSE_hctz` | oral dose hctz (solution) \[mg\] | $0$ | mg |  |
 | $\mathrm{Ka}_{\mathrm{sol\_hctz}}$ | `Ka_sol_hctz` | application rate hctz (solution) \[1/hr\] | $60$ | 1/hr | ✓ |
 | $w_{\mathrm{arm\_sk}}$ | `w_arm_sk` | weight of venous outflow of the skin in the arm vein | $0.7$ | \- | ✓ |
@@ -430,7 +430,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{KI}_{\mathrm{\_f\_abcc4}}$ | `KI__f_abcc4` | activity ABCC4 | $1$ | \- | ✓ |
 | $\mathrm{KI}_{\mathrm{\_f\_tubular}}$ | `KI__f_tubular` | share of the tubular capacity which follows the renal function | $1$ | \- | ✓ |
 | $\mathrm{Rurine}_{\mathrm{hctz}}$ | `Rurine_hctz` | urinary excretion rate hctz \[mmole/min\] |  | mmol/min |  |
-| $\mathrm{KI}_{\mathrm{\_HCTZUP\_k}}$ | `KI__HCTZUP_k` | clearance per volume HCTZUP \[1/min\] | $0.362349245398128$ | 1/min | ✓ |
+| $\mathrm{KI}_{\mathrm{\_HCTZUP\_k}}$ | `KI__HCTZUP_k` | clearance per volume HCTZUP \[1/min\] | $0.362307377332097$ | 1/min | ✓ |
 | $\mathrm{KI}_{\mathrm{\_HCTZSEC\_k}}$ | `KI__HCTZSEC_k` | clearance HCTZSEC \[l/min\] | $10$ | l/min | ✓ |
 | $\mathrm{Cout}_{\mathrm{st\_hctz}}$ | `Cout_st_hctz` | outflow plasma concentration hctz stomach \[mM\] |  | mmol/l |  |
 | $\mathrm{ST}_{\mathrm{\_PS\_hctz}}$ | `ST__PS_hctz` | exchange plasma and tissue hctz \[l/min\] |  | l/min | ✓ |
@@ -473,7 +473,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{PA}_{\mathrm{\_PS\_hctz}}$ | `PA__PS_hctz` | exchange plasma and tissue hctz \[l/min\] |  | l/min | ✓ |
 | $\mathrm{PA}_{\mathrm{\_Cu\_ti\_hctz}}$ | `PA__Cu_ti_hctz` | unbound concentration hctz tissue pancreas \[mM\] |  | mmol/l |  |
 | $\mathrm{Cout}_{\mathrm{mu\_hctz}}$ | `Cout_mu_hctz` | outflow plasma concentration hctz muscle \[mM\] |  | mmol/l |  |
-| $\mathrm{MU}_{\mathrm{\_kps\_hctz}}$ | `MU__kps_hctz` | exchange per volume plasma and tissue hctz \[1/min\] | $0.0215555200253895$ | 1/min | ✓ |
+| $\mathrm{MU}_{\mathrm{\_kps\_hctz}}$ | `MU__kps_hctz` | exchange per volume plasma and tissue hctz \[1/min\] | $0.021790232300119$ | 1/min | ✓ |
 | $\mathrm{MU}_{\mathrm{\_PS\_hctz}}$ | `MU__PS_hctz` | exchange plasma and tissue hctz \[l/min\] |  | l/min | ✓ |
 | $\mathrm{MU}_{\mathrm{\_Cu\_ti\_hctz}}$ | `MU__Cu_ti_hctz` | unbound concentration hctz tissue muscle \[mM\] |  | mmol/l |  |
 | $\mathrm{Cout}_{\mathrm{sk\_hctz}}$ | `Cout_sk_hctz` | outflow plasma concentration hctz skin \[mM\] |  | mmol/l |  |
@@ -492,11 +492,11 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{FLUID}_{\mathrm{\_f\_TBW}}$ | `FLUID__f_TBW` | Total body water (TBW) fraction of bodyweight | $0.55$ | l/kg | ✓ |
 | $\mathrm{FLUID}_{\mathrm{\_f\_ECF}}$ | `FLUID__f_ECF` | ECF fraction of TBW | $0.33$ | \- | ✓ |
 | $\mathrm{FLUID}_{\mathrm{\_ECF\_ref}}$ | `FLUID__ECF_ref` | Reference extracellular fluid volume (ECF) |  | l |  |
-| $\mathrm{FLUID}_{\mathrm{\_Psys\_ref}}$ | `FLUID__Psys_ref` | Reference systolic blood pressure | $120$ | (133.322 N)/m<sup>2</sup> | ✓ |
-| $\mathrm{FLUID}_{\mathrm{\_Pdia\_ref}}$ | `FLUID__Pdia_ref` | Reference diastolic blood pressure | $80$ | (133.322 N)/m<sup>2</sup> | ✓ |
-| $\mathrm{FLUID}_{\mathrm{\_bp\_systolic}}$ | `FLUID__bp_systolic` | Systolic blood pressure |  | (133.322 N)/m<sup>2</sup> |  |
-| $\mathrm{FLUID}_{\mathrm{\_bp\_diastolic}}$ | `FLUID__bp_diastolic` | Diastolic blood pressure |  | (133.322 N)/m<sup>2</sup> |  |
-| $\mathrm{FLUID}_{\mathrm{\_bp\_mean}}$ | `FLUID__bp_mean` | Mean arterial pressure |  | (133.322 N)/m<sup>2</sup> |  |
+| $\mathrm{FLUID}_{\mathrm{\_Psys\_ref}}$ | `FLUID__Psys_ref` | Reference systolic blood pressure | $120$ | (133.32239 N)/m<sup>2</sup> | ✓ |
+| $\mathrm{FLUID}_{\mathrm{\_Pdia\_ref}}$ | `FLUID__Pdia_ref` | Reference diastolic blood pressure | $80$ | (133.32239 N)/m<sup>2</sup> | ✓ |
+| $\mathrm{FLUID}_{\mathrm{\_bp\_systolic}}$ | `FLUID__bp_systolic` | Systolic blood pressure |  | (133.32239 N)/m<sup>2</sup> |  |
+| $\mathrm{FLUID}_{\mathrm{\_bp\_diastolic}}$ | `FLUID__bp_diastolic` | Diastolic blood pressure |  | (133.32239 N)/m<sup>2</sup> |  |
+| $\mathrm{FLUID}_{\mathrm{\_bp\_mean}}$ | `FLUID__bp_mean` | Mean arterial pressure |  | (133.32239 N)/m<sup>2</sup> |  |
 | $\mathrm{FLUID}_{\mathrm{\_Mr\_nacl}}$ | `FLUID__Mr_nacl` | Molecular weight sodium chloride | $58.44$ | g/mol | ✓ |
 | $\mathrm{FLUID}_{\mathrm{\_Mr\_na}}$ | `FLUID__Mr_na` | Molecular weight sodium | $22.99$ | g/mol | ✓ |
 | $\mathrm{FLUID}_{\mathrm{\_Mr\_cl}}$ | `FLUID__Mr_cl` | Molecular weight chloride | $35.45$ | g/mol | ✓ |
@@ -504,23 +504,23 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{FLUID}_{\mathrm{\_vin\_cl}}$ | `FLUID__vin_cl` | Cl uptake via food |  | mmol/min |  |
 | $\mathrm{FLUID}_{\mathrm{\_vin\_h2o}}$ | `FLUID__vin_h2o` | H2O uptake via food | $0.00159722222222222$ | l/min | ✓ |
 | $\mathrm{FLUID}_{\mathrm{\_vout\_h2o}}$ | `FLUID__vout_h2o` | H2O loss without urine | $0.000625$ | l/min | ✓ |
-| $\mathrm{FLUID}_{\mathrm{\_k\_na}}$ | `FLUID__k_na` |  | $0.00065800648455606$ | l/min | ✓ |
-| $\mathrm{FLUID}_{\mathrm{\_k\_cl}}$ | `FLUID__k_cl` |  | $0.00376049881572118$ | l/min | ✓ |
-| $\mathrm{FLUID}_{\mathrm{\_k\_h2o}}$ | `FLUID__k_h2o` |  | $\mathrm{NaN}$ | l/ml |  |
+| $\mathrm{FLUID}_{\mathrm{\_k\_na}}$ | `FLUID__k_na` | sodium excretion constant (urine) | $0.000658030345475343$ | l/min | ✓ |
+| $\mathrm{FLUID}_{\mathrm{\_k\_cl}}$ | `FLUID__k_cl` | chloride excretion constant (urine) | $0.00376561783985886$ | l/min | ✓ |
+| $\mathrm{FLUID}_{\mathrm{\_k\_h2o}}$ | `FLUID__k_h2o` | baseline fractional excretion of water | $\mathrm{NaN}$ | l/ml | ✓ |
 | $\mathrm{FLUID}_{\mathrm{\_h2o\_reabsorption}}$ | `FLUID__h2o_reabsorption` | H2O reabsorption from the renal tubule |  | l/min |  |
-| $\mathrm{FLUID}_{\mathrm{\_diuresis}}$ | `FLUID__diuresis` |  |  | l/min |  |
+| $\mathrm{FLUID}_{\mathrm{\_diuresis}}$ | `FLUID__diuresis` | urine flow (diuresis) |  | l/min |  |
 | $\mathrm{FLUID}_{\mathrm{\_f\_h2o\_max}}$ | `FLUID__f_h2o_max` | maximal fractional excretion of water | $0.3$ | \- | ✓ |
-| $\mathrm{FLUID}_{\mathrm{\_counter\_gamma}}$ | `FLUID__counter_gamma` |  | $5$ | \- | ✓ |
-| $\mathrm{FLUID}_{\mathrm{\_E50\_hctz\_nacl}}$ | `FLUID__E50_hctz_nacl` |  | $7.47394627108756 \times 10^{-5}$ | mmol/l | ✓ |
-| $\mathrm{FLUID}_{\mathrm{\_Emax\_hctz\_na}}$ | `FLUID__Emax_hctz_na` |  | $1.82023051317122$ | \- | ✓ |
-| $\mathrm{FLUID}_{\mathrm{\_Emax\_hctz\_cl}}$ | `FLUID__Emax_hctz_cl` |  | $0.511521048025687$ | \- | ✓ |
-| $\mathrm{FLUID}_{\mathrm{\_f\_ECF\_start}}$ | `FLUID__f_ECF_start` | extracellular fluid at the start over its reference | $0.999840620430365$ | \- | ✓ |
-| $\mathrm{FLUID}_{\mathrm{\_na\_ref}}$ | `FLUID__na_ref` |  | $140$ | mmol/l | ✓ |
-| $\mathrm{FLUID}_{\mathrm{\_cl\_ref}}$ | `FLUID__cl_ref` |  | $102$ | mmol/l | ✓ |
+| $\mathrm{FLUID}_{\mathrm{\_counter\_gamma}}$ | `FLUID__counter_gamma` | exponent of the counter-regulation | $5$ | \- | ✓ |
+| $\mathrm{FLUID}_{\mathrm{\_E50\_hctz\_nacl}}$ | `FLUID__E50_hctz_nacl` | EC50 of HCTZ on the sodium and chloride excretion | $7.44909490761744 \times 10^{-5}$ | mmol/l | ✓ |
+| $\mathrm{FLUID}_{\mathrm{\_Emax\_hctz\_na}}$ | `FLUID__Emax_hctz_na` | Emax of HCTZ on the sodium excretion | $1.81903476964787$ | \- | ✓ |
+| $\mathrm{FLUID}_{\mathrm{\_Emax\_hctz\_cl}}$ | `FLUID__Emax_hctz_cl` | Emax of HCTZ on the chloride excretion | $0.510123336583211$ | \- | ✓ |
+| $\mathrm{FLUID}_{\mathrm{\_f\_ECF\_start}}$ | `FLUID__f_ECF_start` | extracellular fluid at the start over its reference | $0.999840632549689$ | \- | ✓ |
+| $\mathrm{FLUID}_{\mathrm{\_na\_ref}}$ | `FLUID__na_ref` | reference sodium concentration | $140$ | mmol/l | ✓ |
+| $\mathrm{FLUID}_{\mathrm{\_cl\_ref}}$ | `FLUID__cl_ref` | reference chloride concentration | $102$ | mmol/l | ✓ |
 | $\mathrm{FLUID}_{\mathrm{\_GFR}}$ | `FLUID__GFR` | glomerular filtration rate |  | ml/min |  |
-| $\mathrm{FLUID}_{\mathrm{\_vout\_na}}$ | `FLUID__vout_na` |  |  | mg/min |  |
-| $\mathrm{FLUID}_{\mathrm{\_vout\_cl}}$ | `FLUID__vout_cl` |  |  | mg/min |  |
-| $\mathrm{FLUID}_{\mathrm{\_H2O\_UPTAKE}}$ | `FLUID__H2O_UPTAKE` |  |  | l/min |  |
+| $\mathrm{FLUID}_{\mathrm{\_vout\_na}}$ | `FLUID__vout_na` | sodium excretion rate (mass) |  | mg/min |  |
+| $\mathrm{FLUID}_{\mathrm{\_vout\_cl}}$ | `FLUID__vout_cl` | chloride excretion rate (mass) |  | mg/min |  |
+| $\mathrm{FLUID}_{\mathrm{\_H2O\_UPTAKE}}$ | `FLUID__H2O_UPTAKE` | water uptake (counter-regulated) |  | l/min |  |
 | $\mathrm{FLUID}_{\mathrm{\_hctz\_urine\_excretion}}$ | `FLUID__hctz_urine_excretion` | HCTZ concentration in excreted urine |  | mmol/l |  |
 
 ## Initial assignments and assignment rules

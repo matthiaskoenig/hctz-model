@@ -154,10 +154,11 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +182,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -319,21 +318,2017 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">Fig1_2</span>
       <span class="exp">
-<a href="Knauf1995_Fig1_2.svg">svg</a>      </span>
+<a href="Knauf1995_Fig1_2.svg">svg</a><a href="Knauf1995_Fig1_2.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Knauf1995_Fig1_2.svg" alt="Fig1_2">
-    </figure>
+    <figure data-figure="Fig1_2">
+<svg width="1008" height="360" viewBox="0 0 1008 360" class="sbmlsim-figure" role="img" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>Knauf1995 Fig1_2</title><defs><clipPath id="sbmlsim-853b584a678b-p0-clip-0"><rect x="64.62" y="0" width="399.14" height="243"/></clipPath><rect id="sbmlsim-853b584a678b-p0-marker-0" x="-3" y="-3" width="6" height="6" fill="#000000" stroke="#000000" stroke-width="1"/><clipPath id="sbmlsim-853b584a678b-p1-clip-0"><rect x="55.16" y="0" width="399.14" height="243"/></clipPath><rect id="sbmlsim-853b584a678b-p1-marker-0" x="-3" y="-3" width="6" height="6" fill="#000000" stroke="#000000" stroke-width="1"/></defs><g class="charton-background"><rect x="0" y="0" width="1008" height="360" fill="#ffffff"/></g><g class="sbmlsim-figure-title"><text x="531.63" y="25" font-size="25" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1b1f24">Knauf1995 Fig1_2</text></g><svg class="sbmlsim-plot" data-plot="p0" x="8" y="58" width="474" height="294" overflow="visible"><g class="charton-plot" clip-path="url(#sbmlsim-853b584a678b-p0-clip-0)"><g class="sbmlsim-element sbmlsim-curve" data-element="e0" data-legend="Sim"><g class="charton-mark charton-mark-path"><path d="M82.76 231.95L244.25 163.59L245.02 163.24L245.64 162.91L246.43 162.36L247.31 161.63L249.68 159.34L253.36 155.45L266.14 141.62L273.33 134.05L277.6 129.67L281.76 125.51L286.16 121.19L290.23 117.31L294.64 113.21L299.04 109.21L303.45 105.32L308.04 101.37L312.64 97.54L317.23 93.8L322.34 89.76L326.97 86.2L332.37 82.15L337.77 78.21L343.94 73.82L350.11 69.54L357.06 64.83L363.62 60.49L370.57 55.97L377.52 51.53L385.63 46.45L393.74 41.44L401.85 36.51L409.96 31.66L418.07 26.87L427.34 21.46L436.61 16.14L445.61 11.05" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e1" data-legend="25 mg hctz (n=1)"><g class="charton-mark charton-mark-path"><path d="M244.03 169.09L250.75 166.53L257.47 163L264.19 151.94L270.9 129.24L277.62 119.28L284.34 107.81L291.06 83.88L297.78 75.15L304.5 64.91L311.22 53.85L317.94 44.03L324.66 37.62L405.3 16.33" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.7 1.6" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-853b584a678b-p0-marker-0" x="244.03" y="169.09"/><use href="#sbmlsim-853b584a678b-p0-marker-0" x="250.75" y="166.53"/><use href="#sbmlsim-853b584a678b-p0-marker-0" x="257.47" y="163"/><use href="#sbmlsim-853b584a678b-p0-marker-0" x="264.19" y="151.94"/><use href="#sbmlsim-853b584a678b-p0-marker-0" x="270.9" y="129.24"/><use href="#sbmlsim-853b584a678b-p0-marker-0" x="277.62" y="119.28"/><use href="#sbmlsim-853b584a678b-p0-marker-0" x="284.34" y="107.81"/><use href="#sbmlsim-853b584a678b-p0-marker-0" x="291.06" y="83.88"/><use href="#sbmlsim-853b584a678b-p0-marker-0" x="297.78" y="75.15"/><use href="#sbmlsim-853b584a678b-p0-marker-0" x="304.5" y="64.91"/><use href="#sbmlsim-853b584a678b-p0-marker-0" x="311.22" y="53.85"/><use href="#sbmlsim-853b584a678b-p0-marker-0" x="317.94" y="44.03"/><use href="#sbmlsim-853b584a678b-p0-marker-0" x="324.66" y="37.62"/><use href="#sbmlsim-853b584a678b-p0-marker-0" x="405.3" y="16.33"/></g></g></g><g class="charton-axis charton-axis-x" data-axis="x"><g class="charton-axis-line"><path d="M64.62 243L463.75 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M109.64 243L109.64 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M176.83 243L176.83 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M244.03 243L244.03 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M311.22 243L311.22 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M378.42 243L378.42 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M445.61 243L445.61 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="109.64" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">-20</text><text x="176.83" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">-10</text><text x="244.03" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">0</text><text x="311.22" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">10</text><text x="378.42" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">20</text><text x="445.61" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">30</text></g><g class="charton-axis-title"><text x="264.19" y="276" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="hanging">time [h]</text></g></g><g class="charton-axis charton-axis-y" data-axis="y"><g class="charton-axis-line"><path d="M64.62 0L64.62 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M64.62 231.95L59.62 231.95" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M64.62 180.6L59.62 180.6" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M64.62 129.24L59.62 129.24" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M64.62 77.89L59.62 77.89" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M64.62 26.53L59.62 26.53" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="56.62" y="231.95" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">0</text><text x="56.62" y="180.6" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">100</text><text x="56.62" y="129.24" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">200</text><text x="56.62" y="77.89" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">300</text><text x="56.62" y="26.53" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">400</text></g><g class="charton-axis-title"><text x="9" y="121.5" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 9 121.5)">Sodium urine [mmol]</text></g></g></svg><svg class="sbmlsim-plot" data-plot="p1" x="536.34" y="58" width="464" height="294" overflow="visible"><g class="charton-plot" clip-path="url(#sbmlsim-853b584a678b-p1-clip-0)"><g class="sbmlsim-element sbmlsim-curve" data-element="e2" data-legend="Sim"><g class="charton-mark charton-mark-path"><path d="M73.3 231.95L234.6 231.95L234.74 231.94L234.84 231.87L234.95 231.69L235.12 231.05L235.51 227.96L236.82 208.87L237.54 200.86L237.89 197.95L238.29 195.31L238.73 193L239.21 191.03L239.83 189.15L240.58 187.51L240.99 186.82L241.46 186.18L241.92 185.66L242.45 185.17L243.04 184.73L243.64 184.38L244.3 184.08L244.96 183.85L245.79 183.64L246.58 183.51L246.98 183.46L247.48 183.42L247.87 183.41L248.37 183.4L248.97 183.41L249.66 183.44L250.36 183.5L251 183.57L251.75 183.67L252.5 183.79L253.99 184.09L255.64 184.49L257.28 184.94L259.15 185.52L261.17 186.2L264.32 187.35L268.36 188.92L286.87 196.41L291.28 198.16L295.01 199.62L299.1 201.17L303.18 202.67L306.75 203.92L310.32 205.12L313.65 206.18L316.74 207.12L319.82 208.01L322.91 208.85L326 209.64L329.08 210.39L332.17 211.09L335.25 211.75L339.11 212.51L342.97 213.21L345.28 213.61L347.6 213.99L351.84 214.63L354.16 214.96L356.48 215.27L361.11 215.85L365.75 216.39L368.06 216.64L371.54 217L377.33 217.55L383.13 218.07L390.08 218.64L397.03 219.17L405.14 219.75L414.41 220.39L424.84 221.08L436.15 221.8" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e3" data-legend="25 mg hctz (n=1)"><g class="charton-mark charton-mark-path"><path d="M113.62 228.24L194.25 224.16L241.29 221.75L248.01 215.33L254.73 151.26L258.09 40.47L261.45 11.05L268.17 140.78L271.53 147.18L274.88 134.36L278.24 42.31L281.6 15.26L284.96 65.77L288.32 151.16L295.04 164.19L301.76 147.09L308.48 155.61L315.2 189.27L395.84 223.63" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.7 1.6" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-853b584a678b-p1-marker-0" x="113.62" y="228.24"/><use href="#sbmlsim-853b584a678b-p1-marker-0" x="194.25" y="224.16"/><use href="#sbmlsim-853b584a678b-p1-marker-0" x="241.29" y="221.75"/><use href="#sbmlsim-853b584a678b-p1-marker-0" x="248.01" y="215.33"/><use href="#sbmlsim-853b584a678b-p1-marker-0" x="254.73" y="151.26"/><use href="#sbmlsim-853b584a678b-p1-marker-0" x="258.09" y="40.47"/><use href="#sbmlsim-853b584a678b-p1-marker-0" x="261.45" y="11.05"/><use href="#sbmlsim-853b584a678b-p1-marker-0" x="268.17" y="140.78"/><use href="#sbmlsim-853b584a678b-p1-marker-0" x="271.53" y="147.18"/><use href="#sbmlsim-853b584a678b-p1-marker-0" x="274.88" y="134.36"/><use href="#sbmlsim-853b584a678b-p1-marker-0" x="278.24" y="42.31"/><use href="#sbmlsim-853b584a678b-p1-marker-0" x="281.6" y="15.26"/><use href="#sbmlsim-853b584a678b-p1-marker-0" x="284.96" y="65.77"/><use href="#sbmlsim-853b584a678b-p1-marker-0" x="288.32" y="151.16"/><use href="#sbmlsim-853b584a678b-p1-marker-0" x="295.04" y="164.19"/><use href="#sbmlsim-853b584a678b-p1-marker-0" x="301.76" y="147.09"/><use href="#sbmlsim-853b584a678b-p1-marker-0" x="308.48" y="155.61"/><use href="#sbmlsim-853b584a678b-p1-marker-0" x="315.2" y="189.27"/><use href="#sbmlsim-853b584a678b-p1-marker-0" x="395.84" y="223.63"/></g></g></g><g class="charton-axis charton-axis-x" data-axis="x"><g class="charton-axis-line"><path d="M55.16 243L454.3 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M100.18 243L100.18 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M167.37 243L167.37 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M234.57 243L234.57 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M301.76 243L301.76 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M368.96 243L368.96 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M436.15 243L436.15 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="100.18" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">-20</text><text x="167.37" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">-10</text><text x="234.57" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">0</text><text x="301.76" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">10</text><text x="368.96" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">20</text><text x="436.15" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">30</text></g><g class="charton-axis-title"><text x="254.73" y="276" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="hanging">time [h]</text></g></g><g class="charton-axis charton-axis-y" data-axis="y"><g class="charton-axis-line"><path d="M55.16 0L55.16 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M55.16 207.04L50.16 207.04" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M55.16 151.19L50.16 151.19" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M55.16 95.35L50.16 95.35" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M55.16 39.5L50.16 39.5" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="47.16" y="207.04" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">10</text><text x="47.16" y="151.19" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">20</text><text x="47.16" y="95.35" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">30</text><text x="47.16" y="39.5" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">40</text></g><g class="charton-axis-title"><text x="9" y="121.5" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 9 121.5)">Sodium excretion [mmol/h]</text></g></g></svg><g class="sbmlsim-legend" data-plot="p0"><rect class="sbmlsim-legend-frame" x="78.62" y="64" width="121.67" height="44" rx="2" fill="#ffffff" fill-opacity="0.85" stroke="#e3e6ea" stroke-width="1"/><g class="sbmlsim-legend-entry" data-legend="Sim"><g class="sbmlsim-legend-swatch" transform="translate(84.62 78)"><path d="M0 0L24 0" fill="none" stroke="#000000" stroke-width="2"/></g><text class="sbmlsim-legend-label" x="114.62" y="78" font-size="10" fill="#1b1f24" dominant-baseline="central">Sim</text></g><g class="sbmlsim-legend-entry" data-legend="25 mg hctz (n=1)"><g class="sbmlsim-legend-swatch" transform="translate(84.62 94)"><path d="M0 0L24 0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.7 1.6"/><rect x="9" y="-3" width="6" height="6" fill="#000000" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="114.62" y="94" font-size="10" fill="#1b1f24" dominant-baseline="central">25 mg hctz (n=1)</text></g></g><g class="sbmlsim-legend" data-plot="p1"><rect class="sbmlsim-legend-frame" x="862.97" y="64" width="121.67" height="44" rx="2" fill="#ffffff" fill-opacity="0.85" stroke="#e3e6ea" stroke-width="1"/><g class="sbmlsim-legend-entry" data-legend="Sim"><g class="sbmlsim-legend-swatch" transform="translate(868.97 78)"><path d="M0 0L24 0" fill="none" stroke="#000000" stroke-width="2"/></g><text class="sbmlsim-legend-label" x="898.97" y="78" font-size="10" fill="#1b1f24" dominant-baseline="central">Sim</text></g><g class="sbmlsim-legend-entry" data-legend="25 mg hctz (n=1)"><g class="sbmlsim-legend-swatch" transform="translate(868.97 94)"><path d="M0 0L24 0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.7 1.6"/><rect x="9" y="-3" width="6" height="6" fill="#000000" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="898.97" y="94" font-size="10" fill="#1b1f24" dominant-baseline="central">25 mg hctz (n=1)</text></g></g></svg>
+  <script type="application/json" data-figure-spec="Fig1_2">{
+  "contract": "figure/1",
+  "width": 1008.0,
+  "height": 360.0,
+  "title": "Knauf1995 Fig1_2",
+  "fonts": {
+    "title": 25.0,
+    "label": 18.0,
+    "tick": 15.0,
+    "tick_y": 15.0,
+    "legend": 10.0,
+    "title_weight": "bold",
+    "label_weight": "bold"
+  },
+  "grid": {
+    "rows": 1,
+    "columns": 2,
+    "wspace": 0.3,
+    "hspace": 0.3
+  },
+  "legend": {
+    "scope": "plot",
+    "position": "inside"
+  },
+  "plots": [
+    {
+      "id": "p0",
+      "row": 0,
+      "column": 0,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time",
+        "unit": "h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "Sodium urine",
+        "unit": "mmol",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e0",
+          "kind": "curve",
+          "label": "Sim",
+          "legend": "Sim",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            -24.0,
+            0.03297081926731001,
+            0.14823652867969106,
+            0.2397259758908111,
+            0.35735526516225113,
+            0.48824683485125886,
+            0.8416540730115798,
+            1.3892086165390234,
+            3.291252925615341,
+            4.360716455739414,
+            4.996184820759159,
+            5.615192292464523,
+            6.270788968351963,
+            6.875955130709599,
+            7.531551806597038,
+            8.187148482484478,
+            8.843830308301206,
+            9.527083828294447,
+            10.210337348287688,
+            10.89359086828093,
+            11.654635074175864,
+            12.343509478543107,
+            13.147196283638223,
+            13.950883088733342,
+            14.869382294556331,
+            15.787881500379322,
+            16.82119310693019,
+            17.797719333688942,
+            18.832272581383464,
+            19.866825829077985,
+            21.073804618054925,
+            22.28078340703187,
+            23.48776219600881,
+            24.69474098498575,
+            25.90171977396269,
+            27.28112410422205,
+            28.660528434481414,
+            30.0
+          ],
+          "y": [
+            0.0,
+            133.12123107302244,
+            133.79243779055903,
+            134.44536662369208,
+            135.50745514568584,
+            136.92780680137648,
+            141.40112057429255,
+            148.96482557149398,
+            175.89792793946265,
+            190.63751094851239,
+            199.15945570963044,
+            207.27635601463888,
+            215.6698507731746,
+            223.23081030806384,
+            231.21968234058178,
+            238.99997236214455,
+            246.58721272127775,
+            254.26789171349483,
+            261.738093896823,
+            269.0071042689944,
+            276.88017521721275,
+            283.8169489621363,
+            291.70006710295786,
+            299.3773494225465,
+            307.92575565123303,
+            316.2611793365108,
+            325.41650512922877,
+            333.88087145516494,
+            342.67542848972516,
+            351.3145094377597,
+            361.22110544732345,
+            370.96326058063863,
+            380.5575981984073,
+            390.0161807406554,
+            399.34760729773717,
+            409.8640621063419,
+            420.2284587945175,
+            430.15126610435465
+          ]
+        },
+        {
+          "id": "e1",
+          "kind": "curve",
+          "label": "25 mg hctz (n=1)",
+          "legend": "25 mg hctz (n=1)",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            9.0,
+            10.0,
+            11.0,
+            12.0,
+            24.0
+          ],
+          "y": [
+            122.401398798956,
+            127.400463466684,
+            134.266756763979,
+            155.800205391331,
+            199.999618231725,
+            219.399745742329,
+            241.733189788462,
+            288.333161537609,
+            305.333302791871,
+            325.266760581662,
+            346.800209209014,
+            365.933098927612,
+            378.399360156372,
+            419.865693921103
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1",
+      "row": 0,
+      "column": 1,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time",
+        "unit": "h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "Sodium excretion",
+        "unit": "mmol/h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e2",
+          "kind": "curve",
+          "label": "Sim",
+          "legend": "Sim",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            -24.0,
+            0.004124317436094316,
+            0.02541263403290562,
+            0.041123623272024665,
+            0.05674708146857104,
+            0.08288692352889104,
+            0.13952324799291774,
+            0.33557206344531776,
+            0.4424347854601062,
+            0.49479141333570925,
+            0.5536926196957628,
+            0.6191384045402666,
+            0.691128767869221,
+            0.7827528666515263,
+            0.8940107008871829,
+            0.9562946291502612,
+            1.0251673089621098,
+            1.0940399887739582,
+            1.1727516228446424,
+            1.2613022111741619,
+            1.3498527995036813,
+            1.4482423420920365,
+            1.5466318846803915,
+            1.6696912083769726,
+            1.7879517140460317,
+            1.8470819668805614,
+            1.9209947829237233,
+            1.9801250357582527,
+            2.0540378518014144,
+            2.142733231053209,
+            2.2462111735136356,
+            2.349689115974062,
+            2.4459858533589376,
+            2.5572052049716225,
+            2.668424556584307,
+            2.8908632598096764,
+            3.1355458333575825,
+            3.3802284069054886,
+            3.658356683875487,
+            3.959368014674313,
+            4.427607862583598,
+            5.0296305241812505,
+            7.783704374246054,
+            8.439301050133492,
+            8.99566442385526,
+            9.603000886071474,
+            10.210337348287688,
+            10.741756752726875,
+            11.273176157166063,
+            11.769447474903737,
+            12.228697077815234,
+            12.687946680726728,
+            13.147196283638223,
+            13.60644588654972,
+            14.065695489461215,
+            14.524945092372711,
+            14.984194695284206,
+            15.558256698923575,
+            16.132318702562944,
+            16.476755904746565,
+            16.82119310693019,
+            17.4528682511241,
+            17.797719333688942,
+            18.142570416253783,
+            18.832272581383464,
+            19.521974746513145,
+            19.866825829077985,
+            20.384102452925244,
+            21.246230159337347,
+            22.108357865749447,
+            23.14291111344397,
+            24.17746436113849,
+            25.38444315011543,
+            26.763847480374793,
+            28.315677351916573,
+            30.0
+          ],
+          "y": [
+            5.5391066573934316,
+            5.539106731813706,
+            5.541396987875641,
+            5.554553696217135,
+            5.5870945601999455,
+            5.701481830051623,
+            6.254163741442637,
+            9.672034288181143,
+            11.106986590785382,
+            11.628003458069905,
+            12.100401396302154,
+            12.513958469894407,
+            12.8665500149083,
+            13.2033575096917,
+            13.496517654553003,
+            13.621548452936986,
+            13.735620116734802,
+            13.829477361676304,
+            13.917122001730936,
+            13.995967993883191,
+            14.05833042466883,
+            14.11235604915316,
+            14.153533398002633,
+            14.190617500845676,
+            14.214092090821437,
+            14.222076401136524,
+            14.228975305453767,
+            14.232248743329842,
+            14.233785704961319,
+            14.232218521949191,
+            14.226153870572745,
+            14.21599299806636,
+            14.203216268743864,
+            14.184846453461022,
+            14.162951638576255,
+            14.109809945916885,
+            14.038983040504911,
+            13.957380634579891,
+            13.853937714724669,
+            13.73180421293193,
+            13.526528021899052,
+            13.245550473638112,
+            11.903815590718516,
+            11.589699378289072,
+            11.328530161456769,
+            11.051081930126774,
+            10.783573920458732,
+            10.55907269585702,
+            10.344541852761106,
+            10.153867039113635,
+            9.986107063938695,
+            9.826892923078773,
+            9.676280603195304,
+            9.534210322471965,
+            9.400521460268973,
+            9.274968664409643,
+            9.15723812362514,
+            9.0205126682363,
+            8.8946374333088,
+            8.823967606118922,
+            8.756709309412509,
+            8.641599869562675,
+            8.582918326302243,
+            8.526941001453404,
+            8.422395072623289,
+            8.32661696372594,
+            8.281625746787551,
+            8.217356633683934,
+            8.117735693281288,
+            8.025910610891163,
+            7.923836108602027,
+            7.828558834079922,
+            7.723713582619814,
+            7.609748288992716,
+            7.486519960988933,
+            7.35668285437586
+          ]
+        },
+        {
+          "id": "e3",
+          "kind": "curve",
+          "label": "25 mg hctz (n=1)",
+          "legend": "25 mg hctz (n=1)",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            -18.0,
+            -6.0,
+            1.0,
+            2.0,
+            3.0,
+            3.5,
+            4.0,
+            5.0,
+            5.5,
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            9.0,
+            10.0,
+            11.0,
+            12.0,
+            24.0
+          ],
+          "y": [
+            6.20499371239084,
+            6.93412236019973,
+            7.36597826617996,
+            8.5163582529027,
+            19.9882869416026,
+            39.8262994084351,
+            45.0950449205848,
+            21.8642894591096,
+            20.7192261252521,
+            23.0146407071681,
+            39.4970405334224,
+            44.3410285896336,
+            35.2954478366559,
+            20.0059037427183,
+            17.6733013294095,
+            20.7351186065196,
+            19.2095553594939,
+            13.1815918181844,
+            7.02964967978968
+          ]
+        }
+      ]
+    }
+  ]
+}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">Fig3</span>
       <span class="exp">
-<a href="Knauf1995_Fig3.svg">svg</a>      </span>
+<a href="Knauf1995_Fig3.svg">svg</a><a href="Knauf1995_Fig3.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Knauf1995_Fig3.svg" alt="Fig3">
-    </figure>
+    <figure data-figure="Fig3">
+<svg width="1008" height="360" viewBox="0 0 1008 360" class="sbmlsim-figure" role="img" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>Knauf1995 Fig3</title><defs><clipPath id="sbmlsim-7291c72d0515-p0-clip-0"><rect x="82.63" y="0" width="391.01" height="243"/></clipPath><rect id="sbmlsim-7291c72d0515-p0-marker-0" x="-3" y="-3" width="6" height="6" fill="#00441b" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p0-marker-1" x="-3" y="-3" width="6" height="6" fill="#005f26" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p0-marker-2" x="-3" y="-3" width="6" height="6" fill="#006b2b" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p0-marker-3" x="-3" y="-3" width="6" height="6" fill="#097532" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p0-marker-4" x="-3" y="-3" width="6" height="6" fill="#127c39" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p0-marker-5" x="-3" y="-3" width="6" height="6" fill="#1e8741" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p0-marker-6" x="-3" y="-3" width="6" height="6" fill="#2e964d" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p0-marker-7" x="-3" y="-3" width="6" height="6" fill="#38a156" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p0-marker-8" x="-3" y="-3" width="6" height="6" fill="#40aa5d" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p0-marker-9" x="-3" y="-3" width="6" height="6" fill="#43ac5e" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p0-marker-10" x="-3" y="-3" width="6" height="6" fill="#65bd6f" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p0-marker-11" x="-3" y="-3" width="6" height="6" fill="#68be70" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p0-marker-12" x="-3" y="-3" width="6" height="6" fill="#7dc87e" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p0-marker-13" x="-3" y="-3" width="6" height="6" fill="#84cc83" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p0-marker-14" x="-3" y="-3" width="6" height="6" fill="#87cd86" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p0-marker-15" x="-3" y="-3" width="6" height="6" fill="#91d28e" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p0-marker-16" x="-3" y="-3" width="6" height="6" fill="#95d391" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p0-marker-17" x="-3" y="-3" width="6" height="6" fill="#98d594" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p0-marker-18" x="-3" y="-3" width="6" height="6" fill="#b6e2af" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p0-marker-19" x="-3" y="-3" width="6" height="6" fill="#bce4b5" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p0-marker-20" x="-3" y="-3" width="6" height="6" fill="#caeac3" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p0-marker-21" x="-3" y="-3" width="6" height="6" fill="#ceecc8" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p0-marker-22" x="-3" y="-3" width="6" height="6" fill="#dbf1d5" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p0-marker-23" x="-3" y="-3" width="6" height="6" fill="#000000" stroke="#000000" stroke-width="1"/><clipPath id="sbmlsim-7291c72d0515-p1-clip-0"><rect x="82.63" y="0" width="391.01" height="243"/></clipPath><rect id="sbmlsim-7291c72d0515-p1-marker-0" x="-3" y="-3" width="6" height="6" fill="#00441b" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p1-marker-1" x="-3" y="-3" width="6" height="6" fill="#005f26" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p1-marker-2" x="-3" y="-3" width="6" height="6" fill="#006c2c" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p1-marker-3" x="-3" y="-3" width="6" height="6" fill="#097532" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p1-marker-4" x="-3" y="-3" width="6" height="6" fill="#127c39" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p1-marker-5" x="-3" y="-3" width="6" height="6" fill="#1f8742" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p1-marker-6" x="-3" y="-3" width="6" height="6" fill="#2e964d" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p1-marker-7" x="-3" y="-3" width="6" height="6" fill="#38a156" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p1-marker-8" x="-3" y="-3" width="6" height="6" fill="#40aa5d" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p1-marker-9" x="-3" y="-3" width="6" height="6" fill="#43ac5e" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p1-marker-10" x="-3" y="-3" width="6" height="6" fill="#65bd6f" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p1-marker-11" x="-3" y="-3" width="6" height="6" fill="#68be70" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p1-marker-12" x="-3" y="-3" width="6" height="6" fill="#7dc87e" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p1-marker-13" x="-3" y="-3" width="6" height="6" fill="#84cc83" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p1-marker-14" x="-3" y="-3" width="6" height="6" fill="#86cc85" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p1-marker-15" x="-3" y="-3" width="6" height="6" fill="#91d28e" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p1-marker-16" x="-3" y="-3" width="6" height="6" fill="#94d390" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p1-marker-17" x="-3" y="-3" width="6" height="6" fill="#97d492" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p1-marker-18" x="-3" y="-3" width="6" height="6" fill="#b6e2af" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p1-marker-19" x="-3" y="-3" width="6" height="6" fill="#bce4b5" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p1-marker-20" x="-3" y="-3" width="6" height="6" fill="#c9eac2" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p1-marker-21" x="-3" y="-3" width="6" height="6" fill="#ceecc8" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p1-marker-22" x="-3" y="-3" width="6" height="6" fill="#dbf1d5" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-7291c72d0515-p1-marker-23" x="-3" y="-3" width="6" height="6" fill="#000000" stroke="#000000" stroke-width="1"/></defs><g class="charton-background"><rect x="0" y="0" width="1008" height="360" fill="#ffffff"/></g><g class="sbmlsim-figure-title"><text x="540.29" y="25" font-size="25" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1b1f24">Knauf1995 Fig3</text></g><svg class="sbmlsim-plot" data-plot="p0" x="8" y="58" width="484" height="294" overflow="visible"><g class="charton-plot" clip-path="url(#sbmlsim-7291c72d0515-p0-clip-0)"><g class="sbmlsim-element sbmlsim-curve" data-element="e0" data-legend="Sim 25 mg"><g class="charton-mark charton-mark-path"><path d="M100.4 231.12L106.53 225.43L112.66 219.73L124.91 208.45L137.17 197.35L149.43 186.63L161.69 176.31L186.2 157.29L210.72 138.69L235.23 121.28L259.74 105.01L284.26 89.86L333.29 63.06L382.32 40.02L455.86 11.05" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e1" data-legend="Fig3 subjects"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-0" x="103.74" y="231.95"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e2"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-1" x="119.53" y="185.91"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e3"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-2" x="123.35" y="213.17"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e4"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-3" x="127.58" y="187.03"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e5"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-4" x="131.61" y="197.82"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e6"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-5" x="137.31" y="219.39"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e7"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-6" x="147.43" y="176.2"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e8"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-7" x="155.26" y="197.77"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e9"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-8" x="163.46" y="131.86"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e10"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-9" x="164.98" y="220.47"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e11"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-10" x="186.7" y="189.76"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e12"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-11" x="188.76" y="124.14"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e13"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-12" x="206.32" y="186.6"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e14"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-12" x="206.52" y="151.09"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e15"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-13" x="214.3" y="131.76"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e16"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-14" x="216.42" y="119.54"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e17"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-15" x="227.78" y="130.6"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e18"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-16" x="231.83" y="153.31"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e19"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-17" x="235.53" y="75.77"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e20"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-18" x="284.26" y="92.15"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e21"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-19" x="296.31" y="86.44"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e22"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-20" x="325.59" y="43.78"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e23"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-21" x="341.43" y="42.9"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e24"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-22" x="382.59" y="53.33"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e25" data-legend="Tab2 controls ± SD (n=5)"><g class="charton-mark charton-mark-path"><path d="M326.03 87.18L326.03 38.82" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p0-marker-23" x="326.03" y="63"/></g></g></g><g class="charton-axis charton-axis-x" data-axis="x"><g class="charton-axis-line"><path d="M82.63 243L473.63 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M88.14 243L88.14 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M137.17 243L137.17 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M186.2 243L186.2 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M235.23 243L235.23 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M284.26 243L284.26 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M333.29 243L333.29 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M382.32 243L382.32 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M431.35 243L431.35 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="88.14" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">0</text><text x="137.17" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">0.2</text><text x="186.2" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">0.4</text><text x="235.23" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">0.6</text><text x="284.26" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">0.8</text><text x="333.29" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">1</text><text x="382.32" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">1.2</text><text x="431.35" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">1.4</text></g><g class="charton-axis-title"><text x="278.13" y="276" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="hanging">Renal function (GFR / 125 ml/min) [-]</text></g></g><g class="charton-axis charton-axis-y" data-axis="y"><g class="charton-axis-line"><path d="M82.63 0L82.63 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M82.63 241.07L77.63 241.07" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M82.63 197.11L77.63 197.11" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M82.63 153.14L77.63 153.14" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M82.63 109.17L77.63 109.17" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M82.63 65.2L77.63 65.2" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M82.63 21.23L77.63 21.23" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="74.63" y="241.07" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">0</text><text x="74.63" y="197.11" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">20</text><text x="74.63" y="153.14" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">40</text><text x="74.63" y="109.17" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">60</text><text x="74.63" y="65.2" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">80</text><text x="74.63" y="21.23" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">100</text></g><g class="charton-axis-title"><text x="30.6" y="121.5" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 30.6 121.5)"><tspan x="30.6" y="99.9">Net sodium</tspan><tspan x="30.6" y="121.5">urine 0-12 hr [mmol]</tspan></text></g></g></svg><svg class="sbmlsim-plot" data-plot="p1" x="516.31" y="58" width="484" height="294" overflow="visible"><g class="charton-plot" clip-path="url(#sbmlsim-7291c72d0515-p1-clip-0)"><g class="sbmlsim-element sbmlsim-curve" data-element="e26" data-legend="Sim 25 mg"><g class="charton-mark charton-mark-path"><path d="M100.4 231.95L106.53 227.9L112.66 223.49L124.91 214.25L137.17 204.84L149.43 195.58L161.69 186.58L186.2 169.83L210.72 153.44L235.23 138.09L259.74 123.75L284.26 110.4L333.29 86.85L382.32 66.7L455.86 41.56" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e27" data-legend="Fig3 subjects"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-0" x="103.71" y="228.86"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e28"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-1" x="119.65" y="195.83"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e29"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-2" x="123.62" y="183.07"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e30"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-3" x="127.66" y="189.62"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e31"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-4" x="131.53" y="214.14"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e32"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-5" x="137.67" y="211.85"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e33"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-6" x="147.46" y="176.86"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e34"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-7" x="155.59" y="203.35"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e35"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-8" x="163.47" y="224.28"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e36"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-9" x="164.62" y="152"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e37"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-10" x="186.37" y="156.91"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e38"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-11" x="188.41" y="133.04"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e39"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-12" x="206.02" y="102.62"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e40"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-12" x="206.07" y="178.17"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e41"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-13" x="213.91" y="127.8"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e42"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-14" x="215.73" y="108.51"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e43"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-15" x="227.27" y="160.51"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e44"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-16" x="231.16" y="127.48"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e45"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-17" x="234.96" y="68.61"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e46"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-18" x="283.79" y="109.81"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e47"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-19" x="295.27" y="84.96"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e48"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-20" x="325" y="136.63"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e49"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-21" x="340.78" y="60.43"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e50"><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-22" x="381.71" y="11.05"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e51" data-legend="Tab2 controls ± SD (n=5)"><g class="charton-mark charton-mark-path"><path d="M326.03 128.43L326.03 30.29" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-7291c72d0515-p1-marker-23" x="326.03" y="79.36"/></g></g></g><g class="charton-axis charton-axis-x" data-axis="x"><g class="charton-axis-line"><path d="M82.63 243L473.63 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M88.14 243L88.14 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M137.17 243L137.17 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M186.2 243L186.2 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M235.23 243L235.23 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M284.26 243L284.26 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M333.29 243L333.29 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M382.32 243L382.32 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M431.35 243L431.35 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="88.14" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">0</text><text x="137.17" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">0.2</text><text x="186.2" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">0.4</text><text x="235.23" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">0.6</text><text x="284.26" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">0.8</text><text x="333.29" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">1</text><text x="382.32" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">1.2</text><text x="431.35" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">1.4</text></g><g class="charton-axis-title"><text x="278.13" y="276" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="hanging">Renal function (GFR / 125 ml/min) [-]</text></g></g><g class="charton-axis charton-axis-y" data-axis="y"><g class="charton-axis-line"><path d="M82.63 0L82.63 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M82.63 236.71L77.63 236.71" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M82.63 202.87L77.63 202.87" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M82.63 169.03L77.63 169.03" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M82.63 135.19L77.63 135.19" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M82.63 101.36L77.63 101.36" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M82.63 67.52L77.63 67.52" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M82.63 33.68L77.63 33.68" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="74.63" y="236.71" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">0</text><text x="74.63" y="202.87" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">20</text><text x="74.63" y="169.03" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">40</text><text x="74.63" y="135.19" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">60</text><text x="74.63" y="101.36" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">80</text><text x="74.63" y="67.52" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">100</text><text x="74.63" y="33.68" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">120</text></g><g class="charton-axis-title"><text x="30.6" y="121.5" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 30.6 121.5)"><tspan x="30.6" y="99.9">Net chloride</tspan><tspan x="30.6" y="121.5">urine 0-12 hr [mmol]</tspan></text></g></g></svg><g class="sbmlsim-legend" data-plot="p0"><rect class="sbmlsim-legend-frame" x="96.63" y="64" width="161.89" height="60" rx="2" fill="#ffffff" fill-opacity="0.85" stroke="#e3e6ea" stroke-width="1"/><g class="sbmlsim-legend-entry" data-legend="Sim 25 mg"><g class="sbmlsim-legend-swatch" transform="translate(102.63 78)"><path d="M0 0L24 0" fill="none" stroke="#000000" stroke-width="2"/></g><text class="sbmlsim-legend-label" x="132.63" y="78" font-size="10" fill="#1b1f24" dominant-baseline="central">Sim 25 mg</text></g><g class="sbmlsim-legend-entry" data-legend="Fig3 subjects"><g class="sbmlsim-legend-swatch" transform="translate(102.63 94)"><rect x="9" y="-3" width="6" height="6" fill="#00441b" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="132.63" y="94" font-size="10" fill="#1b1f24" dominant-baseline="central">Fig3 subjects</text></g><g class="sbmlsim-legend-entry" data-legend="Tab2 controls ± SD (n=5)"><g class="sbmlsim-legend-swatch" transform="translate(102.63 110)"><path d="M12 -5.5L12 5.5" fill="none" stroke="#000000" stroke-width="1"/><rect x="9" y="-3" width="6" height="6" fill="#000000" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="132.63" y="110" font-size="10" fill="#1b1f24" dominant-baseline="central">Tab2 controls ± SD (n=5)</text></g></g><g class="sbmlsim-legend" data-plot="p1"><rect class="sbmlsim-legend-frame" x="604.94" y="64" width="161.89" height="60" rx="2" fill="#ffffff" fill-opacity="0.85" stroke="#e3e6ea" stroke-width="1"/><g class="sbmlsim-legend-entry" data-legend="Sim 25 mg"><g class="sbmlsim-legend-swatch" transform="translate(610.94 78)"><path d="M0 0L24 0" fill="none" stroke="#000000" stroke-width="2"/></g><text class="sbmlsim-legend-label" x="640.94" y="78" font-size="10" fill="#1b1f24" dominant-baseline="central">Sim 25 mg</text></g><g class="sbmlsim-legend-entry" data-legend="Fig3 subjects"><g class="sbmlsim-legend-swatch" transform="translate(610.94 94)"><rect x="9" y="-3" width="6" height="6" fill="#00441b" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="640.94" y="94" font-size="10" fill="#1b1f24" dominant-baseline="central">Fig3 subjects</text></g><g class="sbmlsim-legend-entry" data-legend="Tab2 controls ± SD (n=5)"><g class="sbmlsim-legend-swatch" transform="translate(610.94 110)"><path d="M12 -5.5L12 5.5" fill="none" stroke="#000000" stroke-width="1"/><rect x="9" y="-3" width="6" height="6" fill="#000000" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="640.94" y="110" font-size="10" fill="#1b1f24" dominant-baseline="central">Tab2 controls ± SD (n=5)</text></g></g></svg>
+  <script type="application/json" data-figure-spec="Fig3">{
+  "contract": "figure/1",
+  "width": 1008.0,
+  "height": 360.0,
+  "title": "Knauf1995 Fig3",
+  "fonts": {
+    "title": 25.0,
+    "label": 18.0,
+    "tick": 15.0,
+    "tick_y": 15.0,
+    "legend": 10.0,
+    "title_weight": "bold",
+    "label_weight": "bold"
+  },
+  "grid": {
+    "rows": 1,
+    "columns": 2,
+    "wspace": 0.3,
+    "hspace": 0.3
+  },
+  "legend": {
+    "scope": "plot",
+    "position": "inside"
+  },
+  "plots": [
+    {
+      "id": "p0",
+      "row": 0,
+      "column": 0,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "Renal function (GFR / 125 ml/min)",
+        "unit": "-",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "Net sodium\nurine 0-12 hr",
+        "unit": "mmol",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e0",
+          "kind": "curve",
+          "label": "Sim 25 mg",
+          "legend": "Sim 25 mg",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.05,
+            0.075,
+            0.1,
+            0.15,
+            0.2,
+            0.25,
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7,
+            0.8,
+            1.0,
+            1.2,
+            1.5
+          ],
+          "y": [
+            4.529243973466164,
+            7.117961459506901,
+            9.707740610496062,
+            14.841720554605304,
+            19.8883046863959,
+            24.766798710427953,
+            29.457160617161083,
+            38.10920515735498,
+            46.57363923076478,
+            54.4906381570361,
+            61.89052650152988,
+            68.78477169324067,
+            80.97173187112836,
+            91.45228542171438,
+            104.63325058600896
+          ]
+        },
+        {
+          "id": "e1",
+          "kind": "curve",
+          "label": "Fig3 subjects",
+          "legend": "Fig3 subjects",
+          "axis": "y",
+          "style": {
+            "color": "#00441b",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#00441b",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.06362682763190404
+          ],
+          "y": [
+            4.14806752397549
+          ]
+        },
+        {
+          "id": "e2",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#005f26",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#005f26",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.12805501953559012
+          ],
+          "y": [
+            25.0921735084508
+          ]
+        },
+        {
+          "id": "e3",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#006b2b",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#006b2b",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.1436087148883837
+          ],
+          "y": [
+            12.6924219355294
+          ]
+        },
+        {
+          "id": "e4",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#097532",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#097532",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.16085736422193006
+          ],
+          "y": [
+            24.5824410245332
+          ]
+        },
+        {
+          "id": "e5",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#127c39",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#127c39",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.17730340299400282
+          ],
+          "y": [
+            19.6764216530371
+          ]
+        },
+        {
+          "id": "e6",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#1e8741",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#1e8741",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.2005491983241548
+          ],
+          "y": [
+            9.86230576055868
+          ]
+        },
+        {
+          "id": "e7",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#2e964d",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#2e964d",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.2418387758111779
+          ],
+          "y": [
+            29.5094396058401
+          ]
+        },
+        {
+          "id": "e8",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#38a156",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#38a156",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.27376622513392346
+          ],
+          "y": [
+            19.6971931478992
+          ]
+        },
+        {
+          "id": "e9",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#40aa5d",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#40aa5d",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.3072390736744138
+          ],
+          "y": [
+            49.6785611170079
+          ]
+        },
+        {
+          "id": "e10",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#43ac5e",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#43ac5e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.31341568538662895
+          ],
+          "y": [
+            9.36981361737659
+          ]
+        },
+        {
+          "id": "e11",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#65bd6f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#65bd6f",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.4020268824686496
+          ],
+          "y": [
+            23.3423827812616
+          ]
+        },
+        {
+          "id": "e12",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#68be70",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#68be70",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.4104206435424528
+          ],
+          "y": [
+            53.1891514636633
+          ]
+        },
+        {
+          "id": "e13",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#7dc87e",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#7dc87e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.48207731565817424
+          ],
+          "y": [
+            24.7808088004669
+          ]
+        },
+        {
+          "id": "e14",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#7dc87e",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#7dc87e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.48288615766810783
+          ],
+          "y": [
+            40.9308537707533
+          ]
+        },
+        {
+          "id": "e15",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#84cc83",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#84cc83",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.514634141275243
+          ],
+          "y": [
+            49.7232198309615
+          ]
+        },
+        {
+          "id": "e16",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#87cd86",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#87cd86",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.5232622048110925
+          ],
+          "y": [
+            55.2806332813353
+          ]
+        },
+        {
+          "id": "e17",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#91d28e",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#91d28e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.5696129647362317
+          ],
+          "y": [
+            50.2518543752038
+          ]
+        },
+        {
+          "id": "e18",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#95d391",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#95d391",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.5861113476753564
+          ],
+          "y": [
+            39.9194896859142
+          ]
+        },
+        {
+          "id": "e19",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#98d594",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#98d594",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.6012051621319011
+          ],
+          "y": [
+            75.1940576907498
+          ]
+        },
+        {
+          "id": "e20",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#b6e2af",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#b6e2af",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.7999908605422583
+          ],
+          "y": [
+            67.7433224836891
+          ]
+        },
+        {
+          "id": "e21",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#bce4b5",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#bce4b5",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.8491619740397823
+          ],
+          "y": [
+            70.3378899069229
+          ]
+        },
+        {
+          "id": "e22",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#caeac3",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#caeac3",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.9685889300395181
+          ],
+          "y": [
+            89.7434512669573
+          ]
+        },
+        {
+          "id": "e23",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#ceecc8",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#ceecc8",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            1.0332152820041978
+          ],
+          "y": [
+            90.144964262643
+          ]
+        },
+        {
+          "id": "e24",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#dbf1d5",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#dbf1d5",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            1.2011067052462536
+          ],
+          "y": [
+            85.4007548361232
+          ]
+        },
+        {
+          "id": "e25",
+          "kind": "curve",
+          "label": "Tab2 controls \u00b1 SD (n=5)",
+          "legend": "Tab2 controls \u00b1 SD (n=5)",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.970399999999998
+          ],
+          "y": [
+            81.0
+          ],
+          "yerr": [
+            11.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1",
+      "row": 0,
+      "column": 1,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "Renal function (GFR / 125 ml/min)",
+        "unit": "-",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "Net chloride\nurine 0-12 hr",
+        "unit": "mmol",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e26",
+          "kind": "curve",
+          "label": "Sim 25 mg",
+          "legend": "Sim 25 mg",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.05,
+            0.075,
+            0.1,
+            0.15,
+            0.2,
+            0.25,
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7,
+            0.8,
+            1.0,
+            1.2,
+            1.5
+          ],
+          "y": [
+            2.811112711253921,
+            5.207628165024146,
+            7.811944097481841,
+            13.275536340168212,
+            18.837577377435483,
+            24.31122539569512,
+            29.62762133238912,
+            39.53040083926817,
+            49.216588252808194,
+            58.288946358505456,
+            66.7659688300678,
+            74.65457312961296,
+            88.57225165794117,
+            100.48165681879945,
+            115.34187364104261
+          ]
+        },
+        {
+          "id": "e27",
+          "kind": "curve",
+          "label": "Fig3 subjects",
+          "legend": "Fig3 subjects",
+          "axis": "y",
+          "style": {
+            "color": "#00441b",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#00441b",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0634902496584274
+          ],
+          "y": [
+            4.63917525773194
+          ]
+        },
+        {
+          "id": "e28",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#005f26",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#005f26",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.12853061731461896
+          ],
+          "y": [
+            24.1623711340205
+          ]
+        },
+        {
+          "id": "e29",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#006c2c",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#006c2c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.1447223947335725
+          ],
+          "y": [
+            31.701030927835
+          ]
+        },
+        {
+          "id": "e30",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#097532",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#097532",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.16120730344056527
+          ],
+          "y": [
+            27.8350515463917
+          ]
+        },
+        {
+          "id": "e31",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#127c39",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#127c39",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.17700161470624684
+          ],
+          "y": [
+            13.3376288659794
+          ]
+        },
+        {
+          "id": "e32",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#1f8742",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#1f8742",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.2020270773816908
+          ],
+          "y": [
+            14.6907216494844
+          ]
+        },
+        {
+          "id": "e33",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#2e964d",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#2e964d",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.24197739411253152
+          ],
+          "y": [
+            35.3737113402062
+          ]
+        },
+        {
+          "id": "e34",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#38a156",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#38a156",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.2751509129300698
+          ],
+          "y": [
+            19.7164948453607
+          ]
+        },
+        {
+          "id": "e35",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#40aa5d",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#40aa5d",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.30727611476835054
+          ],
+          "y": [
+            7.34536082474221
+          ]
+        },
+        {
+          "id": "e36",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#43ac5e",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#43ac5e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.31196124705005457
+          ],
+          "y": [
+            50.0644329896907
+          ]
+        },
+        {
+          "id": "e37",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#65bd6f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#65bd6f",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.40071047074897437
+          ],
+          "y": [
+            47.1649484536082
+          ]
+        },
+        {
+          "id": "e38",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#68be70",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#68be70",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.40902248167929356
+          ],
+          "y": [
+            61.2757731958764
+          ]
+        },
+        {
+          "id": "e39",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#7dc87e",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#7dc87e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.480849583902619
+          ],
+          "y": [
+            79.2525773195876
+          ]
+        },
+        {
+          "id": "e40",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#7dc87e",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#7dc87e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.48103341199850785
+          ],
+          "y": [
+            34.6005154639175
+          ]
+        },
+        {
+          "id": "e41",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#84cc83",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#84cc83",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.513039373990807
+          ],
+          "y": [
+            64.368556701031
+          ]
+        },
+        {
+          "id": "e42",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#86cc85",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#86cc85",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.5204570860762621
+          ],
+          "y": [
+            75.7731958762886
+          ]
+        },
+        {
+          "id": "e43",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#91d28e",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#91d28e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.5675121102968557
+          ],
+          "y": [
+            45.0386597938144
+          ]
+        },
+        {
+          "id": "e44",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#94d390",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#94d390",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.5833958514470237
+          ],
+          "y": [
+            64.561855670103
+          ]
+        },
+        {
+          "id": "e45",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#97d492",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#97d492",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.598887094770834
+          ],
+          "y": [
+            99.3556701030927
+          ]
+        },
+        {
+          "id": "e46",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#b6e2af",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#b6e2af",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.798067320829708
+          ],
+          "y": [
+            74.9999999999999
+          ]
+        },
+        {
+          "id": "e47",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#bce4b5",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#bce4b5",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.8449186436467503
+          ],
+          "y": [
+            89.6907216494845
+          ]
+        },
+        {
+          "id": "e48",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#c9eac2",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#c9eac2",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.966185567010302
+          ],
+          "y": [
+            59.1494845360824
+          ]
+        },
+        {
+          "id": "e49",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#ceecc8",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#ceecc8",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            1.030570115513598
+          ],
+          "y": [
+            104.188144329896
+          ]
+        },
+        {
+          "id": "e50",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#dbf1d5",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#dbf1d5",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            1.1975307415227894
+          ],
+          "y": [
+            133.376288659793
+          ]
+        },
+        {
+          "id": "e51",
+          "kind": "curve",
+          "label": "Tab2 controls \u00b1 SD (n=5)",
+          "legend": "Tab2 controls \u00b1 SD (n=5)",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.970399999999998
+          ],
+          "y": [
+            93.0
+          ],
+          "yerr": [
+            29.0
+          ]
+        }
+      ]
+    }
+  ]
+}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -346,10 +2341,8 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 
 from typing import ClassVar, override
 
-import matplotlib
 import numpy as np
 import pandas as pd
-from matplotlib.colors import LogNorm, to_hex
 from pkpdsim.metadata import (
     ApplicationForm,
     Coadministration,
@@ -363,6 +2356,7 @@ from pkpdsim.metadata import (
 )
 from sbmlsim import Q
 from sbmlsim.data import DataSet
+from sbmlsim.engine import import_core
 from sbmlsim.fit import FitData, FitMapping
 from sbmlsim.plot import Axis, Figure
 from sbmlsim.simulation import Change, Dimension, Scan, Simulation
@@ -756,8 +2750,6 @@ class Knauf1995(HCTZSimulationExperiment):
         )
         plots[0].set_yaxis(&#34;Net sodium\nurine 0-12 hr&#34;, unit=&#34;mmole&#34;)
         renal_scan = HCTZParameterScan.scan_map[&#34;renal_scan&#34;]
-        cmap = matplotlib.colormaps[renal_scan[&#34;colormap&#34;]]
-        norm = LogNorm(vmin=renal_scan[&#34;range&#34;][0], vmax=renal_scan[&#34;range&#34;][-1])
         renal_functions = {
             label: df[&#34;x_value&#34;] / self.healthy_gfr().m_as(&#34;ml/min&#34;)
             for label, df in self._fig3().items()
@@ -774,13 +2766,20 @@ class Knauf1995(HCTZSimulationExperiment):
             )
             # every subject in the color of its renal function, the colormap
             # of the renal scan; a subject is a single person, without a count
-            for kp, renal_function in enumerate(renal_functions[label]):
+            colors = import_core().color_scale(
+                renal_scan[&#34;colormap&#34;],
+                float(renal_scan[&#34;range&#34;][0]),
+                float(renal_scan[&#34;range&#34;][-1]),
+                [float(v) for v in renal_functions[label]],
+                log=True,
+            )
+            for kp, color in enumerate(colors):
                 plots[k].add_data(
                     dataset=f&#34;Fig3_{label}_s{kp + 1:02d}&#34;,
                     xid=&#34;x&#34;,
                     yid=&#34;y&#34;,
                     label=&#34;Fig3 subjects&#34; if kp == 0 else None,
-                    color=to_hex(cmap(norm(renal_function))),
+                    color=color,
                     linestyle=&#34;&#34;,
                 )
             plots[k].add_data(
@@ -810,8 +2809,8 @@ if __name__ == &#34;__main__&#34;:
 <footer>
 <a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/hctz/experiments/studies/knauf1995.py" title="../../../src/pkdb_models/models/hctz/experiments/studies/knauf1995.py">knauf1995.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -925,14 +2924,31 @@ if __name__ == &#34;__main__&#34;:
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

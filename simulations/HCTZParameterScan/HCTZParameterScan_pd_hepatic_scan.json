@@ -1,0 +1,640 @@
+{
+  "contract": "figure/1",
+  "width": 2160.0,
+  "height": 360.0,
+  "fonts": {
+    "title": 20.0,
+    "title_weight": "bold",
+    "label": 20.0,
+    "label_weight": "bold",
+    "tick": 17.0,
+    "legend": 13.0
+  },
+  "grid": {
+    "rows": 1,
+    "columns": 5,
+    "wspace": 0.3,
+    "hspace": 0.3
+  },
+  "legend": {
+    "scope": "plot",
+    "position": "inside"
+  },
+  "plots": [
+    {
+      "id": "p0",
+      "row": 0,
+      "column": 0,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "Child-Pugh severity [-]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "max Sodium excretion\n [mmole/hr]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e0",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 0.0
+        },
+        {
+          "id": "e1",
+          "kind": "curve",
+          "label": "placebo",
+          "legend": "placebo",
+          "axis": "y",
+          "style": {
+            "color": "#a9a9a9",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 9.0,
+              "fill": "#ffffff",
+              "edge": "#000000",
+              "edge_width": 2.0
+            }
+          },
+          "x": [
+            0.0,
+            0.3333333333333333,
+            0.6666666666666666,
+            1.0,
+            1.3333333333333333,
+            1.6666666666666665,
+            2.0,
+            2.333333333333333,
+            2.6666666666666665,
+            3.0
+          ],
+          "y": [
+            5.5391066573934316,
+            5.5391066573934316,
+            5.5391066573934316,
+            5.5391066573934316,
+            5.540410494655873,
+            5.542042902688951,
+            5.544145990542021,
+            5.5474057254925935,
+            5.552247763340633,
+            5.560193522000459
+          ]
+        },
+        {
+          "id": "e2",
+          "kind": "curve",
+          "label": "hctz",
+          "legend": "hctz",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 9.0,
+              "fill": "#ffffff",
+              "edge": "#000000",
+              "edge_width": 2.0
+            }
+          },
+          "x": [
+            0.0,
+            0.3333333333333333,
+            0.6666666666666666,
+            1.0,
+            1.3333333333333333,
+            1.6666666666666665,
+            2.0,
+            2.333333333333333,
+            2.6666666666666665,
+            3.0
+          ],
+          "y": [
+            14.233786278887957,
+            14.226639879405168,
+            14.219933618743314,
+            14.213455843852032,
+            14.23953643204536,
+            14.267093209002883,
+            14.296646815646648,
+            14.339141324475628,
+            14.391437587944647,
+            14.463615650382422
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1",
+      "row": 0,
+      "column": 1,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "Child-Pugh severity [-]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "max Chloride excretion\n [mmole/hr]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e3",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 0.0
+        },
+        {
+          "id": "e4",
+          "kind": "curve",
+          "label": "placebo",
+          "legend": "placebo",
+          "axis": "y",
+          "style": {
+            "color": "#a9a9a9",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 9.0,
+              "fill": "#ffffff",
+              "edge": "#000000",
+              "edge_width": 2.0
+            }
+          },
+          "x": [
+            0.0,
+            0.3333333333333333,
+            0.6666666666666666,
+            1.0,
+            1.3333333333333333,
+            1.6666666666666665,
+            2.0,
+            2.333333333333333,
+            2.6666666666666665,
+            3.0
+          ],
+          "y": [
+            22.62520937614589,
+            22.62520937614589,
+            22.62520937614589,
+            22.62520937614589,
+            22.57956231605061,
+            22.522794106458946,
+            22.45027666573276,
+            22.339232117285864,
+            22.177258732911003,
+            21.918891631620102
+          ]
+        },
+        {
+          "id": "e5",
+          "kind": "curve",
+          "label": "hctz",
+          "legend": "hctz",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 9.0,
+              "fill": "#ffffff",
+              "edge": "#000000",
+              "edge_width": 2.0
+            }
+          },
+          "x": [
+            0.0,
+            0.3333333333333333,
+            0.6666666666666666,
+            1.0,
+            1.3333333333333333,
+            1.6666666666666665,
+            2.0,
+            2.333333333333333,
+            2.6666666666666665,
+            3.0
+          ],
+          "y": [
+            32.4046066228566,
+            32.396034598816065,
+            32.3880260731388,
+            32.38033359297127,
+            32.32935522455398,
+            32.26063775446913,
+            32.16675751740174,
+            32.02007866506206,
+            31.79568637733385,
+            31.425707046596393
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "row": 0,
+      "column": 2,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "Child-Pugh severity [-]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "max diuresis [ml/hr]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e6",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 0.0
+        },
+        {
+          "id": "e7",
+          "kind": "curve",
+          "label": "placebo",
+          "legend": "placebo",
+          "axis": "y",
+          "style": {
+            "color": "#a9a9a9",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 9.0,
+              "fill": "#ffffff",
+              "edge": "#000000",
+              "edge_width": 2.0
+            }
+          },
+          "x": [
+            0.0,
+            0.3333333333333333,
+            0.6666666666666666,
+            1.0,
+            1.3333333333333333,
+            1.6666666666666665,
+            2.0,
+            2.333333333333333,
+            2.6666666666666665,
+            3.0
+          ],
+          "y": [
+            58.40973342645699,
+            58.40973342645699,
+            58.40973342645699,
+            58.40973342645699,
+            58.41827792950455,
+            58.428974338515204,
+            58.44275270818265,
+            58.464103986778404,
+            58.49580846249541,
+            58.547807161965174
+          ]
+        },
+        {
+          "id": "e8",
+          "kind": "curve",
+          "label": "hctz",
+          "legend": "hctz",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 9.0,
+              "fill": "#ffffff",
+              "edge": "#000000",
+              "edge_width": 2.0
+            }
+          },
+          "x": [
+            0.0,
+            0.3333333333333333,
+            0.6666666666666666,
+            1.0,
+            1.3333333333333333,
+            1.6666666666666665,
+            2.0,
+            2.333333333333333,
+            2.6666666666666665,
+            3.0
+          ],
+          "y": [
+            143.90395953662826,
+            143.80526016252136,
+            143.7139366775147,
+            143.62730706106774,
+            143.80980933206982,
+            144.00219673563493,
+            144.2079688579391,
+            144.52050968282583,
+            144.9116116230984,
+            145.45910254072626
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "row": 0,
+      "column": 3,
+      "row_span": 1,
+      "column_span": 1,
+      "title": "change against placebo",
+      "x": {
+        "label": "Child-Pugh severity [-]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "min blood pressure systolic\n [mmHg]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e9",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 0.0
+        },
+        {
+          "id": "e10",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#a9a9a9",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "horizontal",
+          "value": 0.0
+        },
+        {
+          "id": "e11",
+          "kind": "curve",
+          "label": "hctz",
+          "legend": "hctz",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 9.0,
+              "fill": "#ffffff",
+              "edge": "#000000",
+              "edge_width": 2.0
+            }
+          },
+          "x": [
+            0.0,
+            0.3333333333333333,
+            0.6666666666666666,
+            1.0,
+            1.3333333333333333,
+            1.6666666666666665,
+            2.0,
+            2.333333333333333,
+            2.6666666666666665,
+            3.0
+          ],
+          "y": [
+            -4.759886723157377,
+            -4.75966939388079,
+            -4.759168609769064,
+            -4.758382490531923,
+            -4.852836622006897,
+            -4.952581607647547,
+            -5.058160327366782,
+            -5.187579185683738,
+            -5.326825596607625,
+            -5.477728414944353
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "row": 0,
+      "column": 4,
+      "row_span": 1,
+      "column_span": 1,
+      "title": "change against placebo",
+      "x": {
+        "label": "Child-Pugh severity [-]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "min blood pressure diastolic\n [mmHg]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e12",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 0.0
+        },
+        {
+          "id": "e13",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#a9a9a9",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "horizontal",
+          "value": 0.0
+        },
+        {
+          "id": "e14",
+          "kind": "curve",
+          "label": "hctz",
+          "legend": "hctz",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 9.0,
+              "fill": "#ffffff",
+              "edge": "#000000",
+              "edge_width": 2.0
+            }
+          },
+          "x": [
+            0.0,
+            0.3333333333333333,
+            0.6666666666666666,
+            1.0,
+            1.3333333333333333,
+            1.6666666666666665,
+            2.0,
+            2.333333333333333,
+            2.6666666666666665,
+            3.0
+          ],
+          "y": [
+            -3.1732578154382423,
+            -3.1731129292538602,
+            -3.172779073179376,
+            -3.1722549936879343,
+            -3.2352244146712645,
+            -3.301721071765045,
+            -3.3721068849111973,
+            -3.458386123789178,
+            -3.5512170644050927,
+            -3.651818943296259
+          ]
+        }
+      ]
+    }
+  ]
+}

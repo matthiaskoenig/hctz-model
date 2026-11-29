@@ -154,10 +154,11 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +182,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -278,31 +277,3400 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">Fig1</span>
       <span class="exp">
-<a href="Patel1984_Fig1.svg">svg</a>      </span>
+<a href="Patel1984_Fig1.svg">svg</a><a href="Patel1984_Fig1.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Patel1984_Fig1.svg" alt="Fig1">
-    </figure>
+    <figure data-figure="Fig1">
+<svg width="504" height="360" viewBox="0 0 504 360" class="sbmlsim-figure" role="img" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>Patel1984 Fig1</title><defs><clipPath id="sbmlsim-088a783a0f7b-p0-clip-0"><rect x="58.68" y="0" width="420.14" height="243"/></clipPath><circle id="sbmlsim-088a783a0f7b-p0-marker-0" cx="0" cy="0" r="3" fill="#1f77b4" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-088a783a0f7b-p0-marker-1" x="-3" y="-3" width="6" height="6" fill="#1f77b4" stroke="#000000" stroke-width="1"/><circle id="sbmlsim-088a783a0f7b-p0-marker-2" cx="0" cy="0" r="3" fill="#ff7f0e" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-088a783a0f7b-p0-marker-3" x="-3" y="-3" width="6" height="6" fill="#ff7f0e" stroke="#000000" stroke-width="1"/><circle id="sbmlsim-088a783a0f7b-p0-marker-4" cx="0" cy="0" r="3" fill="#2ca02c" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-088a783a0f7b-p0-marker-5" x="-3" y="-3" width="6" height="6" fill="#2ca02c" stroke="#000000" stroke-width="1"/></defs><g class="charton-background"><rect x="0" y="0" width="504" height="360" fill="#ffffff"/></g><g class="sbmlsim-figure-title"><text x="276.75" y="25" font-size="25" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1b1f24">Patel1984 Fig1</text></g><svg class="sbmlsim-plot" data-plot="p0" x="8" y="58" width="488" height="294" overflow="visible"><g class="charton-plot" clip-path="url(#sbmlsim-088a783a0f7b-p0-clip-0)"><g class="sbmlsim-element sbmlsim-curve" data-element="e0" data-legend="Sim 0"><g class="charton-mark charton-mark-path"><path d="M77.78 231.73L77.78 231.73L77.78 231.73L77.78 231.73L77.78 231.73L77.78 231.73L77.78 231.73L77.79 231.73L77.89 231.73L78.84 231.73L88.43 231.73L151.7 231.73L151.7 231.73L151.71 231.73L189.96 231.73L459.72 231.73" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e1" data-legend="Sim 25"><g class="charton-mark charton-mark-path"><path d="M77.78 231.73L151.77 231.73L151.99 231.71L152.16 231.65L152.37 231.46L152.55 231.19L152.9 230.27L153.29 228.72L153.68 226.68L154.39 221.95L156.23 207.9L157.21 200.99L158.28 194.61L159.38 189.44L159.99 187.16L160.59 185.24L161.2 183.66L161.87 182.29L162.54 181.27L163.25 180.54L163.55 180.33L163.96 180.13L164.26 180.04L164.67 179.99L165.08 180.02L165.58 180.17L166.09 180.41L166.6 180.75L167.61 181.65L168.83 183.06L170.82 185.84L175.56 193.22L177.86 196.61L180.39 200.03L182.7 202.81L185 205.29L187.3 207.5L189.72 209.57L192.14 211.4L193.87 212.59L195.6 213.68L197.33 214.69L199.06 215.63L200.79 216.49L202.86 217.45L204.94 218.33L207.01 219.14L209.09 219.88L210.99 220.51L213.07 221.14L215.66 221.85L218.26 222.5L220.85 223.08L223.45 223.61L226.04 224.08L230.72 224.82L236.18 225.54L242.41 226.19L248.65 226.72L255.66 227.18L262.68 227.55L271.25 227.91L280.99 228.23L293.88 228.56L311.45 228.92L334.88 229.33L362.99 229.77L387.59 230.11L412.22 230.42L435.1 230.66L459.72 230.88" fill="none" stroke="#1f77b4" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e2" data-legend="25 mg tab ± SD (n=12)"><g class="charton-mark charton-mark-path"><path d="M154.78 223L157.86 204.34L160.94 194.28L164.03 190.8L170.19 187.74L176.35 196.31L188.67 211L200.99 216.69L225.63 222.81L299.55 228.28L373.48 229.97" fill="none" stroke="#1f77b4" stroke-width="1" stroke-dasharray="3.7 1.6" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-path"><path d="M154.78 231.38L154.78 214.63M157.86 216.73L157.86 191.95M160.94 209.24L160.94 179.33M164.03 204.57L164.03 177.03M170.19 198.83L170.19 176.65M176.35 204.38L176.35 188.24M188.67 215.43L188.67 206.56M200.99 220.33L200.99 213.06M225.63 227.37L225.63 218.26M299.55 230.69L299.55 225.87M373.48 231.95L373.48 227.98" fill="none" stroke="#1f77b4" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-088a783a0f7b-p0-marker-0" x="154.78" y="223"/><use href="#sbmlsim-088a783a0f7b-p0-marker-0" x="157.86" y="204.34"/><use href="#sbmlsim-088a783a0f7b-p0-marker-0" x="160.94" y="194.28"/><use href="#sbmlsim-088a783a0f7b-p0-marker-0" x="164.03" y="190.8"/><use href="#sbmlsim-088a783a0f7b-p0-marker-0" x="170.19" y="187.74"/><use href="#sbmlsim-088a783a0f7b-p0-marker-0" x="176.35" y="196.31"/><use href="#sbmlsim-088a783a0f7b-p0-marker-0" x="188.67" y="211"/><use href="#sbmlsim-088a783a0f7b-p0-marker-0" x="200.99" y="216.69"/><use href="#sbmlsim-088a783a0f7b-p0-marker-0" x="225.63" y="222.81"/><use href="#sbmlsim-088a783a0f7b-p0-marker-0" x="299.55" y="228.28"/><use href="#sbmlsim-088a783a0f7b-p0-marker-0" x="373.48" y="229.97"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e3" data-legend="25 mg sus ± SD (n=12)"><g class="charton-mark charton-mark-path"><path d="M154.78 215.78L157.86 192.33L160.94 185.06L164.03 184.68L170.19 186.59L176.35 194.82L188.67 212.07L200.99 217.38L225.63 223.96L299.55 227.67L373.48 228.89" fill="none" stroke="#1f77b4" stroke-width="1" stroke-dasharray="3.7 1.6" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-path"><path d="M154.78 227.02L154.78 204.53M157.86 212.22L157.86 172.44M160.94 202.28L160.94 167.85M164.03 201.51L164.03 167.85M170.19 199.98L170.19 173.21M176.35 205.11L176.35 184.53M188.67 217.96L188.67 206.18M200.99 220.98L200.99 213.79M225.63 226.75L225.63 221.17M299.55 229.77L299.55 225.57M373.48 231.19L373.48 226.6" fill="none" stroke="#1f77b4" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-088a783a0f7b-p0-marker-1" x="154.78" y="215.78"/><use href="#sbmlsim-088a783a0f7b-p0-marker-1" x="157.86" y="192.33"/><use href="#sbmlsim-088a783a0f7b-p0-marker-1" x="160.94" y="185.06"/><use href="#sbmlsim-088a783a0f7b-p0-marker-1" x="164.03" y="184.68"/><use href="#sbmlsim-088a783a0f7b-p0-marker-1" x="170.19" y="186.59"/><use href="#sbmlsim-088a783a0f7b-p0-marker-1" x="176.35" y="194.82"/><use href="#sbmlsim-088a783a0f7b-p0-marker-1" x="188.67" y="212.07"/><use href="#sbmlsim-088a783a0f7b-p0-marker-1" x="200.99" y="217.38"/><use href="#sbmlsim-088a783a0f7b-p0-marker-1" x="225.63" y="223.96"/><use href="#sbmlsim-088a783a0f7b-p0-marker-1" x="299.55" y="227.67"/><use href="#sbmlsim-088a783a0f7b-p0-marker-1" x="373.48" y="228.89"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e4" data-legend="Sim 50"><g class="charton-mark charton-mark-path"><path d="M77.78 231.73L151.77 231.73L152 231.69L152.18 231.55L152.38 231.17L152.56 230.6L152.91 228.75L153.29 225.7L153.7 221.4L154.41 211.92L156.24 183.85L157.19 170.46L158.24 157.93L159.33 147.57L159.9 143.17L160.53 139.09L161.16 135.76L161.85 132.92L162.54 130.82L163.23 129.39L163.57 128.91L163.92 128.56L164.26 128.35L164.44 128.29L164.69 128.26L165.13 128.34L165.64 128.66L166.07 129.08L166.59 129.76L167.11 130.61L167.63 131.61L168.79 134.3L169.7 136.71L170.86 140.09L175.46 154.42L177.8 161.34L180.33 168.19L182.67 173.84L185.01 178.88L187.25 183.19L189.59 187.2L190.76 189.04L192.23 191.19L193.98 193.59L195.74 195.8L197.49 197.84L199.25 199.73L201 201.47L203.05 203.35L204.81 204.84L207.02 206.56L209.22 208.12L211.42 209.56L213.62 210.86L216.26 212.29L218.46 213.37L221.11 214.54L223.77 215.61L226.44 216.57L228.44 217.23L231.11 218.03L233.78 218.76L236.44 219.41L239.11 220.01L242.45 220.67L245.11 221.14L248.45 221.68L252.12 222.19L255.13 222.57L259.13 223.02L263.14 223.42L271.16 224.08L281.18 224.74L288.2 225.12L295.22 225.45L312.25 226.14L335.31 226.95L363.88 227.84L387.95 228.51L412.03 229.11L436.1 229.62L459.72 230.03" fill="none" stroke="#ff7f0e" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e5" data-legend="50 mg tab ± SD (n=12)"><g class="charton-mark charton-mark-path"><path d="M154.78 212.79L157.86 161.35L160.94 142.99L164.03 135.73L170.19 150.64L176.35 163.65L188.67 188.51L200.99 200.86L225.63 214.78L299.55 224.19L373.48 228.4" fill="none" stroke="#ff7f0e" stroke-width="1" stroke-dasharray="3.7 1.6" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-path"><path d="M154.78 227.56L154.78 198.03M157.86 209.16L157.86 113.54M160.94 178.18L160.94 107.81M164.03 174.74L164.03 96.72M170.19 172.44L170.19 128.84M176.35 174.36L176.35 152.94M188.67 194.63L188.67 182.39M200.99 206.02L200.99 195.7M225.63 218.8L225.63 210.77M299.55 227.14L299.55 221.25M373.48 230.16L373.48 226.64" fill="none" stroke="#ff7f0e" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-088a783a0f7b-p0-marker-2" x="154.78" y="212.79"/><use href="#sbmlsim-088a783a0f7b-p0-marker-2" x="157.86" y="161.35"/><use href="#sbmlsim-088a783a0f7b-p0-marker-2" x="160.94" y="142.99"/><use href="#sbmlsim-088a783a0f7b-p0-marker-2" x="164.03" y="135.73"/><use href="#sbmlsim-088a783a0f7b-p0-marker-2" x="170.19" y="150.64"/><use href="#sbmlsim-088a783a0f7b-p0-marker-2" x="176.35" y="163.65"/><use href="#sbmlsim-088a783a0f7b-p0-marker-2" x="188.67" y="188.51"/><use href="#sbmlsim-088a783a0f7b-p0-marker-2" x="200.99" y="200.86"/><use href="#sbmlsim-088a783a0f7b-p0-marker-2" x="225.63" y="214.78"/><use href="#sbmlsim-088a783a0f7b-p0-marker-2" x="299.55" y="224.19"/><use href="#sbmlsim-088a783a0f7b-p0-marker-2" x="373.48" y="228.4"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e6" data-legend="50 mg sus ± SD (n=12)"><g class="charton-mark charton-mark-path"><path d="M154.78 191.57L157.86 150.26L160.94 133.43L164.03 144.91L170.19 152.17L176.35 165.56L188.67 192.33L200.99 206.1L225.63 215.62L299.55 225.22L373.48 228.63" fill="none" stroke="#ff7f0e" stroke-width="1" stroke-dasharray="3.7 1.6" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-path"><path d="M154.78 211.07L154.78 172.06M157.86 180.48L157.86 120.05M160.94 165.56L160.94 101.31M164.03 170.53L164.03 119.28M170.19 171.3L170.19 133.05M176.35 178.56L176.35 152.56M188.67 200.36L188.67 184.3M200.99 213.14L200.99 199.06M225.63 219.83L225.63 211.42M299.55 228.13L299.55 222.32M373.48 231.34L373.48 225.91" fill="none" stroke="#ff7f0e" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-088a783a0f7b-p0-marker-3" x="154.78" y="191.57"/><use href="#sbmlsim-088a783a0f7b-p0-marker-3" x="157.86" y="150.26"/><use href="#sbmlsim-088a783a0f7b-p0-marker-3" x="160.94" y="133.43"/><use href="#sbmlsim-088a783a0f7b-p0-marker-3" x="164.03" y="144.91"/><use href="#sbmlsim-088a783a0f7b-p0-marker-3" x="170.19" y="152.17"/><use href="#sbmlsim-088a783a0f7b-p0-marker-3" x="176.35" y="165.56"/><use href="#sbmlsim-088a783a0f7b-p0-marker-3" x="188.67" y="192.33"/><use href="#sbmlsim-088a783a0f7b-p0-marker-3" x="200.99" y="206.1"/><use href="#sbmlsim-088a783a0f7b-p0-marker-3" x="225.63" y="215.62"/><use href="#sbmlsim-088a783a0f7b-p0-marker-3" x="299.55" y="225.22"/><use href="#sbmlsim-088a783a0f7b-p0-marker-3" x="373.48" y="228.63"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e7" data-legend="Sim 100"><g class="charton-mark charton-mark-path"><path d="M77.78 231.73L151.77 231.73L151.91 231.71L152 231.66L152.17 231.41L152.35 230.77L152.54 229.66L152.91 225.87L153.29 219.8L153.69 211.29L154.4 192.38L156.24 135.89L157.22 108.52L158.29 83.14L159.36 62.96L159.96 53.76L160.57 46.04L161.22 39.27L161.85 34.13L162.55 29.88L162.9 28.28L163.25 27.01L163.59 26.04L163.94 25.36L164.29 24.95L164.5 24.83L164.71 24.79L164.92 24.84L165.13 24.96L165.62 25.56L166.04 26.37L166.57 27.73L167.09 29.45L167.62 31.46L168.88 37.31L169.83 42.4L170.88 48.54L175.4 76.72L177.77 90.77L180.3 104.45L182.67 115.92L184.8 125.17L187.17 134.35L189.54 142.5L190.73 146.23L192.15 150.44L193.81 155L195.7 159.79L197.49 163.95L199.28 167.79L201.07 171.34L203.21 175.26L205 178.26L207.15 181.59L209.29 184.62L211.44 187.41L213.58 189.96L216.09 192.68L218.25 194.81L220.96 197.23L223.66 199.41L226.36 201.36L228.52 202.79L231.22 204.41L233.66 205.73L236.91 207.32L239.35 208.39L242.6 209.67L245.85 210.81L249.1 211.82L252.35 212.73L256.42 213.73L259.67 214.43L263.73 215.22L267.8 215.92L271.86 216.55L276.74 217.21L281.61 217.8L288.12 218.5L294.62 219.12L302.75 219.82L311.69 220.52L322.68 221.31L336.11 222.22L349.55 223.08L364.21 223.97L377.64 224.74L389.85 225.4L413.06 226.54L425.27 227.08L436.27 227.52L459.72 228.34" fill="none" stroke="#2ca02c" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e8" data-legend="100 mg tab ± SD (n=12)"><g class="charton-mark charton-mark-path"><path d="M154.78 187.74L157.86 123.11L160.94 96.33L164.03 90.98L170.19 78.36L176.35 96.72L188.67 152.94L200.99 177.42L225.63 199.48L299.55 219.41L373.48 226.94" fill="none" stroke="#2ca02c" stroke-width="1" stroke-dasharray="3.7 1.6" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-path"><path d="M154.78 230.96L154.78 144.52M157.86 180.48L157.86 65.74M160.94 152.94L160.94 39.73M164.03 143.76L164.03 38.2M170.19 112.78L170.19 43.94M176.35 134.58L176.35 58.85M188.67 175.89L188.67 129.99M200.99 190.8L200.99 164.03M225.63 205.68L225.63 193.29M299.55 223.39L299.55 215.43M373.48 229.01L373.48 224.88" fill="none" stroke="#2ca02c" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-088a783a0f7b-p0-marker-4" x="154.78" y="187.74"/><use href="#sbmlsim-088a783a0f7b-p0-marker-4" x="157.86" y="123.11"/><use href="#sbmlsim-088a783a0f7b-p0-marker-4" x="160.94" y="96.33"/><use href="#sbmlsim-088a783a0f7b-p0-marker-4" x="164.03" y="90.98"/><use href="#sbmlsim-088a783a0f7b-p0-marker-4" x="170.19" y="78.36"/><use href="#sbmlsim-088a783a0f7b-p0-marker-4" x="176.35" y="96.72"/><use href="#sbmlsim-088a783a0f7b-p0-marker-4" x="188.67" y="152.94"/><use href="#sbmlsim-088a783a0f7b-p0-marker-4" x="200.99" y="177.42"/><use href="#sbmlsim-088a783a0f7b-p0-marker-4" x="225.63" y="199.48"/><use href="#sbmlsim-088a783a0f7b-p0-marker-4" x="299.55" y="219.41"/><use href="#sbmlsim-088a783a0f7b-p0-marker-4" x="373.48" y="226.94"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e9" data-legend="100 mg sus ± SD (n=12)"><g class="charton-mark charton-mark-path"><path d="M154.78 183.92L157.86 101.31L160.94 59.24L164.03 55.79L170.19 78.36L176.35 100.16L188.67 156.38L200.99 178.56L225.63 205.53L299.55 220.86L373.48 227.14" fill="none" stroke="#2ca02c" stroke-width="1" stroke-dasharray="3.7 1.6" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-path"><path d="M154.78 188.51L154.78 179.33M157.86 159.06L157.86 43.55M160.94 106.66L160.94 11.81M164.03 100.54L164.03 11.05M170.19 121.58L170.19 35.14M176.35 136.11L176.35 64.21M188.67 178.18L188.67 134.58M200.99 190.8L200.99 166.32M225.63 214.28L225.63 196.77M299.55 224.84L299.55 216.89M373.48 230.58L373.48 223.69" fill="none" stroke="#2ca02c" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-088a783a0f7b-p0-marker-5" x="154.78" y="183.92"/><use href="#sbmlsim-088a783a0f7b-p0-marker-5" x="157.86" y="101.31"/><use href="#sbmlsim-088a783a0f7b-p0-marker-5" x="160.94" y="59.24"/><use href="#sbmlsim-088a783a0f7b-p0-marker-5" x="164.03" y="55.79"/><use href="#sbmlsim-088a783a0f7b-p0-marker-5" x="170.19" y="78.36"/><use href="#sbmlsim-088a783a0f7b-p0-marker-5" x="176.35" y="100.16"/><use href="#sbmlsim-088a783a0f7b-p0-marker-5" x="188.67" y="156.38"/><use href="#sbmlsim-088a783a0f7b-p0-marker-5" x="200.99" y="178.56"/><use href="#sbmlsim-088a783a0f7b-p0-marker-5" x="225.63" y="205.53"/><use href="#sbmlsim-088a783a0f7b-p0-marker-5" x="299.55" y="220.86"/><use href="#sbmlsim-088a783a0f7b-p0-marker-5" x="373.48" y="227.14"/></g></g></g><g class="charton-axis charton-axis-x" data-axis="x"><g class="charton-axis-line"><path d="M58.68 243L478.82 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M90.1 243L90.1 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M151.7 243L151.7 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M213.31 243L213.31 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M274.91 243L274.91 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M336.51 243L336.51 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M398.12 243L398.12 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M459.72 243L459.72 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="90.1" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">-10</text><text x="151.7" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">0</text><text x="213.31" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">10</text><text x="274.91" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">20</text><text x="336.51" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">30</text><text x="398.12" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">40</text><text x="459.72" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">50</text></g><g class="charton-axis-title"><text x="268.75" y="276" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="hanging">time [h]</text></g></g><g class="charton-axis charton-axis-y" data-axis="y"><g class="charton-axis-line"><path d="M58.68 0L58.68 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M58.68 231.73L53.68 231.73" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M58.68 174.8L53.68 174.8" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M58.68 117.87L53.68 117.87" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M58.68 60.94L53.68 60.94" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M58.68 4.01L53.68 4.01" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="50.68" y="231.73" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">0</text><text x="50.68" y="174.8" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">0.5</text><text x="50.68" y="117.87" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">1</text><text x="50.68" y="60.94" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">1.5</text><text x="50.68" y="4.01" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">2</text></g><g class="charton-axis-title"><text x="9" y="121.5" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 9 121.5)">HCTZ [μM]</text></g></g></svg><g class="sbmlsim-legend" data-plot="p0"><rect class="sbmlsim-legend-frame" x="326.48" y="64" width="154.34" height="172" rx="2" fill="#ffffff" fill-opacity="0.85" stroke="#e3e6ea" stroke-width="1"/><g class="sbmlsim-legend-entry" data-legend="Sim 0"><g class="sbmlsim-legend-swatch" transform="translate(332.48 78)"><path d="M0 0L24 0" fill="none" stroke="#000000" stroke-width="2"/></g><text class="sbmlsim-legend-label" x="362.48" y="78" font-size="10" fill="#1b1f24" dominant-baseline="central">Sim 0</text></g><g class="sbmlsim-legend-entry" data-legend="Sim 25"><g class="sbmlsim-legend-swatch" transform="translate(332.48 94)"><path d="M0 0L24 0" fill="none" stroke="#1f77b4" stroke-width="2"/></g><text class="sbmlsim-legend-label" x="362.48" y="94" font-size="10" fill="#1b1f24" dominant-baseline="central">Sim 25</text></g><g class="sbmlsim-legend-entry" data-legend="25 mg tab ± SD (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(332.48 110)"><path d="M0 0L24 0" fill="none" stroke="#1f77b4" stroke-width="1" stroke-dasharray="3.7 1.6"/><path d="M12 -5.5L12 5.5" fill="none" stroke="#1f77b4" stroke-width="1"/><circle cx="12" cy="0" r="3" fill="#1f77b4" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="362.48" y="110" font-size="10" fill="#1b1f24" dominant-baseline="central">25 mg tab ± SD (n=12)</text></g><g class="sbmlsim-legend-entry" data-legend="25 mg sus ± SD (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(332.48 126)"><path d="M0 0L24 0" fill="none" stroke="#1f77b4" stroke-width="1" stroke-dasharray="3.7 1.6"/><path d="M12 -5.5L12 5.5" fill="none" stroke="#1f77b4" stroke-width="1"/><rect x="9" y="-3" width="6" height="6" fill="#1f77b4" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="362.48" y="126" font-size="10" fill="#1b1f24" dominant-baseline="central">25 mg sus ± SD (n=12)</text></g><g class="sbmlsim-legend-entry" data-legend="Sim 50"><g class="sbmlsim-legend-swatch" transform="translate(332.48 142)"><path d="M0 0L24 0" fill="none" stroke="#ff7f0e" stroke-width="2"/></g><text class="sbmlsim-legend-label" x="362.48" y="142" font-size="10" fill="#1b1f24" dominant-baseline="central">Sim 50</text></g><g class="sbmlsim-legend-entry" data-legend="50 mg tab ± SD (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(332.48 158)"><path d="M0 0L24 0" fill="none" stroke="#ff7f0e" stroke-width="1" stroke-dasharray="3.7 1.6"/><path d="M12 -5.5L12 5.5" fill="none" stroke="#ff7f0e" stroke-width="1"/><circle cx="12" cy="0" r="3" fill="#ff7f0e" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="362.48" y="158" font-size="10" fill="#1b1f24" dominant-baseline="central">50 mg tab ± SD (n=12)</text></g><g class="sbmlsim-legend-entry" data-legend="50 mg sus ± SD (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(332.48 174)"><path d="M0 0L24 0" fill="none" stroke="#ff7f0e" stroke-width="1" stroke-dasharray="3.7 1.6"/><path d="M12 -5.5L12 5.5" fill="none" stroke="#ff7f0e" stroke-width="1"/><rect x="9" y="-3" width="6" height="6" fill="#ff7f0e" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="362.48" y="174" font-size="10" fill="#1b1f24" dominant-baseline="central">50 mg sus ± SD (n=12)</text></g><g class="sbmlsim-legend-entry" data-legend="Sim 100"><g class="sbmlsim-legend-swatch" transform="translate(332.48 190)"><path d="M0 0L24 0" fill="none" stroke="#2ca02c" stroke-width="2"/></g><text class="sbmlsim-legend-label" x="362.48" y="190" font-size="10" fill="#1b1f24" dominant-baseline="central">Sim 100</text></g><g class="sbmlsim-legend-entry" data-legend="100 mg tab ± SD (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(332.48 206)"><path d="M0 0L24 0" fill="none" stroke="#2ca02c" stroke-width="1" stroke-dasharray="3.7 1.6"/><path d="M12 -5.5L12 5.5" fill="none" stroke="#2ca02c" stroke-width="1"/><circle cx="12" cy="0" r="3" fill="#2ca02c" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="362.48" y="206" font-size="10" fill="#1b1f24" dominant-baseline="central">100 mg tab ± SD (n=12)</text></g><g class="sbmlsim-legend-entry" data-legend="100 mg sus ± SD (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(332.48 222)"><path d="M0 0L24 0" fill="none" stroke="#2ca02c" stroke-width="1" stroke-dasharray="3.7 1.6"/><path d="M12 -5.5L12 5.5" fill="none" stroke="#2ca02c" stroke-width="1"/><rect x="9" y="-3" width="6" height="6" fill="#2ca02c" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="362.48" y="222" font-size="10" fill="#1b1f24" dominant-baseline="central">100 mg sus ± SD (n=12)</text></g></g></svg>
+  <script type="application/json" data-figure-spec="Fig1">{
+  "contract": "figure/1",
+  "width": 504.0,
+  "height": 360.0,
+  "title": "Patel1984 Fig1",
+  "fonts": {
+    "title": 25.0,
+    "label": 18.0,
+    "tick": 15.0,
+    "tick_y": 15.0,
+    "legend": 10.0,
+    "title_weight": "bold",
+    "label_weight": "bold"
+  },
+  "grid": {
+    "rows": 1,
+    "columns": 1,
+    "wspace": 0.3,
+    "hspace": 0.3
+  },
+  "legend": {
+    "scope": "plot",
+    "position": "inside"
+  },
+  "plots": [
+    {
+      "id": "p0",
+      "row": 0,
+      "column": 0,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time",
+        "unit": "h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "HCTZ",
+        "unit": "\u03bcM",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e0",
+          "kind": "curve",
+          "label": "Sim 0",
+          "legend": "Sim 0",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            -12.0,
+            -11.999999999998444,
+            -11.999999984442221,
+            -11.999999828879993,
+            -11.999998273257702,
+            -11.999982717034808,
+            -11.999827154805862,
+            -11.998271532516391,
+            -11.982715309621685,
+            -11.827153080674627,
+            -10.271530791204047,
+            0.0,
+            0.0,
+            0.0006209604182856765,
+            6.210225143274355,
+            50.0
+          ],
+          "y": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "e1",
+          "kind": "curve",
+          "label": "Sim 25",
+          "legend": "Sim 25",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            -12.0,
+            0.011239480015980992,
+            0.04657208704790037,
+            0.07421153611317663,
+            0.10799948075536463,
+            0.13696057616295435,
+            0.19488276697813375,
+            0.25763180702791144,
+            0.32038084707768916,
+            0.436225228708048,
+            0.7339066790323746,
+            0.893638188962501,
+            1.0678907452499118,
+            1.2460749440907648,
+            1.3443385914276234,
+            1.4426022387644821,
+            1.5408658861013407,
+            1.650047716475628,
+            1.7592295468499155,
+            1.8742851815448678,
+            1.9236658328944676,
+            1.9895067013606005,
+            2.0388873527102,
+            2.104728221176333,
+            2.170569089642466,
+            2.2528701752251323,
+            2.3351712608077984,
+            2.4174723463904644,
+            2.582074517555797,
+            2.7801443559282197,
+            3.102897096866195,
+            3.8725382483336754,
+            4.245556070390588,
+            4.656883516569028,
+            5.030817558549429,
+            5.404751600529812,
+            5.778685642510194,
+            6.171429177538433,
+            6.5643231004984575,
+            6.844961616898475,
+            7.125600133298493,
+            7.40623864969851,
+            7.686877166098528,
+            7.967515682498545,
+            8.304281902178566,
+            8.641048121858587,
+            8.97781434153861,
+            9.31458056121863,
+            9.623519801686264,
+            9.960601851269772,
+            10.381954413249158,
+            10.803306975228542,
+            11.224659537207927,
+            11.646012099187313,
+            12.067364661166698,
+            12.826470781529064,
+            13.712094588618493,
+            14.724236082434981,
+            15.73637757625147,
+            16.87503675679502,
+            18.01369593733857,
+            19.40539049133624,
+            20.987232111785637,
+            23.078849842754547,
+            25.9310558395303,
+            29.73399716856463,
+            34.297526763405834,
+            38.29061515889189,
+            42.28983740309782,
+            46.00340091557475,
+            50.0
+          ],
+          "y": [
+            0.0,
+            1.0719222181527074e-07,
+            0.00012161422121694025,
+            0.0006734107574965756,
+            0.0023045086150480522,
+            0.004741698344400588,
+            0.012818592732709055,
+            0.026356782541335153,
+            0.04429123159346965,
+            0.08585413382998336,
+            0.2092776200848529,
+            0.26995380594017937,
+            0.32595106057363404,
+            0.3713479654870146,
+            0.3914512920656489,
+            0.40829458325705476,
+            0.4221061976049872,
+            0.4341853343680274,
+            0.4431389608543913,
+            0.4495392790051952,
+            0.4514174109162072,
+            0.4531751377786034,
+            0.45396732764105924,
+            0.45437000643670006,
+            0.4540785192961136,
+            0.45282215863479136,
+            0.45067057698030977,
+            0.44772101622692123,
+            0.43978787340264003,
+            0.42741799974460887,
+            0.4029848365751404,
+            0.3381980864599262,
+            0.30838416665629625,
+            0.2783810411862154,
+            0.253956241896708,
+            0.2321518054039903,
+            0.21273620234182233,
+            0.19461697501936212,
+            0.17851703236265998,
+            0.1681034139633186,
+            0.1584942364804822,
+            0.14961200768817104,
+            0.14138876430661207,
+            0.1337649547873537,
+            0.12533445831744802,
+            0.11761339304141993,
+            0.11053349432538596,
+            0.10403509463255714,
+            0.09853996868002693,
+            0.09300943931521724,
+            0.0867166312265572,
+            0.08104492235044639,
+            0.0759293794865291,
+            0.07131234945065243,
+            0.06714243256563378,
+            0.06061440767971789,
+            0.054341402388864465,
+            0.04858399953864856,
+            0.04399922978601913,
+            0.0399071404880464,
+            0.03666123173329234,
+            0.03352450674483269,
+            0.030726215878769517,
+            0.02781507980175064,
+            0.024637785050654903,
+            0.021046436656802482,
+            0.01718707617399374,
+            0.014142547490652116,
+            0.011458497649699508,
+            0.009330260774752006,
+            0.007434283007330656
+          ]
+        },
+        {
+          "id": "e2",
+          "kind": "curve",
+          "label": "25 mg tab \u00b1 SD (n=12)",
+          "legend": "25 mg tab \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            3.0,
+            4.0,
+            6.0,
+            8.0,
+            12.0,
+            24.0,
+            36.0
+          ],
+          "y": [
+            0.07658716829022508,
+            0.24051058112193488,
+            0.32885455156197524,
+            0.3594222371514949,
+            0.3862949277796441,
+            0.31105139402082643,
+            0.1820624790057105,
+            0.13201209271078268,
+            0.0782667114544844,
+            0.030231776956667795,
+            0.015451797111185762
+          ],
+          "yerr": [
+            0.07356399059455829,
+            0.10883439704400406,
+            0.13134027544507898,
+            0.12092710782667118,
+            0.09741350352704066,
+            0.07087672153174339,
+            0.03896540141081627,
+            0.031911320120927116,
+            0.03997312730937186,
+            0.021162243869667453,
+            0.01746724890829695
+          ]
+        },
+        {
+          "id": "e3",
+          "kind": "curve",
+          "label": "25 mg sus \u00b1 SD (n=12)",
+          "legend": "25 mg sus \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            3.0,
+            4.0,
+            6.0,
+            8.0,
+            12.0,
+            24.0,
+            36.0
+          ],
+          "y": [
+            0.14007389989922747,
+            0.34598589183742035,
+            0.4098085320792746,
+            0.4131676184077932,
+            0.3963721867651999,
+            0.32415183070204917,
+            0.17265703728585827,
+            0.12596573731944916,
+            0.06818945246892848,
+            0.03560631508229762,
+            0.024857238831037964
+          ],
+          "yerr": [
+            0.09875713805844812,
+            0.17467248908296948,
+            0.15115888478333897,
+            0.14779979845482033,
+            0.11756802149815254,
+            0.09035942223715152,
+            0.05172992945918712,
+            0.03157541148807525,
+            0.024521330198186097,
+            0.01847497480685254,
+            0.02015451797111186
+          ]
+        },
+        {
+          "id": "e4",
+          "kind": "curve",
+          "label": "Sim 50",
+          "legend": "Sim 50",
+          "axis": "y",
+          "style": {
+            "color": "#ff7f0e",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#ff7f0e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            -12.0,
+            0.011392196713652917,
+            0.048551992062757184,
+            0.07729279577279347,
+            0.11013942858426351,
+            0.1388802322942998,
+            0.19636183971437238,
+            0.2579492762358787,
+            0.3236425418588188,
+            0.43907536160558225,
+            0.7363051308743612,
+            0.8911123023685169,
+            1.0614508130550935,
+            1.2379951098129045,
+            1.3309131607380682,
+            1.4331230167557483,
+            1.5353328727734283,
+            1.6468345338836248,
+            1.758582389104123,
+            1.8705764384349228,
+            1.9265734631003226,
+            1.9825704877657226,
+            2.0385675124311224,
+            2.0665660247638225,
+            2.1085637932628725,
+            2.178560074094622,
+            2.262555611092722,
+            2.332551891924472,
+            2.4165474289225717,
+            2.50059034756884,
+            2.584680647863276,
+            2.773883823525758,
+            2.9210418490410213,
+            3.110245024703503,
+            3.856822930214207,
+            4.236335243129497,
+            4.647473582121061,
+            5.026985895036351,
+            5.406498207951661,
+            5.770257948643094,
+            6.150253788072469,
+            6.340251707787157,
+            6.577749107430517,
+            6.862745987002548,
+            7.147742866574579,
+            7.432739746146611,
+            7.717736625718643,
+            8.002733505290674,
+            8.335229864791378,
+            8.62113688721621,
+            8.97852066524725,
+            9.33590444327829,
+            9.69328822130933,
+            10.050671999340372,
+            10.47953253297762,
+            10.83691631100866,
+            11.265776844645908,
+            11.698806033017664,
+            12.131835221389421,
+            12.456607112668237,
+            12.889636301039994,
+            13.32266548941175,
+            13.755694677783508,
+            14.188723866155264,
+            14.73001035161996,
+            15.163039539991715,
+            15.70432602545641,
+            16.300051811864485,
+            16.788141605973436,
+            17.438927998118707,
+            18.08971439026398,
+            19.39128717455452,
+            21.018253154917698,
+            22.15712934117192,
+            23.296005527426118,
+            26.06184769404345,
+            29.80386944887867,
+            34.44172519905605,
+            38.34965221158339,
+            42.25757922411073,
+            46.165506236638066,
+            50.0
+          ],
+          "y": [
+            0.0,
+            2.3236892313315455e-07,
+            0.0002861675135826653,
+            0.0015479504854825174,
+            0.0048999185817901955,
+            0.009880037099673654,
+            0.026163291454329395,
+            0.05287427361858959,
+            0.09065477633233053,
+            0.17394971142587337,
+            0.42048731962021585,
+            0.5381187228800438,
+            0.648172501495999,
+            0.7390866749320726,
+            0.7778036337411395,
+            0.8136112456054753,
+            0.8428099406001969,
+            0.8677521230685771,
+            0.8861889480994064,
+            0.8987559711453411,
+            0.9030253794656435,
+            0.9060571206305228,
+            0.907927168120144,
+            0.9084496592137065,
+            0.9087430405999761,
+            0.907997189908622,
+            0.9052269949431295,
+            0.901503698283401,
+            0.8955165107940197,
+            0.8880507348177181,
+            0.8792863881387323,
+            0.8556936545509028,
+            0.8344987706670355,
+            0.8047769812108005,
+            0.6789980641217461,
+            0.6181866322393189,
+            0.5580615801120403,
+            0.5083858218375805,
+            0.4641115419956119,
+            0.4262988957965788,
+            0.3910792087357422,
+            0.3749353798517572,
+            0.35599850449775866,
+            0.33494292561579925,
+            0.3155358937200636,
+            0.2976165731222298,
+            0.28104421898811216,
+            0.26569574665530543,
+            0.2491928331952448,
+            0.2361028794157733,
+            0.22103855154499827,
+            0.20728388566472505,
+            0.1947135908855035,
+            0.18321706359435347,
+            0.17070079300152027,
+            0.1612345437185911,
+            0.15091550783583596,
+            0.14153273419247256,
+            0.13308172589417377,
+            0.1272954272214643,
+            0.12024492456344998,
+            0.11388043182673774,
+            0.10812965383964376,
+            0.1029278198662574,
+            0.09710961899812683,
+            0.09293973769394756,
+            0.08825869157395969,
+            0.08370238350686889,
+            0.0803727254496312,
+            0.07641846483876077,
+            0.07293773976720905,
+            0.06710532616383251,
+            0.06135494540717511,
+            0.0580276267443548,
+            0.05509610782005738,
+            0.04901054739795305,
+            0.041968561965640416,
+            0.03414297674089193,
+            0.02820024730627047,
+            0.022957099254065784,
+            0.01849101280229771,
+            0.01486856601588506
+          ]
+        },
+        {
+          "id": "e5",
+          "kind": "curve",
+          "label": "50 mg tab \u00b1 SD (n=12)",
+          "legend": "50 mg tab \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#ff7f0e",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "fill": "#ff7f0e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            3.0,
+            4.0,
+            6.0,
+            8.0,
+            12.0,
+            24.0,
+            36.0
+          ],
+          "y": [
+            0.1662747732616729,
+            0.6180718844474304,
+            0.7793080282163253,
+            0.8431306684581796,
+            0.7121263016459525,
+            0.5979173664763187,
+            0.3795767551226068,
+            0.2710782667114546,
+            0.14880752435337594,
+            0.06617400067181728,
+            0.0292240510581122
+          ],
+          "yerr": [
+            0.12966073228081965,
+            0.4198857910648305,
+            0.3090359422237152,
+            0.3426268055089017,
+            0.19146792072556268,
+            0.09405441719852202,
+            0.053745381256298304,
+            0.04534766543500169,
+            0.03527040644944576,
+            0.02586496472959356,
+            0.015451797111185762
+          ]
+        },
+        {
+          "id": "e6",
+          "kind": "curve",
+          "label": "50 mg sus \u00b1 SD (n=12)",
+          "legend": "50 mg sus \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#ff7f0e",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#ff7f0e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            3.0,
+            4.0,
+            6.0,
+            8.0,
+            12.0,
+            24.0,
+            36.0
+          ],
+          "y": [
+            0.3527040644944576,
+            0.7154853879744713,
+            0.8632851864292915,
+            0.7625125965737322,
+            0.6986899563318779,
+            0.5811219348337253,
+            0.34598589183742035,
+            0.22505878401074914,
+            0.14141753443063493,
+            0.057104467584816944,
+            0.027208599261001016
+          ],
+          "yerr": [
+            0.17131340275445084,
+            0.26536781995297287,
+            0.2821632515955661,
+            0.22505878401074914,
+            0.16795431642593217,
+            0.11420893516963389,
+            0.07054081289889153,
+            0.06180718844474305,
+            0.03694994961370508,
+            0.025529056096741692,
+            0.02384951293248237
+          ]
+        },
+        {
+          "id": "e7",
+          "kind": "curve",
+          "label": "Sim 100",
+          "legend": "Sim 100",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            -12.0,
+            0.011391092929920887,
+            0.032735037904528023,
+            0.048024965939820655,
+            0.07477220700720484,
+            0.10486285320801206,
+            0.13495349940881926,
+            0.1951347918104337,
+            0.2569894017553224,
+            0.3222067965523877,
+            0.4375914181164262,
+            0.7367397473295967,
+            0.8952746571619797,
+            1.0689081298355423,
+            1.2425416025091047,
+            1.3406822609767706,
+            1.4388229194444364,
+            1.5445466656516658,
+            1.646614093265009,
+            1.760022346168724,
+            1.8167264726205814,
+            1.873430599072439,
+            1.9301347255242964,
+            1.9868388519761537,
+            2.043542978428011,
+            2.0775654542991258,
+            2.11158793017024,
+            2.145610406041355,
+            2.179632881912469,
+            2.2592128072205657,
+            2.327451907238291,
+            2.4127507822604475,
+            2.4980496572826043,
+            2.5833485323047607,
+            2.7880658323579364,
+            2.941603807397818,
+            3.1122015574421313,
+            3.8466609501984803,
+            4.231172688472538,
+            4.641318542631531,
+            5.025830280905588,
+            5.372068039905624,
+            5.756934167286446,
+            6.141800294667268,
+            6.33423335835768,
+            6.5651530347861735,
+            6.834559323952749,
+            7.142452225857407,
+            7.432661392224456,
+            7.722870558591505,
+            8.013079724958553,
+            8.361330724599012,
+            8.651539890966061,
+            8.99979089060652,
+            9.348041890246979,
+            9.696292889887438,
+            10.044543889527896,
+            10.452118888798532,
+            10.802934221152524,
+            11.241453386595015,
+            11.679972552037505,
+            12.118491717479996,
+            12.469307049833988,
+            12.90782621527648,
+            13.303637882879778,
+            13.831386773017512,
+            14.227198440620812,
+            14.754947330758545,
+            15.282696220896279,
+            15.810445111034012,
+            16.338194001171747,
+            16.997880113843912,
+            17.525629003981646,
+            18.18531511665381,
+            18.84500122932598,
+            19.504687341998146,
+            20.296310677204747,
+            21.087934012411345,
+            22.143431792686812,
+            23.19892957296225,
+            24.518301798306545,
+            25.96961124618527,
+            27.753995783448485,
+            29.9349102178813,
+            32.11582465231412,
+            34.49500403533173,
+            36.67591846976455,
+            38.65856795561256,
+            42.42560197872379,
+            44.408251464571805,
+            46.19263600183502,
+            50.0
+          ],
+          "y": [
+            0.0,
+            4.639299157672924e-07,
+            0.00011241320411751922,
+            0.0005485650791148213,
+            0.0027642189441994293,
+            0.008403650765403625,
+            0.01815735898992107,
+            0.051452870525038115,
+            0.10477812318273177,
+            0.17948053318356433,
+            0.3455636163098935,
+            0.8416742501774753,
+            1.0821283376071802,
+            1.304976864201443,
+            1.4822467424151011,
+            1.5630520630056928,
+            1.6308173453977408,
+            1.690271086982003,
+            1.7354189777526317,
+            1.7727732992683987,
+            1.7868200417114626,
+            1.7980094736715353,
+            1.8065084591092406,
+            1.8124792408981565,
+            1.8160792583642804,
+            1.817164952123221,
+            1.817484243033109,
+            1.8170685468418377,
+            1.8159486159508909,
+            1.8107476175335515,
+            1.8036310369749706,
+            1.7916407184559107,
+            1.776592552587564,
+            1.758868856145672,
+            1.707489298394485,
+            1.6627693728191864,
+            1.6089179522196713,
+            1.3613674475219557,
+            1.2379640907036156,
+            1.1178269205214169,
+            1.0170573745759517,
+            0.935834063410104,
+            0.8552198745029236,
+            0.7836383292405011,
+            0.7508655647607066,
+            0.7139398666510101,
+            0.6738981777580143,
+            0.6317642907345237,
+            0.5952426170690034,
+            0.5615145034199618,
+            0.5303203081354366,
+            0.49591431136204767,
+            0.469533903442899,
+            0.44036917122046804,
+            0.41367641641623076,
+            0.3892252096733109,
+            0.36681142302794045,
+            0.34292366197722485,
+            0.3241987402461812,
+            0.30294471949788804,
+            0.28384135952812944,
+            0.26665843075386975,
+            0.2541563024307224,
+            0.2399286119336459,
+            0.22829340153639693,
+            0.21436504302511614,
+            0.20498037602005417,
+            0.19371673198909245,
+            0.18371309030620106,
+            0.17480788129291963,
+            0.1668596414627286,
+            0.15808290450781762,
+            0.15185837268727415,
+            0.14492316764951096,
+            0.13878462871029165,
+            0.13331238966616163,
+            0.12747153877523487,
+            0.1222748578104791,
+            0.11613007124343648,
+            0.11066707505589726,
+            0.10452966866813279,
+            0.09839453203590448,
+            0.09143048083109466,
+            0.08347199481894448,
+            0.07593333559952259,
+            0.06811552580605248,
+            0.0613328149433938,
+            0.05551780251441298,
+            0.045497592229613436,
+            0.04080221865419053,
+            0.036925552608977195,
+            0.02973713203334629
+          ]
+        },
+        {
+          "id": "e8",
+          "kind": "curve",
+          "label": "100 mg tab \u00b1 SD (n=12)",
+          "legend": "100 mg tab \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            3.0,
+            4.0,
+            6.0,
+            8.0,
+            12.0,
+            24.0,
+            36.0
+          ],
+          "y": [
+            0.3862949277796441,
+            0.9539805172992949,
+            1.1891165602956,
+            1.2361437688948609,
+            1.346993617735976,
+            1.1857574739670813,
+            0.6919717836748407,
+            0.47699025864964745,
+            0.2831709774941217,
+            0.10816257977830035,
+            0.04198857910648304
+          ],
+          "yerr": [
+            0.3795767551226068,
+            0.5038629492777966,
+            0.4971447766207593,
+            0.4635539133355729,
+            0.30231776956667794,
+            0.3325495465233458,
+            0.20154517971111863,
+            0.11756802149815254,
+            0.05441719852200203,
+            0.0349344978165939,
+            0.018139066174000677
+          ]
+        },
+        {
+          "id": "e9",
+          "kind": "curve",
+          "label": "100 mg sus \u00b1 SD (n=12)",
+          "legend": "100 mg sus \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            3.0,
+            4.0,
+            6.0,
+            8.0,
+            12.0,
+            24.0,
+            36.0
+          ],
+          "y": [
+            0.4198857910648305,
+            1.1454484380248575,
+            1.5149479341619085,
+            1.5451797111185763,
+            1.346993617735976,
+            1.1555256970104135,
+            0.6617400067181729,
+            0.4669129996640915,
+            0.2300974135035271,
+            0.09539805172992948,
+            0.04030903594222372
+          ],
+          "yerr": [
+            0.04030903594222372,
+            0.5072220356063152,
+            0.41652670473631187,
+            0.39301310043668136,
+            0.3795767551226068,
+            0.3157541148807525,
+            0.19146792072556268,
+            0.10749076251259661,
+            0.07692307692307694,
+            0.0349344978165939,
+            0.030231776956667795
+          ]
+        }
+      ]
+    }
+  ]
+}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">Fig2</span>
       <span class="exp">
-<a href="Patel1984_Fig2.svg">svg</a>      </span>
+<a href="Patel1984_Fig2.svg">svg</a><a href="Patel1984_Fig2.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Patel1984_Fig2.svg" alt="Fig2">
-    </figure>
+    <figure data-figure="Fig2">
+<svg width="504" height="360" viewBox="0 0 504 360" class="sbmlsim-figure" role="img" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>Patel1984 Fig2</title><defs><clipPath id="sbmlsim-1f0d494f1ea8-p0-clip-0"><rect x="64.62" y="0" width="414.41" height="243"/></clipPath><circle id="sbmlsim-1f0d494f1ea8-p0-marker-0" cx="0" cy="0" r="3" fill="#1f77b4" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-1f0d494f1ea8-p0-marker-1" x="-3" y="-3" width="6" height="6" fill="#1f77b4" stroke="#000000" stroke-width="1"/><circle id="sbmlsim-1f0d494f1ea8-p0-marker-2" cx="0" cy="0" r="3" fill="#ff7f0e" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-1f0d494f1ea8-p0-marker-3" x="-3" y="-3" width="6" height="6" fill="#ff7f0e" stroke="#000000" stroke-width="1"/><circle id="sbmlsim-1f0d494f1ea8-p0-marker-4" cx="0" cy="0" r="3" fill="#2ca02c" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-1f0d494f1ea8-p0-marker-5" x="-3" y="-3" width="6" height="6" fill="#2ca02c" stroke="#000000" stroke-width="1"/><circle id="sbmlsim-1f0d494f1ea8-p0-marker-6" cx="0" cy="0" r="3" fill="#d62728" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-1f0d494f1ea8-p0-marker-7" x="-3" y="-3" width="6" height="6" fill="#d62728" stroke="#000000" stroke-width="1"/></defs><g class="charton-background"><rect x="0" y="0" width="504" height="360" fill="#ffffff"/></g><g class="sbmlsim-figure-title"><text x="279.82" y="25" font-size="25" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1b1f24">Patel1984 Fig2</text></g><svg class="sbmlsim-plot" data-plot="p0" x="8" y="58" width="488" height="294" overflow="visible"><g class="charton-plot" clip-path="url(#sbmlsim-1f0d494f1ea8-p0-clip-0)"><g class="sbmlsim-element sbmlsim-curve" data-element="e0" data-legend="Sim 0"><g class="charton-mark charton-mark-path"><path d="M84.35 231.95L84.35 231.95L84.35 231.95L84.35 231.95L84.35 231.95L84.35 231.95L84.35 231.95L84.36 231.95L84.43 231.95L85.18 231.95L92.67 231.95L142.11 231.95L142.11 231.95L142.11 231.95L172 231.95L382.76 231.95" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e1" data-legend="Sim 25"><g class="charton-mark charton-mark-path"><path d="M84.35 231.95L142.49 231.95L143.51 231.93L144.31 231.83L145.18 231.62L146.06 231.3L147 230.83L148 230.23L149.79 228.98L153.9 225.81L155.97 224.29L158.24 222.76L160.39 221.47L162.72 220.22L165.06 219.12L167.58 218.08L170.1 217.16L173.43 216.11L177.21 215.09L181 214.23L185.32 213.39L190.05 212.61L194.92 211.93L200.19 211.31L206.28 210.7L212.37 210.17L219.67 209.63L227.59 209.11L236.72 208.59L246.78 208.07L257.76 207.56L268.75 207.11L280.64 206.65L304.44 205.88L329.15 205.25L355.28 204.74L382.76 204.34" fill="none" stroke="#1f77b4" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e2" data-legend="25 mg tab (n=12)"><g class="charton-mark charton-mark-path"><path d="M151.73 227.94L161.36 222.73L170.99 218.82L180.61 217.51L199.86 214.87L257.62 211.29L286.5 209.93L315.38 208.13L373.14 205.84" fill="none" stroke="#1f77b4" stroke-width="1" stroke-dasharray="3.7 1.6" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-1f0d494f1ea8-p0-marker-0" x="151.73" y="227.94"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-0" x="161.36" y="222.73"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-0" x="170.99" y="218.82"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-0" x="180.61" y="217.51"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-0" x="199.86" y="214.87"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-0" x="257.62" y="211.29"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-0" x="286.5" y="209.93"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-0" x="315.38" y="208.13"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-0" x="373.14" y="205.84"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e3" data-legend="25 mg sus (n=12)"><g class="charton-mark charton-mark-path"><path d="M151.73 226.21L161.36 222.3L170.99 218.82L180.61 217.07L199.86 214.44L257.62 209.99L286.5 209.06L315.38 206.41L373.14 205.41" fill="none" stroke="#1f77b4" stroke-width="1" stroke-dasharray="3.7 1.6" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-1f0d494f1ea8-p0-marker-1" x="151.73" y="226.21"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-1" x="161.36" y="222.3"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-1" x="170.99" y="218.82"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-1" x="180.61" y="217.07"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-1" x="199.86" y="214.44"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-1" x="257.62" y="209.99"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-1" x="286.5" y="209.06"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-1" x="315.38" y="206.41"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-1" x="373.14" y="205.41"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e4" data-legend="Sim 50"><g class="charton-mark charton-mark-path"><path d="M84.35 231.95L142.5 231.95L143.51 231.9L144.31 231.71L145.17 231.3L146.07 230.64L146.99 229.72L148.02 228.49L149.81 225.97L153.87 219.71L155.96 216.63L158.19 213.63L160.37 211L162.65 208.56L164.93 206.4L167.37 204.36L170.11 202.36L171.71 201.31L173.54 200.2L175.37 199.18L177.2 198.23L179.02 197.36L181.08 196.46L183.26 195.58L185.32 194.81L187.39 194.1L189.79 193.34L192.2 192.64L194.95 191.9L197.89 191.18L200.5 190.6L206.23 189.45L212.48 188.38L219.78 187.29L227.61 186.27L236.22 185.28L246.4 184.23L257.37 183.21L269.11 182.23L280.86 181.34L292.6 180.53L304.35 179.81L316.11 179.17L329.04 178.54L341.97 178L354.9 177.53L369.01 177.09L382.76 176.73" fill="none" stroke="#ff7f0e" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e5" data-legend="50 mg tab (n=12)"><g class="charton-mark charton-mark-path"><path d="M151.73 223.62L161.36 214.96L170.99 208.03L180.61 203.68L199.86 200.19L257.62 193.58L286.5 191.35L315.38 188.7L373.14 185.54" fill="none" stroke="#ff7f0e" stroke-width="1" stroke-dasharray="3.7 1.6" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-1f0d494f1ea8-p0-marker-2" x="151.73" y="223.62"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-2" x="161.36" y="214.96"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-2" x="170.99" y="208.03"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-2" x="180.61" y="203.68"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-2" x="199.86" y="200.19"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-2" x="257.62" y="193.58"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-2" x="286.5" y="191.35"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-2" x="315.38" y="188.7"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-2" x="373.14" y="185.54"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e6" data-legend="50 mg sus (n=12)"><g class="charton-mark charton-mark-path"><path d="M151.73 223.19L161.36 211.5L170.99 205L180.61 201.96L199.86 198.03L257.62 191.85L286.5 190.06L315.38 188.26L373.14 185.11" fill="none" stroke="#ff7f0e" stroke-width="1" stroke-dasharray="3.7 1.6" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-1f0d494f1ea8-p0-marker-3" x="151.73" y="223.19"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-3" x="161.36" y="211.5"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-3" x="170.99" y="205"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-3" x="180.61" y="201.96"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-3" x="199.86" y="198.03"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-3" x="257.62" y="191.85"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-3" x="286.5" y="190.06"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-3" x="315.38" y="188.26"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-3" x="373.14" y="185.11"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e7" data-legend="Sim 100"><g class="charton-mark charton-mark-path"><path d="M84.35 231.95L142.5 231.95L143.06 231.93L143.51 231.85L143.92 231.7L144.31 231.47L144.74 231.11L145.18 230.64L146.05 229.34L147 227.48L148.01 225.03L149.81 219.98L153.88 207.43L155.94 201.39L158.15 195.4L160.37 190.04L162.72 185.02L165.06 180.61L166.3 178.5L167.59 176.42L170.19 172.66L171.85 170.48L173.71 168.24L175.56 166.19L177.32 164.39L179.28 162.54L181.23 160.84L183.19 159.26L185.42 157.6L187.66 156.07L189.89 154.67L192.41 153.2L194.95 151.85L197.48 150.61L200.43 149.27L203.39 148.04L206.14 146.98L209.31 145.85L212.49 144.79L215.66 143.81L219.47 142.71L223.28 141.68L227.09 140.71L231.54 139.65L235.98 138.65L241.07 137.57L246.15 136.55L251.23 135.58L256.94 134.54L268.06 132.67L273.78 131.77L280.46 130.78L291.91 129.2L304.32 127.68L315.77 126.42L328.17 125.21L340.58 124.15L353.94 123.17L368.25 122.27L382.76 121.5" fill="none" stroke="#2ca02c" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e8" data-legend="100 mg tab (n=12)"><g class="charton-mark charton-mark-path"><path d="M151.73 217.57L161.36 193.36L170.99 179.52L180.61 171.72L199.86 164.33L257.62 154.7L286.5 151.18L315.38 148.53L373.14 145.37" fill="none" stroke="#2ca02c" stroke-width="1" stroke-dasharray="3.7 1.6" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-1f0d494f1ea8-p0-marker-4" x="151.73" y="217.57"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-4" x="161.36" y="193.36"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-4" x="170.99" y="179.52"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-4" x="180.61" y="171.72"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-4" x="199.86" y="164.33"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-4" x="257.62" y="154.7"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-4" x="286.5" y="151.18"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-4" x="315.38" y="148.53"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-4" x="373.14" y="145.37"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e9" data-legend="100 mg sus (n=12)"><g class="charton-mark charton-mark-path"><path d="M151.73 211.95L161.36 188.18L170.99 176.93L180.61 169.56L199.86 162.18L257.62 151.25L286.5 146.86L315.38 144.21L373.14 140.62" fill="none" stroke="#2ca02c" stroke-width="1" stroke-dasharray="3.7 1.6" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-1f0d494f1ea8-p0-marker-5" x="151.73" y="211.95"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-5" x="161.36" y="188.18"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-5" x="170.99" y="176.93"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-5" x="180.61" y="169.56"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-5" x="199.86" y="162.18"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-5" x="257.62" y="151.25"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-5" x="286.5" y="146.86"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-5" x="315.38" y="144.21"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-5" x="373.14" y="140.62"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e10" data-legend="Sim 200"><g class="charton-mark charton-mark-path"><path d="M84.35 231.95L142.5 231.95L143.08 231.9L143.52 231.73L143.94 231.42L144.32 230.98L144.75 230.26L145.19 229.31L146.06 226.72L146.98 223.06L148 218.21L149.82 207.96L153.87 182.96L155.94 170.82L158.2 158.6L160.37 148.12L162.64 138.4L164.96 129.63L166.14 125.56L167.47 121.27L168.8 117.26L170.13 113.5L171.76 109.23L173.53 104.93L175.31 100.95L177.1 97.27L179.1 93.45L181.1 89.94L183.11 86.7L185.33 83.38L187.45 80.47L189.8 77.49L192.15 74.75L194.84 71.86L197.53 69.22L200.22 66.78L203.27 64.23L206.31 61.89L209.35 59.72L212.91 57.37L216.46 55.19L219.76 53.3L223.57 51.25L227.39 49.32L231.97 47.15L236.55 45.1L241.13 43.16L246.47 41.02L251.81 38.98L257.15 37.05L262.49 35.21L268.6 33.21L274.7 31.3L280.81 29.5L286.15 28L292.26 26.36L298.36 24.82L304.47 23.36L310.57 21.99L316.68 20.69L322.78 19.48L328.89 18.34L334.62 17.33L341.5 16.21L348.37 15.17L355.25 14.21L362.12 13.32L369 12.5L375.87 11.74L382.76 11.05" fill="none" stroke="#d62728" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e11" data-legend="200 mg tab (n=12)"><g class="charton-mark charton-mark-path"><path d="M151.73 194.25L161.36 143.69L170.99 117.32L180.61 104.77L199.86 87.45L257.62 63.99L286.5 57.02L315.38 51.77L373.14 46.02" fill="none" stroke="#d62728" stroke-width="1" stroke-dasharray="3.7 1.6" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-1f0d494f1ea8-p0-marker-6" x="151.73" y="194.25"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-6" x="161.36" y="143.69"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-6" x="170.99" y="117.32"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-6" x="180.61" y="104.77"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-6" x="199.86" y="87.45"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-6" x="257.62" y="63.99"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-6" x="286.5" y="57.02"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-6" x="315.38" y="51.77"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-6" x="373.14" y="46.02"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e12" data-legend="200 mg sus (n=12)"><g class="charton-mark charton-mark-path"><path d="M151.73 186.47L161.36 140.66L170.99 111.7L180.61 95.27L199.86 74.92L257.62 55.35L286.5 46.65L315.38 42.27L373.14 35.66" fill="none" stroke="#d62728" stroke-width="1" stroke-dasharray="3.7 1.6" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-1f0d494f1ea8-p0-marker-7" x="151.73" y="186.47"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-7" x="161.36" y="140.66"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-7" x="170.99" y="111.7"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-7" x="180.61" y="95.27"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-7" x="199.86" y="74.92"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-7" x="257.62" y="55.35"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-7" x="286.5" y="46.65"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-7" x="315.38" y="42.27"/><use href="#sbmlsim-1f0d494f1ea8-p0-marker-7" x="373.14" y="35.66"/></g></g></g><g class="charton-axis charton-axis-x" data-axis="x"><g class="charton-axis-line"><path d="M64.62 243L479.02 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M93.98 243L93.98 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M142.11 243L142.11 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M190.24 243L190.24 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M238.37 243L238.37 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M286.5 243L286.5 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M334.63 243L334.63 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M382.76 243L382.76 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M430.89 243L430.89 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M479.02 243L479.02 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="93.98" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">-10</text><text x="142.11" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">0</text><text x="190.24" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">10</text><text x="238.37" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">20</text><text x="286.5" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">30</text><text x="334.63" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">40</text><text x="382.76" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">50</text><text x="430.89" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">60</text><text x="479.02" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">70</text></g><g class="charton-axis-title"><text x="271.82" y="276" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="hanging">time [h]</text></g></g><g class="charton-axis charton-axis-y" data-axis="y"><g class="charton-axis-line"><path d="M64.62 0L64.62 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M64.62 231.95L59.62 231.95" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M64.62 181L59.62 181" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M64.62 130.05L59.62 130.05" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M64.62 79.09L59.62 79.09" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M64.62 28.14L59.62 28.14" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="56.62" y="231.95" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">0</text><text x="56.62" y="181" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">100</text><text x="56.62" y="130.05" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">200</text><text x="56.62" y="79.09" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">300</text><text x="56.62" y="28.14" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">400</text></g><g class="charton-axis-title"><text x="9" y="121.5" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 9 121.5)">HCTZ urine [μmol]</text></g></g></svg><g class="sbmlsim-legend" data-plot="p0"><rect class="sbmlsim-legend-frame" x="350.52" y="75" width="130.5" height="220" rx="2" fill="#ffffff" fill-opacity="0.85" stroke="#e3e6ea" stroke-width="1"/><g class="sbmlsim-legend-entry" data-legend="Sim 0"><g class="sbmlsim-legend-swatch" transform="translate(356.52 89)"><path d="M0 0L24 0" fill="none" stroke="#000000" stroke-width="2"/></g><text class="sbmlsim-legend-label" x="386.52" y="89" font-size="10" fill="#1b1f24" dominant-baseline="central">Sim 0</text></g><g class="sbmlsim-legend-entry" data-legend="Sim 25"><g class="sbmlsim-legend-swatch" transform="translate(356.52 105)"><path d="M0 0L24 0" fill="none" stroke="#1f77b4" stroke-width="2"/></g><text class="sbmlsim-legend-label" x="386.52" y="105" font-size="10" fill="#1b1f24" dominant-baseline="central">Sim 25</text></g><g class="sbmlsim-legend-entry" data-legend="25 mg tab (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(356.52 121)"><path d="M0 0L24 0" fill="none" stroke="#1f77b4" stroke-width="1" stroke-dasharray="3.7 1.6"/><circle cx="12" cy="0" r="3" fill="#1f77b4" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="386.52" y="121" font-size="10" fill="#1b1f24" dominant-baseline="central">25 mg tab (n=12)</text></g><g class="sbmlsim-legend-entry" data-legend="25 mg sus (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(356.52 137)"><path d="M0 0L24 0" fill="none" stroke="#1f77b4" stroke-width="1" stroke-dasharray="3.7 1.6"/><rect x="9" y="-3" width="6" height="6" fill="#1f77b4" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="386.52" y="137" font-size="10" fill="#1b1f24" dominant-baseline="central">25 mg sus (n=12)</text></g><g class="sbmlsim-legend-entry" data-legend="Sim 50"><g class="sbmlsim-legend-swatch" transform="translate(356.52 153)"><path d="M0 0L24 0" fill="none" stroke="#ff7f0e" stroke-width="2"/></g><text class="sbmlsim-legend-label" x="386.52" y="153" font-size="10" fill="#1b1f24" dominant-baseline="central">Sim 50</text></g><g class="sbmlsim-legend-entry" data-legend="50 mg tab (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(356.52 169)"><path d="M0 0L24 0" fill="none" stroke="#ff7f0e" stroke-width="1" stroke-dasharray="3.7 1.6"/><circle cx="12" cy="0" r="3" fill="#ff7f0e" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="386.52" y="169" font-size="10" fill="#1b1f24" dominant-baseline="central">50 mg tab (n=12)</text></g><g class="sbmlsim-legend-entry" data-legend="50 mg sus (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(356.52 185)"><path d="M0 0L24 0" fill="none" stroke="#ff7f0e" stroke-width="1" stroke-dasharray="3.7 1.6"/><rect x="9" y="-3" width="6" height="6" fill="#ff7f0e" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="386.52" y="185" font-size="10" fill="#1b1f24" dominant-baseline="central">50 mg sus (n=12)</text></g><g class="sbmlsim-legend-entry" data-legend="Sim 100"><g class="sbmlsim-legend-swatch" transform="translate(356.52 201)"><path d="M0 0L24 0" fill="none" stroke="#2ca02c" stroke-width="2"/></g><text class="sbmlsim-legend-label" x="386.52" y="201" font-size="10" fill="#1b1f24" dominant-baseline="central">Sim 100</text></g><g class="sbmlsim-legend-entry" data-legend="100 mg tab (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(356.52 217)"><path d="M0 0L24 0" fill="none" stroke="#2ca02c" stroke-width="1" stroke-dasharray="3.7 1.6"/><circle cx="12" cy="0" r="3" fill="#2ca02c" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="386.52" y="217" font-size="10" fill="#1b1f24" dominant-baseline="central">100 mg tab (n=12)</text></g><g class="sbmlsim-legend-entry" data-legend="100 mg sus (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(356.52 233)"><path d="M0 0L24 0" fill="none" stroke="#2ca02c" stroke-width="1" stroke-dasharray="3.7 1.6"/><rect x="9" y="-3" width="6" height="6" fill="#2ca02c" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="386.52" y="233" font-size="10" fill="#1b1f24" dominant-baseline="central">100 mg sus (n=12)</text></g><g class="sbmlsim-legend-entry" data-legend="Sim 200"><g class="sbmlsim-legend-swatch" transform="translate(356.52 249)"><path d="M0 0L24 0" fill="none" stroke="#d62728" stroke-width="2"/></g><text class="sbmlsim-legend-label" x="386.52" y="249" font-size="10" fill="#1b1f24" dominant-baseline="central">Sim 200</text></g><g class="sbmlsim-legend-entry" data-legend="200 mg tab (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(356.52 265)"><path d="M0 0L24 0" fill="none" stroke="#d62728" stroke-width="1" stroke-dasharray="3.7 1.6"/><circle cx="12" cy="0" r="3" fill="#d62728" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="386.52" y="265" font-size="10" fill="#1b1f24" dominant-baseline="central">200 mg tab (n=12)</text></g><g class="sbmlsim-legend-entry" data-legend="200 mg sus (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(356.52 281)"><path d="M0 0L24 0" fill="none" stroke="#d62728" stroke-width="1" stroke-dasharray="3.7 1.6"/><rect x="9" y="-3" width="6" height="6" fill="#d62728" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="386.52" y="281" font-size="10" fill="#1b1f24" dominant-baseline="central">200 mg sus (n=12)</text></g></g></svg>
+  <script type="application/json" data-figure-spec="Fig2">{
+  "contract": "figure/1",
+  "width": 504.0,
+  "height": 360.0,
+  "title": "Patel1984 Fig2",
+  "fonts": {
+    "title": 25.0,
+    "label": 18.0,
+    "tick": 15.0,
+    "tick_y": 15.0,
+    "legend": 10.0,
+    "title_weight": "bold",
+    "label_weight": "bold"
+  },
+  "grid": {
+    "rows": 1,
+    "columns": 1,
+    "wspace": 0.3,
+    "hspace": 0.3
+  },
+  "legend": {
+    "scope": "plot",
+    "position": "inside"
+  },
+  "plots": [
+    {
+      "id": "p0",
+      "row": 0,
+      "column": 0,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time",
+        "unit": "h",
+        "scale": "linear",
+        "max": 70.0,
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "HCTZ urine",
+        "unit": "\u03bcmol",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e0",
+          "kind": "curve",
+          "label": "Sim 0",
+          "legend": "Sim 0",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            -12.0,
+            -11.999999999998444,
+            -11.999999984442221,
+            -11.999999828879993,
+            -11.999998273257702,
+            -11.999982717034808,
+            -11.999827154805862,
+            -11.998271532516391,
+            -11.982715309621685,
+            -11.827153080674627,
+            -10.271530791204047,
+            0.0,
+            0.0,
+            0.0006209604182856765,
+            6.210225143274355,
+            50.0
+          ],
+          "y": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "e1",
+          "kind": "curve",
+          "label": "Sim 25",
+          "legend": "Sim 25",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            -12.0,
+            0.07903838534777492,
+            0.2914197516700995,
+            0.45800679824397433,
+            0.6395198777100272,
+            0.8210329571760799,
+            1.017067082999417,
+            1.2242385780159073,
+            1.5954568012884844,
+            2.450392780623531,
+            2.879452891601443,
+            3.351168436049253,
+            3.798056846578758,
+            4.282949474588628,
+            4.769063729163149,
+            5.2925713879356975,
+            5.816079046708231,
+            6.508195397218454,
+            7.293983243138503,
+            8.079771089058552,
+            8.97781434153861,
+            9.960601851269772,
+            10.971848000020296,
+            12.067364661166698,
+            13.332541528437309,
+            14.59771839570792,
+            16.115930636432655,
+            17.76066056388445,
+            19.658425864790367,
+            21.747820377592518,
+            24.029585175013132,
+            26.31134997243373,
+            28.78326183630605,
+            33.72708556405068,
+            38.861932622349876,
+            44.28944852520078,
+            50.0
+          ],
+          "y": [
+            0.0,
+            0.0003306405836983345,
+            0.052698778572247786,
+            0.23726936683303104,
+            0.6484323026293326,
+            1.2865958581404402,
+            2.20280593805532,
+            3.3769134310346236,
+            5.836417703948024,
+            12.059948981809278,
+            15.038253359952138,
+            18.036398602069863,
+            20.581569522234116,
+            23.03030832263787,
+            25.192122130933594,
+            27.238047459960743,
+            29.0369415285316,
+            31.102279732660772,
+            33.097153523265995,
+            34.79429937611585,
+            36.44334094459947,
+            37.96626983794221,
+            39.292257152774724,
+            40.514625212908975,
+            41.71489345868215,
+            42.74477585136167,
+            43.81534208164958,
+            44.827272869569626,
+            45.85828420723909,
+            46.87086105531241,
+            47.86627590924434,
+            48.76847801279391,
+            49.65441623999513,
+            51.16972808577032,
+            52.415567271796846,
+            53.418585030409325,
+            54.19316572713373
+          ]
+        },
+        {
+          "id": "e2",
+          "kind": "curve",
+          "label": "25 mg tab (n=12)",
+          "legend": "25 mg tab (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            2.0,
+            4.0,
+            6.0,
+            8.0,
+            12.0,
+            24.0,
+            30.0,
+            36.0,
+            48.0
+          ],
+          "y": [
+            7.8839420094549535,
+            18.0980968558435,
+            25.77072866849251,
+            28.355342409031714,
+            33.526227224987,
+            40.55995644258751,
+            43.230751596725895,
+            46.749273540403095,
+            51.2464517288952
+          ]
+        },
+        {
+          "id": "e3",
+          "kind": "curve",
+          "label": "25 mg sus (n=12)",
+          "legend": "25 mg sus (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            2.0,
+            4.0,
+            6.0,
+            8.0,
+            12.0,
+            24.0,
+            30.0,
+            36.0,
+            48.0
+          ],
+          "y": [
+            11.274849167610212,
+            18.945823645382333,
+            25.77072866849251,
+            29.203069198570574,
+            34.37229667964864,
+            43.10147947632718,
+            44.9262051758035,
+            50.140180698558616,
+            52.09252118355694
+          ]
+        },
+        {
+          "id": "e4",
+          "kind": "curve",
+          "label": "Sim 50",
+          "legend": "Sim 50",
+          "axis": "y",
+          "style": {
+            "color": "#ff7f0e",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#ff7f0e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            -12.0,
+            0.08139862487422722,
+            0.29079590904734876,
+            0.45765222218488094,
+            0.6372285411181016,
+            0.8229971469110884,
+            1.0149917875925116,
+            1.2287033047203881,
+            1.600375508421043,
+            2.4445459412552717,
+            2.878996698893803,
+            3.341493350513203,
+            3.793570878061659,
+            4.267961269205771,
+            4.742351660349883,
+            5.248368077570281,
+            5.817757428571766,
+            6.150253788072469,
+            6.530249627501845,
+            6.91024546693122,
+            7.2902413063605955,
+            7.6702371457899705,
+            8.097732465148018,
+            8.549660131610002,
+            8.97852066524725,
+            9.407381198884499,
+            9.907718488127955,
+            10.40805577737141,
+            10.979869822221076,
+            11.590548735924726,
+            12.131835221389421,
+            13.32266548941175,
+            14.62175305452702,
+            16.13735521382817,
+            17.764321194191343,
+            19.553983772590836,
+            21.669039547062965,
+            23.94679191957137,
+            26.38724089011608,
+            28.827689860660787,
+            31.268138831205494,
+            33.70898888420718,
+            36.15144326703676,
+            38.83814308814931,
+            41.52484290926185,
+            44.2115427303744,
+            47.1424879897699,
+            50.0
+          ],
+          "y": [
+            0.0,
+            0.0007499456972544432,
+            0.10461207890280061,
+            0.47338063378801293,
+            1.2836025806562121,
+            2.589344659218896,
+            4.384045882606835,
+            6.808255613538327,
+            11.742124950139305,
+            24.036045408437168,
+            30.070408782723295,
+            35.95620952927512,
+            41.11486842319284,
+            45.91838653143909,
+            50.16054446100819,
+            54.15090885371803,
+            58.084712310216794,
+            60.14918509954702,
+            62.32594691869014,
+            64.32888490199795,
+            66.17682463808046,
+            67.8859546393232,
+            69.66020122805394,
+            71.383236197713,
+            72.88906613818314,
+            74.28247018620435,
+            75.78144147992501,
+            77.1593483633622,
+            78.6039001107107,
+            80.01295618957607,
+            81.16152320036026,
+            83.41249854958215,
+            85.52598597949856,
+            87.65881113603773,
+            89.65877574587037,
+            91.6092324165358,
+            93.66919170485696,
+            95.6637696642951,
+            97.59408534479272,
+            99.33904631428715,
+            100.91415934005568,
+            102.32953871553926,
+            103.59422053617196,
+            104.82100340130324,
+            105.88875048514487,
+            106.81238040440505,
+            107.67402743213579,
+            108.38633145339395
+          ]
+        },
+        {
+          "id": "e5",
+          "kind": "curve",
+          "label": "50 mg tab (n=12)",
+          "legend": "50 mg tab (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#ff7f0e",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "fill": "#ff7f0e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            2.0,
+            4.0,
+            6.0,
+            8.0,
+            12.0,
+            24.0,
+            30.0,
+            36.0,
+            48.0
+          ],
+          "y": [
+            16.36286723972002,
+            33.357179067542326,
+            46.962241072086,
+            55.480942339397046,
+            62.34728073442997,
+            75.31509747880249,
+            79.68134621201848,
+            84.89532173477328,
+            91.08629616746592
+          ]
+        },
+        {
+          "id": "e6",
+          "kind": "curve",
+          "label": "50 mg sus (n=12)",
+          "legend": "50 mg sus (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#ff7f0e",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#ff7f0e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            2.0,
+            4.0,
+            6.0,
+            8.0,
+            12.0,
+            24.0,
+            30.0,
+            36.0,
+            48.0
+          ],
+          "y": [
+            17.21059402925885,
+            40.13899338385287,
+            52.89632859885792,
+            58.87350683242929,
+            66.58591468212394,
+            78.70600463695769,
+            82.22618391551194,
+            85.7430485243124,
+            91.93402295700471
+          ]
+        },
+        {
+          "id": "e7",
+          "kind": "curve",
+          "label": "Sim 100",
+          "legend": "Sim 100",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            -12.0,
+            0.08145901727405089,
+            0.1984781969438567,
+            0.29210646049220373,
+            0.37739074599605826,
+            0.4576583088232155,
+            0.5480077118148547,
+            0.6385990888619308,
+            0.819781842956083,
+            1.0160631598914145,
+            1.2274430396679255,
+            1.6012507921035233,
+            2.4468703322693104,
+            2.8733647073800928,
+            3.333978632499738,
+            3.7953927184286065,
+            4.282440920242411,
+            4.769489122056217,
+            5.025830280905588,
+            5.29509481442946,
+            5.833907392762611,
+            6.180286907405351,
+            6.5651530347861735,
+            6.950019162166996,
+            7.316577725677636,
+            7.722870558591505,
+            8.129163391505372,
+            8.535456224419242,
+            8.99979089060652,
+            9.464125556793798,
+            9.928460222981077,
+            10.452118888798532,
+            10.97834188732952,
+            11.504564885860509,
+            12.118491717479996,
+            12.732418549099483,
+            13.303637882879778,
+            13.963323995551946,
+            14.623010108224113,
+            15.282696220896279,
+            16.07431955610288,
+            16.86594289130948,
+            17.657566226516078,
+            18.581126784257112,
+            19.504687341998146,
+            20.560185122273612,
+            21.61568290254908,
+            22.67118068282453,
+            23.858615685634398,
+            26.167876194770074,
+            27.35746588627888,
+            28.745320526372492,
+            31.12449990939011,
+            33.701944240992525,
+            36.08112362401015,
+            38.65856795561256,
+            41.23601228721498,
+            44.011721567402205,
+            46.98569579617423,
+            50.0
+          ],
+          "y": [
+            0.0,
+            0.00150464386002803,
+            0.05262875851554678,
+            0.21253333478157257,
+            0.5076676522435583,
+            0.9468009984243698,
+            1.6490387975095997,
+            2.58305274483588,
+            5.125855616267061,
+            8.790348003516412,
+            13.585754768279887,
+            23.50892623729311,
+            48.13877567929579,
+            59.99016128042046,
+            71.73093425125317,
+            82.26895769597972,
+            92.11159980208505,
+            100.775588607392,
+            104.91702193075085,
+            108.98910449689706,
+            116.37739656534274,
+            120.65608673160236,
+            125.0337272324899,
+            129.05854016008405,
+            132.59916826530412,
+            136.22510742780904,
+            139.56980755398965,
+            142.66258297947095,
+            145.9214458943359,
+            148.91810086065252,
+            151.68172940519742,
+            154.55076251450265,
+            157.20041898521922,
+            159.64438294977992,
+            162.2684858883811,
+            164.67999706790678,
+            166.75826354602214,
+            168.98660610874057,
+            171.05577809824698,
+            172.98795163078398,
+            175.1518134094705,
+            177.17189793321535,
+            179.06992928464132,
+            181.15333315494857,
+            183.11669005447706,
+            185.2355546965619,
+            187.23982378620022,
+            189.1441617930309,
+            191.18049285470283,
+            194.85692511815333,
+            196.61789104021446,
+            198.56597103929434,
+            201.6519339018293,
+            204.6513516253578,
+            207.11969916241895,
+            209.48825048891447,
+            211.56230088668894,
+            213.49660508019582,
+            215.26293359054966,
+            216.77266290587394
+          ]
+        },
+        {
+          "id": "e8",
+          "kind": "curve",
+          "label": "100 mg tab (n=12)",
+          "legend": "100 mg tab (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            2.0,
+            4.0,
+            6.0,
+            8.0,
+            12.0,
+            24.0,
+            30.0,
+            36.0,
+            48.0
+          ],
+          "y": [
+            28.231042293263556,
+            75.7435185444834,
+            102.91220918164831,
+            118.21272476526973,
+            132.70860426615215,
+            151.61050853729628,
+            158.51993763912898,
+            163.73391316188378,
+            169.92488759457643
+          ]
+        },
+        {
+          "id": "e9",
+          "kind": "curve",
+          "label": "100 mg sus (n=12)",
+          "legend": "100 mg sus (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            2.0,
+            4.0,
+            6.0,
+            8.0,
+            12.0,
+            24.0,
+            30.0,
+            36.0,
+            48.0
+          ],
+          "y": [
+            39.251490557268056,
+            85.91458268407223,
+            107.99691258400438,
+            122.45135871296408,
+            136.94558087896942,
+            158.39066551872995,
+            166.99554819964027,
+            172.21118105727209,
+            179.24988227950354
+          ]
+        },
+        {
+          "id": "e10",
+          "kind": "curve",
+          "label": "Sim 200",
+          "legend": "Sim 200",
+          "axis": "y",
+          "style": {
+            "color": "#d62728",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#d62728",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            -12.0,
+            0.08074019889821595,
+            0.2017282367563799,
+            0.2935766495324079,
+            0.3814779015660766,
+            0.4596499972701641,
+            0.5498485692364189,
+            0.6400471412026737,
+            0.8204442851351833,
+            1.0128679053298602,
+            1.2233889102095779,
+            1.6025256814997437,
+            2.4445704036334157,
+            2.873496034664987,
+            3.3444771342140918,
+            3.7949807946523664,
+            4.265961894201471,
+            4.747301075629578,
+            4.993117153922155,
+            5.269660242001317,
+            5.546203330080482,
+            5.822746418159648,
+            6.160743525811961,
+            6.529467643250848,
+            6.899548101486649,
+            7.26962855972245,
+            7.685969075237725,
+            8.102309590753002,
+            8.518650106268277,
+            8.981250679063029,
+            9.421109345973475,
+            9.909556806696003,
+            10.398004267418528,
+            10.956229936815703,
+            11.514455606212875,
+            12.07417505866742,
+            12.706660285911353,
+            13.339145513155286,
+            13.971630740399219,
+            14.709530172183808,
+            15.447429603968397,
+            16.13305977757401,
+            16.92585553208569,
+            17.718651286597375,
+            18.670006192011392,
+            19.62136109742541,
+            20.572716002839428,
+            21.682630059155784,
+            22.792544115472143,
+            23.9024581717885,
+            25.01237222810485,
+            26.280845435323545,
+            27.549318642542236,
+            28.817791849760926,
+            29.927705906077282,
+            31.196179113295972,
+            32.464652320514666,
+            33.73312552773336,
+            35.00159873495205,
+            36.27007194217074,
+            37.53854514938943,
+            38.80747863695357,
+            39.99782296958472,
+            41.42623616874209,
+            42.85464936789947,
+            44.283062567056845,
+            45.71147576621422,
+            47.1398889653716,
+            48.56830216452897,
+            50.0
+          ],
+          "y": [
+            0.0,
+            0.002897563078323151,
+            0.11182381162303458,
+            0.43257276856815124,
+            1.0521043991961732,
+            1.9197115291983937,
+            3.3314338096200804,
+            5.199706859721665,
+            10.273439779965043,
+            17.4480771715723,
+            26.973940008712432,
+            47.08975421811451,
+            96.1455854400503,
+            119.98735239918793,
+            143.9687761718482,
+            164.5201827177281,
+            183.59748461887435,
+            200.8084368484209,
+            208.8067465895772,
+            217.23195474403042,
+            225.10245338449096,
+            232.46750874299917,
+            240.84717416556103,
+            249.28661145424934,
+            257.09880644406485,
+            264.3211202532588,
+            271.8157329044481,
+            278.71363243355086,
+            285.07860745642313,
+            291.5931145867919,
+            297.301403603168,
+            303.14686590406234,
+            308.5310547595027,
+            314.18681024581684,
+            319.37702795785725,
+            324.1731151783682,
+            329.16539265313844,
+            333.7653437839602,
+            338.0272000818784,
+            342.63312185289675,
+            346.90264386282865,
+            350.61270436475354,
+            354.6391453683878,
+            358.4236956205257,
+            362.69437937057444,
+            366.7142013869652,
+            370.51997626135784,
+            374.72689425701986,
+            378.7144863509743,
+            382.5073521420909,
+            386.1233458042836,
+            390.0557696886283,
+            393.78780254553084,
+            397.3292796517206,
+            400.27753436057884,
+            403.480185457814,
+            406.50978133494004,
+            409.37105751636284,
+            412.0687394068243,
+            414.6077441288159,
+            416.99328673330933,
+            419.2317042415449,
+            421.2021731979488,
+            423.4088165599942,
+            425.45182108626943,
+            427.34056840085026,
+            429.0845617179331,
+            430.6933001384751,
+            432.17616353702397,
+            433.54532581181724
+          ]
+        },
+        {
+          "id": "e11",
+          "kind": "curve",
+          "label": "200 mg tab (n=12)",
+          "legend": "200 mg tab (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#d62728",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "fill": "#d62728",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            2.0,
+            4.0,
+            6.0,
+            8.0,
+            12.0,
+            24.0,
+            30.0,
+            36.0,
+            48.0
+          ],
+          "y": [
+            74.00663159348304,
+            173.228784671694,
+            224.9832095403618,
+            249.60871980891037,
+            283.6023154691857,
+            329.6314770055724,
+            343.32272042371517,
+            353.62305668370175,
+            364.90039185362787
+          ]
+        },
+        {
+          "id": "e12",
+          "kind": "curve",
+          "label": "200 mg sus (n=12)",
+          "legend": "200 mg sus (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#d62728",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#d62728",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            2.0,
+            4.0,
+            6.0,
+            8.0,
+            12.0,
+            24.0,
+            30.0,
+            36.0,
+            48.0
+          ],
+          "y": [
+            89.26571380518175,
+            179.16452953334266,
+            236.0036578043665,
+            268.25870917876455,
+            308.18639236581157,
+            346.5860127963487,
+            363.668163372647,
+            372.27304605355727,
+            385.2458348025596
+          ]
+        }
+      ]
+    }
+  ]
+}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">Tab4</span>
       <span class="exp">
-<a href="Patel1984_Tab4.svg">svg</a>      </span>
+<a href="Patel1984_Tab4.svg">svg</a><a href="Patel1984_Tab4.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Patel1984_Tab4.svg" alt="Tab4">
-    </figure>
+    <figure data-figure="Tab4">
+<svg width="1008" height="360" viewBox="0 0 1008 360" class="sbmlsim-figure" role="img" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>Patel1984 Tab4</title><defs><clipPath id="sbmlsim-4c17fc2c7796-p0-clip-0"><rect x="89.53" y="0" width="389" height="243"/></clipPath><circle id="sbmlsim-4c17fc2c7796-p0-marker-0" cx="0" cy="0" r="3" fill="#1f77b4" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-4c17fc2c7796-p0-marker-1" x="-3" y="-3" width="6" height="6" fill="#1f77b4" stroke="#000000" stroke-width="1"/><circle id="sbmlsim-4c17fc2c7796-p0-marker-2" cx="0" cy="0" r="3" fill="#ff7f0e" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-4c17fc2c7796-p0-marker-3" x="-3" y="-3" width="6" height="6" fill="#ff7f0e" stroke="#000000" stroke-width="1"/><circle id="sbmlsim-4c17fc2c7796-p0-marker-4" cx="0" cy="0" r="3" fill="#2ca02c" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-4c17fc2c7796-p0-marker-5" x="-3" y="-3" width="6" height="6" fill="#2ca02c" stroke="#000000" stroke-width="1"/><clipPath id="sbmlsim-4c17fc2c7796-p1-clip-0"><rect x="92.57" y="0" width="389" height="243"/></clipPath><circle id="sbmlsim-4c17fc2c7796-p1-marker-0" cx="0" cy="0" r="3" fill="#1f77b4" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-4c17fc2c7796-p1-marker-1" x="-3" y="-3" width="6" height="6" fill="#1f77b4" stroke="#000000" stroke-width="1"/><circle id="sbmlsim-4c17fc2c7796-p1-marker-2" cx="0" cy="0" r="3" fill="#ff7f0e" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-4c17fc2c7796-p1-marker-3" x="-3" y="-3" width="6" height="6" fill="#ff7f0e" stroke="#000000" stroke-width="1"/><circle id="sbmlsim-4c17fc2c7796-p1-marker-4" cx="0" cy="0" r="3" fill="#2ca02c" stroke="#000000" stroke-width="1"/><rect id="sbmlsim-4c17fc2c7796-p1-marker-5" x="-3" y="-3" width="6" height="6" fill="#2ca02c" stroke="#000000" stroke-width="1"/></defs><g class="charton-background"><rect x="0" y="0" width="1008" height="360" fill="#ffffff"/></g><g class="sbmlsim-figure-title"><text x="544.87" y="25" font-size="25" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1b1f24">Patel1984 Tab4</text></g><svg class="sbmlsim-plot" data-plot="p0" x="8" y="58" width="487" height="294" overflow="visible"><g class="charton-plot" clip-path="url(#sbmlsim-4c17fc2c7796-p0-clip-0)"><g class="sbmlsim-element sbmlsim-curve" data-element="e0" data-legend="Sim 0"><g class="charton-mark charton-mark-path"><path d="M104.49 182.25L104.49 182.25L104.49 182.25L104.49 182.25L104.49 182.25L104.49 182.25L104.49 182.25L104.51 182.24L104.75 182.19L107.07 181.67L130.35 176.43L284.02 141.87L284.02 222.63L284.03 222.63L376.94 201.73L478.52 178.88" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e1" data-legend="Sim 25"><g class="charton-mark charton-mark-path"><path d="M104.49 182.25L284.02 141.87L284.02 222.63L286.87 221.94L287.95 221.6L289.03 221.2L291.64 220.06L295.11 218.3L298.92 216.23L303.97 213.37L325.25 201.11L335.28 195.39L344.19 190.39L352.58 185.76L363.21 180.03L373.28 174.73L383.92 169.28L393.99 164.25L404.07 159.36L414.15 154.61L424.22 149.98L434.31 145.47L444.4 141.09L455.74 136.29L466.46 131.88L477.82 127.33L478.52 127.05" fill="none" stroke="#1f77b4" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e2" data-legend="25 mg tab ± SD (n=12)"><g class="charton-mark charton-mark-path"><path d="M463.56 159.16L463.56 81.4" fill="none" stroke="#1f77b4" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-4c17fc2c7796-p0-marker-0" x="463.56" y="120.29"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e3" data-legend="25 mg sus ± SD (n=12)"><g class="charton-mark charton-mark-path"><path d="M463.56 154.3L463.56 85.05" fill="none" stroke="#1f77b4" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-4c17fc2c7796-p0-marker-1" x="463.56" y="119.68"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e4" data-legend="Sim 50"><g class="charton-mark charton-mark-path"><path d="M104.49 182.25L284.02 141.87L284.02 222.63L286.41 222.04L287.33 221.74L288.31 221.35L290.78 220.16L294.21 218.28L303.24 212.96L337.48 192.31L356.4 181.13L367.75 174.56L378.88 168.24L389.54 162.29L400.2 156.45L409.8 151.29L419.43 146.21L429.05 141.23L438.67 136.35L448.3 131.56L459.05 126.32L468.77 121.68L478.49 117.14L478.52 117.12" fill="none" stroke="#ff7f0e" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e5" data-legend="50 mg tab ± SD (n=12)"><g class="charton-mark charton-mark-path"><path d="M463.56 163.42L463.56 88.09" fill="none" stroke="#ff7f0e" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-4c17fc2c7796-p0-marker-2" x="463.56" y="125.75"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e6" data-legend="50 mg sus ± SD (n=12)"><g class="charton-mark charton-mark-path"><path d="M463.56 141.55L463.56 71.08" fill="none" stroke="#ff7f0e" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-4c17fc2c7796-p0-marker-3" x="463.56" y="106.31"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e7" data-legend="Sim 100"><g class="charton-mark charton-mark-path"><path d="M104.49 182.25L284.02 141.87L284.02 222.63L286.04 222.13L286.84 221.84L287.69 221.48L289.97 220.31L293.35 218.35L302.73 212.63L339.66 189.74L359.6 177.54L371.31 170.47L382.82 163.59L393.49 157.29L404.78 150.71L423.02 140.25L432.57 134.88L441.71 129.79L458.77 120.48L467.96 115.56L477.14 110.71L478.52 109.98" fill="none" stroke="#2ca02c" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e8" data-legend="100 mg tab ± SD (n=12)"><g class="charton-mark charton-mark-path"><path d="M463.56 162.2L463.56 69.86" fill="none" stroke="#2ca02c" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-4c17fc2c7796-p0-marker-4" x="463.56" y="116.03"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e9" data-legend="100 mg sus ± SD (n=12)"><g class="charton-mark charton-mark-path"><path d="M463.56 154.91L463.56 39.49" fill="none" stroke="#2ca02c" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-4c17fc2c7796-p0-marker-5" x="463.56" y="97.2"/></g></g></g><g class="charton-axis charton-axis-x" data-axis="x"><g class="charton-axis-line"><path d="M89.53 243L478.52 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M134.41 243L134.41 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M209.22 243L209.22 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M284.02 243L284.02 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M358.83 243L358.83 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M433.64 243L433.64 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="134.41" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">-10</text><text x="209.22" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">-5</text><text x="284.02" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">0</text><text x="358.83" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">5</text><text x="433.64" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">10</text></g><g class="charton-axis-title"><text x="284.02" y="276" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="hanging">time [h]</text></g></g><g class="charton-axis charton-axis-y" data-axis="y"><g class="charton-axis-line"><path d="M89.53 0L89.53 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M89.53 243L84.53 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M89.53 182.25L84.53 182.25" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M89.53 121.5L84.53 121.5" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M89.53 60.75L84.53 60.75" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M89.53 0L84.53 0" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="81.53" y="243" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">-100</text><text x="81.53" y="182.25" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">0</text><text x="81.53" y="121.5" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">100</text><text x="81.53" y="60.75" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">200</text><text x="81.53" y="0" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">300</text></g><g class="charton-axis-title"><text x="30.6" y="121.5" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 30.6 121.5)"><tspan x="30.6" y="99.9">Sodium urine</tspan><tspan x="30.6" y="121.5">(net increase) [mmol]</tspan></text></g></g></svg><svg class="sbmlsim-plot" data-plot="p1" x="510.65" y="58" width="490" height="294" overflow="visible"><g class="charton-plot" clip-path="url(#sbmlsim-4c17fc2c7796-p1-clip-0)"><g class="sbmlsim-element sbmlsim-curve" data-element="e10" data-legend="Sim 0"><g class="charton-mark charton-mark-path"><path d="M107.53 149.54L107.53 149.54L107.53 149.54L107.53 149.54L107.53 149.54L107.53 149.54L107.54 149.54L107.56 149.52L107.79 149.39L110.12 148.08L133.39 134.92L287.07 48.04L287.07 251.04L287.08 251.03L379.98 198.51L481.57 141.08" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e11" data-legend="Sim 25"><g class="charton-mark charton-mark-path"><path d="M107.53 149.54L287.07 48.04L287.07 251.04L289.77 249.48L291.86 248.14L294.36 246.37L297.62 243.9L305.88 237.35L336.47 212.67L353.95 198.8L364.58 190.51L374.65 182.75L385.28 174.67L395.36 167.12L405.44 159.67L415.51 152.32L425.59 145.06L436.09 137.59L446.18 130.51L457.53 122.65L469.51 114.45L480.86 106.77L481.57 106.3" fill="none" stroke="#1f77b4" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e12" data-legend="25 mg tab ± SD (n=12)"><g class="charton-mark charton-mark-path"><path d="M466.61 125.24L466.61 72.15" fill="none" stroke="#1f77b4" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-4c17fc2c7796-p1-marker-0" x="466.61" y="98.7"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e13" data-legend="25 mg sus ± SD (n=12)"><g class="charton-mark charton-mark-path"><path d="M466.61 121.13L466.61 75.52" fill="none" stroke="#1f77b4" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-4c17fc2c7796-p1-marker-1" x="466.61" y="98.32"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e14" data-legend="Sim 50"><g class="charton-mark charton-mark-path"><path d="M107.53 149.54L287.07 48.04L287.07 251.04L289.39 249.69L291.17 248.52L293.45 246.84L296.51 244.44L304.48 237.93L337.06 211L356.13 195.44L367.49 186.28L378.38 177.59L389.04 169.16L399.7 160.82L419.26 145.75L428.89 138.45L439.58 130.42L450.27 122.47L460.48 114.97L470.2 107.9L481.54 99.74L481.57 99.71" fill="none" stroke="#ff7f0e" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e15" data-legend="50 mg tab ± SD (n=12)"><g class="charton-mark charton-mark-path"><path d="M466.61 124.86L466.61 75.52" fill="none" stroke="#ff7f0e" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-4c17fc2c7796-p1-marker-2" x="466.61" y="100.19"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e16" data-legend="50 mg sus ± SD (n=12)"><g class="charton-mark charton-mark-path"><path d="M466.61 114.77L466.61 64.68" fill="none" stroke="#ff7f0e" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-4c17fc2c7796-p1-marker-3" x="466.61" y="89.72"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e17" data-legend="Sim 100"><g class="charton-mark charton-mark-path"><path d="M107.53 149.54L287.07 48.04L287.07 251.04L288.99 249.92L290.49 248.92L292.49 247.4L295.38 245.07L302.95 238.79L336.19 210.95L356.51 194.06L379.54 175.17L401.75 157.2L421.72 141.28L440.82 126.27L460.51 111.04L480.19 96.04L481.57 94.99" fill="none" stroke="#2ca02c" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e18" data-legend="100 mg tab ± SD (n=12)"><g class="charton-mark charton-mark-path"><path d="M466.61 128.23L466.61 64.68" fill="none" stroke="#2ca02c" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-4c17fc2c7796-p1-marker-4" x="466.61" y="96.45"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e19" data-legend="100 mg sus ± SD (n=12)"><g class="charton-mark charton-mark-path"><path d="M466.61 123.37L466.61 44.11" fill="none" stroke="#2ca02c" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-4c17fc2c7796-p1-marker-5" x="466.61" y="83.74"/></g></g></g><g class="charton-axis charton-axis-x" data-axis="x"><g class="charton-axis-line"><path d="M92.57 243L481.57 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M137.46 243L137.46 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M212.26 243L212.26 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M287.07 243L287.07 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M361.88 243L361.88 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M436.68 243L436.68 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="137.46" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">-10</text><text x="212.26" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">-5</text><text x="287.07" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">0</text><text x="361.88" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">5</text><text x="436.68" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">10</text></g><g class="charton-axis-title"><text x="287.07" y="276" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="hanging">time [h]</text></g></g><g class="charton-axis charton-axis-y" data-axis="y"><g class="charton-axis-line"><path d="M92.57 0L92.57 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M92.57 224.31L87.57 224.31" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M92.57 186.92L87.57 186.92" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M92.57 149.54L87.57 149.54" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M92.57 112.15L87.57 112.15" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M92.57 74.77L87.57 74.77" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M92.57 37.38L87.57 37.38" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M92.57 0L87.57 0" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="84.57" y="224.31" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">-200</text><text x="84.57" y="186.92" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">-100</text><text x="84.57" y="149.54" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">0</text><text x="84.57" y="112.15" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">100</text><text x="84.57" y="74.77" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">200</text><text x="84.57" y="37.38" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">300</text><text x="84.57" y="0" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">400</text></g><g class="charton-axis-title"><text x="30.6" y="121.5" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 30.6 121.5)"><tspan x="30.6" y="99.9">Chloride urine</tspan><tspan x="30.6" y="121.5">(net increase) [mmol]</tspan></text></g></g></svg><g class="sbmlsim-legend" data-row="0"><rect class="sbmlsim-legend-frame" x="720.55" y="64" width="154.34" height="172" rx="2" fill="#ffffff" fill-opacity="0.85" stroke="#e3e6ea" stroke-width="1"/><g class="sbmlsim-legend-entry" data-legend="Sim 0"><g class="sbmlsim-legend-swatch" transform="translate(726.55 78)"><path d="M0 0L24 0" fill="none" stroke="#000000" stroke-width="2"/></g><text class="sbmlsim-legend-label" x="756.55" y="78" font-size="10" fill="#1b1f24" dominant-baseline="central">Sim 0</text></g><g class="sbmlsim-legend-entry" data-legend="Sim 25"><g class="sbmlsim-legend-swatch" transform="translate(726.55 94)"><path d="M0 0L24 0" fill="none" stroke="#1f77b4" stroke-width="2"/></g><text class="sbmlsim-legend-label" x="756.55" y="94" font-size="10" fill="#1b1f24" dominant-baseline="central">Sim 25</text></g><g class="sbmlsim-legend-entry" data-legend="25 mg tab ± SD (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(726.55 110)"><path d="M12 -5.5L12 5.5" fill="none" stroke="#1f77b4" stroke-width="1"/><circle cx="12" cy="0" r="3" fill="#1f77b4" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="756.55" y="110" font-size="10" fill="#1b1f24" dominant-baseline="central">25 mg tab ± SD (n=12)</text></g><g class="sbmlsim-legend-entry" data-legend="25 mg sus ± SD (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(726.55 126)"><path d="M12 -5.5L12 5.5" fill="none" stroke="#1f77b4" stroke-width="1"/><rect x="9" y="-3" width="6" height="6" fill="#1f77b4" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="756.55" y="126" font-size="10" fill="#1b1f24" dominant-baseline="central">25 mg sus ± SD (n=12)</text></g><g class="sbmlsim-legend-entry" data-legend="Sim 50"><g class="sbmlsim-legend-swatch" transform="translate(726.55 142)"><path d="M0 0L24 0" fill="none" stroke="#ff7f0e" stroke-width="2"/></g><text class="sbmlsim-legend-label" x="756.55" y="142" font-size="10" fill="#1b1f24" dominant-baseline="central">Sim 50</text></g><g class="sbmlsim-legend-entry" data-legend="50 mg tab ± SD (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(726.55 158)"><path d="M12 -5.5L12 5.5" fill="none" stroke="#ff7f0e" stroke-width="1"/><circle cx="12" cy="0" r="3" fill="#ff7f0e" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="756.55" y="158" font-size="10" fill="#1b1f24" dominant-baseline="central">50 mg tab ± SD (n=12)</text></g><g class="sbmlsim-legend-entry" data-legend="50 mg sus ± SD (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(726.55 174)"><path d="M12 -5.5L12 5.5" fill="none" stroke="#ff7f0e" stroke-width="1"/><rect x="9" y="-3" width="6" height="6" fill="#ff7f0e" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="756.55" y="174" font-size="10" fill="#1b1f24" dominant-baseline="central">50 mg sus ± SD (n=12)</text></g><g class="sbmlsim-legend-entry" data-legend="Sim 100"><g class="sbmlsim-legend-swatch" transform="translate(726.55 190)"><path d="M0 0L24 0" fill="none" stroke="#2ca02c" stroke-width="2"/></g><text class="sbmlsim-legend-label" x="756.55" y="190" font-size="10" fill="#1b1f24" dominant-baseline="central">Sim 100</text></g><g class="sbmlsim-legend-entry" data-legend="100 mg tab ± SD (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(726.55 206)"><path d="M12 -5.5L12 5.5" fill="none" stroke="#2ca02c" stroke-width="1"/><circle cx="12" cy="0" r="3" fill="#2ca02c" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="756.55" y="206" font-size="10" fill="#1b1f24" dominant-baseline="central">100 mg tab ± SD (n=12)</text></g><g class="sbmlsim-legend-entry" data-legend="100 mg sus ± SD (n=12)"><g class="sbmlsim-legend-swatch" transform="translate(726.55 222)"><path d="M12 -5.5L12 5.5" fill="none" stroke="#2ca02c" stroke-width="1"/><rect x="9" y="-3" width="6" height="6" fill="#2ca02c" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="756.55" y="222" font-size="10" fill="#1b1f24" dominant-baseline="central">100 mg sus ± SD (n=12)</text></g></g></svg>
+  <script type="application/json" data-figure-spec="Tab4">{
+  "contract": "figure/1",
+  "width": 1008.0,
+  "height": 360.0,
+  "title": "Patel1984 Tab4",
+  "fonts": {
+    "title": 25.0,
+    "label": 18.0,
+    "tick": 15.0,
+    "tick_y": 15.0,
+    "legend": 10.0,
+    "title_weight": "bold",
+    "label_weight": "bold"
+  },
+  "grid": {
+    "rows": 1,
+    "columns": 2,
+    "wspace": 0.3,
+    "hspace": 0.3
+  },
+  "legend": {
+    "scope": "row",
+    "position": "inside"
+  },
+  "plots": [
+    {
+      "id": "p0",
+      "row": 0,
+      "column": 0,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time",
+        "unit": "h",
+        "scale": "linear",
+        "min": -13.0,
+        "max": 13.0,
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "Sodium urine\n(net increase)",
+        "unit": "mmol",
+        "scale": "linear",
+        "min": -100.0,
+        "max": 300.0,
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e0",
+          "kind": "curve",
+          "label": "Sim 0",
+          "legend": "Sim 0",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            -12.0,
+            -11.999999999998444,
+            -11.999999984442221,
+            -11.999999828879993,
+            -11.999998273257702,
+            -11.999982717034808,
+            -11.999827154805862,
+            -11.998271532516391,
+            -11.982715309621685,
+            -11.827153080674627,
+            -10.271530791204047,
+            0.0,
+            0.0,
+            0.0006209604182856765,
+            6.210225143274355,
+            50.0
+          ],
+          "y": [
+            0.0,
+            8.616757779996108e-12,
+            8.617619455774107e-08,
+            9.478519725573517e-07,
+            9.564609752553459e-06,
+            9.573218755251452e-05,
+            0.0009574079655521251,
+            0.009574165745548232,
+            0.0957417435455093,
+            0.9574175215451198,
+            9.574175301541224,
+            66.46927988872113,
+            -66.46927988872113,
+            -66.46584032273422,
+            -32.07018045369807,
+            210.48605298095023
+          ]
+        },
+        {
+          "id": "e1",
+          "kind": "curve",
+          "label": "Sim 25",
+          "legend": "Sim 25",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            -12.0,
+            0.0,
+            0.0,
+            0.19005591774353547,
+            0.26245865626250975,
+            0.334861394781484,
+            0.5088304604944691,
+            0.7411672022110167,
+            0.9952855134634907,
+            1.3334204083901946,
+            2.755317222009914,
+            3.425649837804171,
+            4.021501051843511,
+            4.582096708172948,
+            5.2925713879356975,
+            5.965652663500384,
+            6.676578507058465,
+            7.350110946418507,
+            8.023643385778549,
+            8.697175825138592,
+            9.370708264498633,
+            10.04487236366565,
+            10.719036462832666,
+            11.47747107439556,
+            12.193882347893759,
+            12.952988468256125,
+            13.079506154983187,
+            13.838612275345554,
+            14.724236082434981,
+            15.483342202797347,
+            16.368966009886776,
+            17.254589816976203,
+            18.266731310792693,
+            19.278872804609183,
+            20.291014298425672,
+            21.367526244689078,
+            22.508408643399395,
+            23.649291042109695,
+            24.79017344082,
+            25.9310558395303,
+            27.262085304692317,
+            28.402967703402616,
+            29.73399716856463,
+            30.874879567274935,
+            32.015761965985234,
+            33.15664436469554,
+            34.48767382985755,
+            35.62855622856785,
+            36.95958569372987,
+            38.10046809244017,
+            39.43325008580787,
+            40.575885012723845,
+            42.00417867136882,
+            43.1468135982848,
+            44.575107256929776,
+            45.71774218384576,
+            47.14603584249073,
+            48.57432950113571,
+            50.0
+          ],
+          "y": [
+            0.0,
+            66.46927988872113,
+            -66.46927988872113,
+            -65.33519184430979,
+            -64.77647054771401,
+            -64.12164816779108,
+            -62.24001177335139,
+            -59.33574800219544,
+            -55.92618917901306,
+            -51.2276849403545,
+            -31.05084546860922,
+            -21.633070159223188,
+            -13.394447216844355,
+            -5.780255807855106,
+            3.661128897856453,
+            12.381556669398051,
+            21.351780933442665,
+            29.621840494526776,
+            37.671114112518225,
+            45.50259425792112,
+            53.121055188093116,
+            60.540022932767044,
+            67.76076901029093,
+            75.65978769813557,
+            82.91703703572509,
+            90.40696007508932,
+            91.6365067331954,
+            98.90862467330697,
+            107.18193442595988,
+            114.1115532863248,
+            122.02873789961455,
+            129.78626504425705,
+            138.4806304878859,
+            147.01484767565472,
+            155.40831648096338,
+            164.19846368686552,
+            173.37571452084362,
+            182.42324069119744,
+            191.3506873729371,
+            200.1650435860634,
+            210.31211870848279,
+            218.89672458906784,
+            228.7838305584328,
+            237.1506005081228,
+            245.41930319394447,
+            253.5912359912061,
+            263.004585484758,
+            270.97142964654216,
+            280.14961125118475,
+            287.9188645810973,
+            296.8835411633762,
+            304.4763178013226,
+            313.8507583498122,
+            321.26046980675864,
+            330.41517432290584,
+            337.6567931041264,
+            346.61144220814356,
+            355.4639355091705,
+            364.20481076283534
+          ]
+        },
+        {
+          "id": "e2",
+          "kind": "curve",
+          "label": "25 mg tab \u00b1 SD (n=12)",
+          "legend": "25 mg tab \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            102.0
+          ],
+          "yerr": [
+            64.0
+          ]
+        },
+        {
+          "id": "e3",
+          "kind": "curve",
+          "label": "25 mg sus \u00b1 SD (n=12)",
+          "legend": "25 mg sus \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            103.0
+          ],
+          "yerr": [
+            57.0
+          ]
+        },
+        {
+          "id": "e4",
+          "kind": "curve",
+          "label": "Sim 50",
+          "legend": "Sim 50",
+          "axis": "y",
+          "style": {
+            "color": "#ff7f0e",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#ff7f0e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            -12.0,
+            0.0,
+            0.0,
+            0.15940937780146858,
+            0.2209968143229749,
+            0.286690079945915,
+            0.45145993532511475,
+            0.6805745491364651,
+            1.2844541352754864,
+            3.5727416763229027,
+            4.8372297385787055,
+            5.596254364409318,
+            6.340251707787157,
+            7.052743906717236,
+            7.765236105647315,
+            8.406706620397586,
+            9.049997420853458,
+            9.69328822130933,
+            10.336579021765203,
+            10.979869822221076,
+            11.698806033017664,
+            12.348349815575299,
+            12.997893598132933,
+            13.106150895225873,
+            13.972209271969385,
+            14.838267648712899,
+            15.70432602545641,
+            16.62544500793712,
+            17.601624596155027,
+            18.74050078240925,
+            19.716680370627156,
+            20.85555655688138,
+            21.9944327431356,
+            23.133308929389802,
+            24.272185115644,
+            25.57375789993451,
+            26.712634086188707,
+            28.014206870479217,
+            29.153083056733415,
+            30.454655841023925,
+            31.593532027278123,
+            32.73240821353232,
+            33.95323432249014,
+            35.17446151390493,
+            36.39568870531972,
+            37.61691589673452,
+            38.83814308814931,
+            40.0593702795641,
+            41.2805974709789,
+            42.50182466239369,
+            43.72305185380848,
+            44.944279045223276,
+            46.165506236638066,
+            47.38673342805286,
+            48.607960619467654,
+            50.0
+          ],
+          "y": [
+            0.0,
+            66.46927988872113,
+            -66.46927988872113,
+            -65.50497958686171,
+            -65.00169188977756,
+            -64.35916888547939,
+            -62.41076925053627,
+            -59.3129978020565,
+            -50.546132154856046,
+            -16.554605070108952,
+            1.840681522998137,
+            12.654222492513195,
+            23.06887769397988,
+            32.86195902674029,
+            42.47137599385135,
+            50.96116620422382,
+            59.31803493183236,
+            67.5160684584959,
+            75.55521531601148,
+            83.43704967077548,
+            92.06350215119888,
+            99.69715511888982,
+            107.18504144436717,
+            108.41933337547194,
+            118.1591151626769,
+            127.6729686403132,
+            136.98000563664598,
+            146.6728251231916,
+            156.73649367587606,
+            168.23584796860885,
+            177.90766409806835,
+            188.9985470554496,
+            199.90111530637398,
+            210.63113774378016,
+            221.2003276997997,
+            233.09315565723708,
+            243.3428243733538,
+            254.8827607581469,
+            264.8305082070717,
+            276.03001716,
+            285.6822094373265,
+            295.1973014843137,
+            305.245234125102,
+            315.1398492216814,
+            324.8786820627896,
+            334.46299297074114,
+            343.8945146966224,
+            353.1754941237357,
+            362.30870697537716,
+            371.2974502842664,
+            380.1455168056104,
+            388.85715513782685,
+            397.43701898845086,
+            405.8901087374688,
+            414.22170817165556,
+            423.5775046162107
+          ]
+        },
+        {
+          "id": "e5",
+          "kind": "curve",
+          "label": "50 mg tab \u00b1 SD (n=12)",
+          "legend": "50 mg tab \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#ff7f0e",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "fill": "#ff7f0e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            93.0
+          ],
+          "yerr": [
+            62.0
+          ]
+        },
+        {
+          "id": "e6",
+          "kind": "curve",
+          "label": "50 mg sus \u00b1 SD (n=12)",
+          "legend": "50 mg sus \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#ff7f0e",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#ff7f0e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            125.0
+          ],
+          "yerr": [
+            58.0
+          ]
+        },
+        {
+          "id": "e7",
+          "kind": "curve",
+          "label": "Sim 100",
+          "legend": "Sim 100",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            -12.0,
+            0.0,
+            0.0,
+            0.13495349940881926,
+            0.18844798154358766,
+            0.24528586881177905,
+            0.3974576367028476,
+            0.6235005260207516,
+            1.2500908839296945,
+            3.718490370773795,
+            5.051464396790525,
+            5.833907392762611,
+            6.603639647524255,
+            7.316577725677636,
+            8.071121558231964,
+            9.290000056973568,
+            9.928460222981077,
+            10.53982272188703,
+            11.679972552037505,
+            12.293899383656992,
+            12.90782621527648,
+            13.039763437810912,
+            13.963323995551946,
+            15.018821775827412,
+            15.942382333568446,
+            16.997880113843912,
+            18.05337789411938,
+            19.108875674394845,
+            20.16437345467031,
+            21.351808457480214,
+            22.539243460290102,
+            23.72667846309997,
+            24.914113465909836,
+            26.167876194770074,
+            27.35746588627888,
+            28.745320526372492,
+            29.9349102178813,
+            31.12449990939011,
+            32.31408960089892,
+            33.503679292407725,
+            34.69326898391653,
+            35.88285867542535,
+            37.072448366934154,
+            38.26203805844296,
+            39.25336280136697,
+            40.442952492875776,
+            41.63254218438458,
+            42.8221318758934,
+            44.011721567402205,
+            45.20131125891101,
+            46.39090095041982,
+            47.58049064192863,
+            48.86967783170398,
+            50.0
+          ],
+          "y": [
+            0.0,
+            66.46927988872113,
+            -66.46927988872113,
+            -65.63940154710235,
+            -65.17371373030583,
+            -64.57481094942709,
+            -62.645267746489125,
+            -59.42326016477403,
+            -50.00449951721295,
+            -12.33497365692711,
+            7.747780621713593,
+            19.385953206658222,
+            30.710943268513805,
+            41.08149853044405,
+            51.924127092429046,
+            69.12969734517678,
+            77.98161319995556,
+            86.35094552860775,
+            101.67585087799556,
+            109.77503990309283,
+            117.7689106918622,
+            119.47330353255657,
+            131.27312343300235,
+            144.48893436565615,
+            155.83170815958152,
+            168.5615070587602,
+            181.06283669838243,
+            193.35561744991625,
+            205.45743735249346,
+            218.86208725976883,
+            232.06061237576847,
+            245.0656679338241,
+            257.8862395191372,
+            271.22924336511574,
+            283.7089825381908,
+            298.0488583862355,
+            310.1519183552783,
+            322.08034749715677,
+            333.83276264245063,
+            345.40751205170045,
+            356.8029009549657,
+            368.01737561785586,
+            379.0496724300815,
+            389.89893699336795,
+            398.7999034689942,
+            409.3131041449268,
+            419.6437925720798,
+            429.7933440372433,
+            439.76378935508484,
+            449.55780992317443,
+            459.1787171352717,
+            468.6304179049861,
+            478.68758958761424,
+            487.3512117152346
+          ]
+        },
+        {
+          "id": "e8",
+          "kind": "curve",
+          "label": "100 mg tab \u00b1 SD (n=12)",
+          "legend": "100 mg tab \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            109.0
+          ],
+          "yerr": [
+            76.0
+          ]
+        },
+        {
+          "id": "e9",
+          "kind": "curve",
+          "label": "100 mg sus \u00b1 SD (n=12)",
+          "legend": "100 mg sus \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            140.0
+          ],
+          "yerr": [
+            95.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1",
+      "row": 0,
+      "column": 1,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time",
+        "unit": "h",
+        "scale": "linear",
+        "min": -13.0,
+        "max": 13.0,
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "Chloride urine\n(net increase)",
+        "unit": "mmol",
+        "scale": "linear",
+        "min": -250.0,
+        "max": 400.0,
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e10",
+          "kind": "curve",
+          "label": "Sim 0",
+          "legend": "Sim 0",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            -12.0,
+            -11.999999999998444,
+            -11.999999984442221,
+            -11.999999828879993,
+            -11.999998273257702,
+            -11.999982717034808,
+            -11.999827154805862,
+            -11.998271532516391,
+            -11.982715309621685,
+            -11.827153080674627,
+            -10.271530791204047,
+            0.0,
+            0.0,
+            0.0006209604182856765,
+            6.210225143274355,
+            50.0
+          ],
+          "y": [
+            0.0,
+            3.5196280009471325e-11,
+            3.5199799637472273e-07,
+            3.871625997321855e-06,
+            3.906790600679317e-05,
+            0.00039103070610150637,
+            0.0039106587070486375,
+            0.03910693871651996,
+            0.39106973881123314,
+            3.910697739758365,
+            39.10697774922968,
+            271.50251251375045,
+            -271.50251251375045,
+            -271.48846315427244,
+            -130.99486837416256,
+            859.7579562935431
+          ]
+        },
+        {
+          "id": "e11",
+          "kind": "curve",
+          "label": "Sim 25",
+          "legend": "Sim 25",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            -12.0,
+            0.0,
+            0.0,
+            0.18040221927433892,
+            0.32038084707768916,
+            0.4870488909585428,
+            0.7048645863178061,
+            1.2569931271281936,
+            3.3015141682126417,
+            4.469916495578828,
+            5.180391175341583,
+            5.85347245090627,
+            6.5643231004984575,
+            7.2378555398585,
+            7.911387979218542,
+            8.584920418578584,
+            9.258452857938627,
+            9.960601851269772,
+            10.634765950436789,
+            11.393200561999683,
+            12.193882347893759,
+            12.952988468256125,
+            13.079506154983187,
+            13.838612275345554,
+            14.59771839570792,
+            16.115930636432655,
+            17.88717825061151,
+            19.784943551517426,
+            21.93796744404424,
+            24.219732241464847,
+            26.691644105337165,
+            29.163555969209483,
+            31.6354678330818,
+            34.10737969695412,
+            36.579291560826434,
+            39.14759135407887,
+            41.718519939639826,
+            44.28944852520078,
+            47.14603584249073,
+            50.0
+          ],
+          "y": [
+            0.0,
+            271.50251251375045,
+            -271.50251251375045,
+            -267.34359598739064,
+            -263.75737544328933,
+            -259.02689433824173,
+            -252.41791083566991,
+            -234.8876230152246,
+            -168.8621546955813,
+            -131.7671574165566,
+            -109.58207559453459,
+            -88.84083476625086,
+            -67.23058249366699,
+            -47.03313397559705,
+            -27.103195622836076,
+            -7.435725656111948,
+            11.976243531774706,
+            31.950718336708945,
+            50.888620292934355,
+            71.92836751178497,
+            93.85671998219271,
+            114.40008911823118,
+            117.8022435031122,
+            138.09386075694022,
+            158.19275475303127,
+            197.89158685656741,
+            243.5211099704776,
+            291.7796296043143,
+            345.92801704194306,
+            402.7684467820425,
+            463.8224627232953,
+            524.3952528824243,
+            584.5186902432129,
+            644.2101663279183,
+            703.4836241513863,
+            764.6430405028659,
+            825.4543769730107,
+            885.8844058265548,
+            952.6236604687975,
+            1018.9254855701892
+          ]
+        },
+        {
+          "id": "e12",
+          "kind": "curve",
+          "label": "25 mg tab \u00b1 SD (n=12)",
+          "legend": "25 mg tab \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            136.0
+          ],
+          "yerr": [
+            71.0
+          ]
+        },
+        {
+          "id": "e13",
+          "kind": "curve",
+          "label": "25 mg sus \u00b1 SD (n=12)",
+          "legend": "25 mg sus \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            137.0
+          ],
+          "yerr": [
+            61.0
+          ]
+        },
+        {
+          "id": "e14",
+          "kind": "curve",
+          "label": "Sim 50",
+          "legend": "Sim 50",
+          "axis": "y",
+          "style": {
+            "color": "#ff7f0e",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#ff7f0e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            -12.0,
+            0.0,
+            0.0,
+            0.15530354870003482,
+            0.27437259264161373,
+            0.4266907878860498,
+            0.6310362542583353,
+            1.1636606690727735,
+            3.341493350513203,
+            4.615847556044787,
+            5.374872181875386,
+            6.102754308143798,
+            6.815246507073876,
+            7.527738706003955,
+            8.835567154034834,
+            9.478857954490707,
+            10.193625510552787,
+            10.908393066614869,
+            11.590548735924726,
+            12.24009251848236,
+            12.997893598132933,
+            13.106150895225873,
+            13.863951974876446,
+            14.73001035161996,
+            15.596068728363472,
+            16.462748409900804,
+            17.438927998118707,
+            18.415107586336614,
+            19.39128717455452,
+            20.530163360808743,
+            22.807915733317174,
+            25.08566810582557,
+            27.526117076370276,
+            30.129262644951297,
+            32.569711615496004,
+            34.93021607562197,
+            37.37267045845156,
+            39.81512484128114,
+            42.25757922411073,
+            44.700033606940316,
+            47.38673342805286,
+            50.0
+          ],
+          "y": [
+            0.0,
+            271.50251251375045,
+            -271.50251251375045,
+            -267.90404915594917,
+            -264.76681924699795,
+            -260.27535596692553,
+            -253.84711493635052,
+            -236.44926022926006,
+            -164.4105938964273,
+            -122.77857481893471,
+            -98.28387757243549,
+            -75.02654863805964,
+            -52.49006286507878,
+            -30.186276950802068,
+            10.135032129309355,
+            29.67159858317836,
+            51.150896957082566,
+            72.39436356625916,
+            92.45492760265596,
+            111.36989159301108,
+            133.21855235223163,
+            136.32134632997992,
+            157.91815335047247,
+            182.3522811042301,
+            206.54531164869644,
+            230.5382088238713,
+            257.3299159132841,
+            283.90318546375784,
+            310.283426794638,
+            340.8449692613956,
+            401.37295259530833,
+            461.22709639727424,
+            524.7042610717658,
+            591.7221864216278,
+            653.9223133875036,
+            713.5105438721444,
+            774.5767238025883,
+            835.0508409814929,
+            894.9498744094179,
+            954.2997726043494,
+            1018.991440557438,
+            1081.3691398389726
+          ]
+        },
+        {
+          "id": "e15",
+          "kind": "curve",
+          "label": "50 mg tab \u00b1 SD (n=12)",
+          "legend": "50 mg tab \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#ff7f0e",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "fill": "#ff7f0e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            132.0
+          ],
+          "yerr": [
+            66.0
+          ]
+        },
+        {
+          "id": "e16",
+          "kind": "curve",
+          "label": "50 mg sus \u00b1 SD (n=12)",
+          "legend": "50 mg sus \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#ff7f0e",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#ff7f0e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            160.0
+          ],
+          "yerr": [
+            67.0
+          ]
+        },
+        {
+          "id": "e17",
+          "kind": "curve",
+          "label": "Sim 100",
+          "legend": "Sim 100",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            -12.0,
+            0.0,
+            0.0,
+            0.12826668914197323,
+            0.22856884314466394,
+            0.3623405779659663,
+            0.5555569932354445,
+            1.0613588484149525,
+            3.282799307486444,
+            4.641318542631531,
+            6.180286907405351,
+            7.6648287253180944,
+            8.99979089060652,
+            10.276711222621536,
+            11.592268718949008,
+            12.90782621527648,
+            13.039763437810912,
+            13.963323995551946,
+            14.88688455329298,
+            15.810445111034012,
+            16.734005668775048,
+            17.657566226516078,
+            18.713064006791548,
+            19.768561787067014,
+            20.955996789876913,
+            22.143431792686812,
+            23.33086679549668,
+            24.518301798306545,
+            25.83767402365084,
+            28.348790629202888,
+            29.7366452692965,
+            30.926234960805306,
+            33.305414343822925,
+            35.68459372684054,
+            38.06377310985816,
+            40.442952492875776,
+            42.8221318758934,
+            45.20131125891101,
+            47.58049064192863,
+            50.0
+          ],
+          "y": [
+            0.0,
+            271.50251251375045,
+            -271.50251251375045,
+            -268.52211257480354,
+            -265.8255888634765,
+            -261.77268211274543,
+            -255.54602495427224,
+            -238.73699131393613,
+            -164.25693132457482,
+            -119.10143355324601,
+            -68.55484224598578,
+            -20.49401699612576,
+            22.08968320440485,
+            62.231994115284756,
+            102.9773062403364,
+            143.11543914122603,
+            147.10855985811736,
+            174.90262939055597,
+            202.4332082234835,
+            229.71948465105928,
+            256.78151864689374,
+            283.6391157555956,
+            314.107075143401,
+            344.3574823771231,
+            378.155918813341,
+            411.73149801059265,
+            445.1038397044862,
+            478.2875578762944,
+            514.9496035553916,
+            584.1486761507895,
+            622.0759061933087,
+            654.4053342613203,
+            718.5615420266265,
+            782.0345598522237,
+            844.8083312429844,
+            906.8715898121305,
+            968.2218101391949,
+            1028.8673743639267,
+            1088.828216641539,
+            1149.135098649073
+          ]
+        },
+        {
+          "id": "e18",
+          "kind": "curve",
+          "label": "100 mg tab \u00b1 SD (n=12)",
+          "legend": "100 mg tab \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            142.0
+          ],
+          "yerr": [
+            85.0
+          ]
+        },
+        {
+          "id": "e19",
+          "kind": "curve",
+          "label": "100 mg sus \u00b1 SD (n=12)",
+          "legend": "100 mg sus \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            176.0
+          ],
+          "yerr": [
+            106.0
+          ]
+        }
+      ]
+    }
+  ]
+}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -698,8 +4066,8 @@ if __name__ == &#34;__main__&#34;:
 <footer>
 <a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/hctz/experiments/studies/patel1984.py" title="../../../src/pkdb_models/models/hctz/experiments/studies/patel1984.py">patel1984.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -813,14 +4181,31 @@ if __name__ == &#34;__main__&#34;:
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

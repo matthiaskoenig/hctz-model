@@ -1,0 +1,978 @@
+--------------------------------------------------------------------------------
+OptimizationProblem: PK
+--------------------------------------------------------------------------------
+Experiments
+	*** FitMappingCollection ***
+experiment: Anderson1961
+mappings: ['fm_amount_HCTZpo_5', 'fm_cmax_HCTZpo_5', 'fm_amount_HCTZiv_2', 'fm_cmax_HCTZiv_2']
+weights: [1.0, 1.0, 1.0, 1.0]
+use_mapping_weights: True
+kind: training
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Anderson1961
+mappings: ['fm_amount_HCTZpo_6', 'fm_cmax_HCTZpo_6', 'fm_amount_HCTZpo_7', 'fm_cmax_HCTZpo_7', 'fm_amount_HCTZpo_8', 'fm_cmax_HCTZpo_8', 'fm_amount_HCTZpo_1', 'fm_cmax_HCTZpo_1', 'fm_amount_HCTZpo_3', 'fm_cmax_HCTZpo_3', 'fm_amount_HCTZpo_4', 'fm_cmax_HCTZpo_4', 'fm_amount_HCTZpo_12', 'fm_cmax_HCTZpo_12', 'fm_amount_HCTZpo_9', 'fm_cmax_HCTZpo_9', 'fm_amount_HCTZiv_8B', 'fm_cmax_HCTZiv_8B', 'fm_amount_HCTZiv_8C', 'fm_cmax_HCTZiv_8C', 'fm_amount_HCTZiv_12', 'fm_cmax_HCTZiv_12', 'fm_amount_HCTZiv_13A', 'fm_cmax_HCTZiv_13A', 'fm_amount_HCTZiv_13B', 'fm_cmax_HCTZiv_13B', 'fm_amount_HCTZiv_14', 'fm_cmax_HCTZiv_14', 'fm_amount_HCTZiv_15', 'fm_cmax_HCTZiv_15', 'fm_amount_HCTZiv_10', 'fm_cmax_HCTZiv_10', 'fm_amount_HCTZiv_11', 'fm_cmax_HCTZiv_11']
+weights: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+use_mapping_weights: True
+kind: validation
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Anderson1961
+mappings: ['fm_amount_HCTZpo_cardiac', 'fm_amount_HCTZpo_control', 'fm_amount_HCTZpo_hepatic', 'fm_amount_HCTZpo_renal', 'fm_amount_HCTZiv_cardiac', 'fm_amount_HCTZiv_control', 'fm_amount_HCTZiv_hepatic', 'fm_amount_HCTZiv_renal']
+weights: [None, None, None, None, None, None, None, None]
+use_mapping_weights: True
+kind: excluded
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Azumaya1990
+mappings: ['fm_hctz25']
+weights: [1.0]
+use_mapping_weights: True
+kind: training
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Azumaya1990
+mappings: ['fm_hctz12p5']
+weights: [1.0]
+use_mapping_weights: True
+kind: validation
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Barbhaiya1982
+mappings: ['fm_hctz50_fast250', 'fm_excretion_hctz50_fast250', 'fm_hctz50_fast20', 'fm_excretion_hctz50_fast20']
+weights: [8.0, 8.0, 8.0, 8.0]
+use_mapping_weights: True
+kind: training
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Barbhaiya1982
+mappings: ['fm_hctz50_nofast250', 'fm_excretion_hctz50_nofast250']
+weights: [None, None]
+use_mapping_weights: True
+kind: excluded
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Barbhaiya1982a
+mappings: ['fm_hctz50_msd', 'fm_amount_msd', 'fm_hctz50_stanlab', 'fm_amount_stanlab']
+weights: [20.0, 20.0, 20.0, 20.0]
+use_mapping_weights: True
+kind: training
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Beermann1976
+mappings: ['fm_hctz_po5_3_feces', 'fm_hctz_po5_4_feces', 'fm_hctz_iv1_5_urine', 'fm_hctz_iv35_4_urine', 'fm_hctz_po50_III_urine', 'fm_hctz_po5_3_urine', 'fm_hctz_po5_4_urine', 'fm_hctz5po_4', 'fm_excretion_hctz5po_4', 'fm_hctz75po_6']
+weights: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+use_mapping_weights: True
+kind: training
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Beermann1976
+mappings: ['fm_hctz_iv1_5_feces', 'fm_hctz_iv35_4_feces', 'fm_hctz_po5_1_feces', 'fm_hctz_po5_2_feces', 'fm_hctz_po50_I_urine', 'fm_hctz_po50_II_urine', 'fm_hctz_po5_1_urine', 'fm_hctz_po5_2_urine']
+weights: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+use_mapping_weights: True
+kind: validation
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Beermann1977a
+mappings: ['fm_Fig1_2_hctz25_HD', 'fm_Fig1_2_hctz25_MLL', 'fm_Fig1_2_excretion_hctz25_HD', 'fm_Fig1_2_excretion_hctz25_MLL', 'fm_Tab4_amount_HCTZ12p5_IJ', 'fm_Tab4_amount_HCTZ12p5_YO', 'fm_Tab4_amount_HCTZ12p5_MLL', 'fm_Tab4_amount_HCTZ12p5_ACL', 'fm_Tab4_amount_HCTZ12p5_KCL', 'fm_Tab4_amount_HCTZ12p5_LE', 'fm_Tab4_amount_HCTZ25_IJ', 'fm_Tab4_amount_HCTZ25_YO', 'fm_Tab4_amount_HCTZ25_ACL', 'fm_Tab4_amount_HCTZ25_KCL', 'fm_Tab4_amount_HCTZ25_AH', 'fm_Tab4_amount_HCTZ25_LE', 'fm_Tab4_amount_HCTZ50_IJ', 'fm_Tab4_amount_HCTZ50_YO', 'fm_Tab4_amount_HCTZ50_MLL', 'fm_Tab4_amount_HCTZ50_ACL', 'fm_Tab4_amount_HCTZ50_HD', 'fm_Tab4_amount_HCTZ50_KCL', 'fm_Tab4_amount_HCTZ50_AH', 'fm_Tab4_amount_HCTZ50_LE', 'fm_Tab4_amount_HCTZ75_IJ', 'fm_Tab4_amount_HCTZ75_YO', 'fm_Tab4_amount_HCTZ75_MLL', 'fm_Tab4_amount_HCTZ75_ACL', 'fm_Tab4_amount_HCTZ75_HD', 'fm_Tab4_amount_HCTZ75_KCL', 'fm_Tab4_amount_HCTZ75_AH', 'fm_Tab4_amount_HCTZ75_LE']
+weights: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+use_mapping_weights: True
+kind: training
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Beermann1977a
+mappings: ['fm_Fig5tc_0_urinvol', 'fm_Fig5tc_0_aurine_na', 'fm_Fig5tc_12_5_urinvol', 'fm_Fig5tc_12_5_aurine_na', 'fm_Fig5tc_25_urinvol', 'fm_Fig5tc_25_aurine_na', 'fm_Fig5tc_50_urinvol', 'fm_Fig5tc_50_aurine_na', 'fm_Fig5tc_75_urinvol', 'fm_Fig5tc_75_aurine_na', 'fm_Tab4_amount_HCTZ12p5_mean', 'fm_Tab4_amount_HCTZ25_mean', 'fm_Tab4_amount_HCTZ25_MLL', 'fm_Tab4_amount_HCTZ25_HD', 'fm_Tab4_amount_HCTZ50_mean', 'fm_Tab4_amount_HCTZ75_mean']
+weights: [None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+use_mapping_weights: True
+kind: excluded
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Beermann1979
+mappings: ['fm_Fig1_hctz50_SP', 'fm_Fig1_hctz50_NL', 'fm_Tab3_amount_NL', 'fm_Tab3_amount_SP', 'fm_Tab3_amount_JG', 'fm_Tab3_amount_SH', 'fm_Tab3_amount_NK', 'fm_Tab3_amount_GN']
+weights: [None, None, None, None, None, None, None, None]
+use_mapping_weights: True
+kind: excluded
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Devineni2014
+mappings: ['fm_Fig3_hydrochlorothiazide_HCTZ25']
+weights: [30.0]
+use_mapping_weights: True
+kind: training
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Devineni2014
+mappings: ['fm_Fig3_hydrochlorothiazide_CAN300_HCTZ25']
+weights: [None]
+use_mapping_weights: True
+kind: excluded
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Giudicelli1987
+mappings: ['fm_Fig3_hctz25_acute', 'fm_Fig3_hctz25_chronic']
+weights: [10.0, 10.0]
+use_mapping_weights: True
+kind: training
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Giudicelli1987
+mappings: ['fm_Fig3_hctz25_combi_acute', 'fm_Fig3_hctz25_combi_chronic']
+weights: [None, None]
+use_mapping_weights: True
+kind: excluded
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Heise2015
+mappings: ['fm_Fig3_hctz25', 'fm_Tab3_hctz25_aurine']
+weights: [11.0, 11.0]
+use_mapping_weights: True
+kind: training
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Heise2015
+mappings: ['fm_Fig3_hctz25_emp25', 'fm_Tab3_hctz25_emp25_aurine']
+weights: [None, None]
+use_mapping_weights: True
+kind: excluded
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Howes1991
+mappings: ['fm_Fig1_HCTZ25_hydrochlorothiazide', 'fm_Tab2_HCTZ25_cumulative_amount_hydrochlorothiazide']
+weights: [12.0, 12.0]
+use_mapping_weights: True
+kind: training
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Howes1991
+mappings: ['fm_Fig1_HCTZ25_ENA10_multi_hydrochlorothiazide', 'fm_Tab2_ENA10_HCTZ25_cumulative_amount_hydrochlorothiazide', 'fm_Fig1_HCTZ25_combi_ENA10_combi_hydrochlorothiazide', 'fm_Tab2_ENA10_combi_HCTZ25_combi_cumulative_amount_hydrochlorothiazide']
+weights: [12.0, 12.0, 12.0, 12.0]
+use_mapping_weights: True
+kind: validation
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Hsiao2015
+mappings: ['fm_Fig1_hctz25']
+weights: [27.0]
+use_mapping_weights: True
+kind: training
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Hsiao2015
+mappings: ['fm_Fig1_hctz25_kombi']
+weights: [None]
+use_mapping_weights: True
+kind: excluded
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Hunninghake1986
+mappings: ['fm_Fig1_amount_cumulative_hctz75', 'fm_Fig2_amount_cumulative_hctz75_def', 'fm_Fig3_hctz75']
+weights: [4.0, 6.0, 6.0]
+use_mapping_weights: True
+kind: training
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Jeon2012
+mappings: ['fm_Fig3_hctz25', 'fm_Tab2_cumulative_amount_hydrochlorothiazide_urine_HCTZ25_HCTZ_mono']
+weights: [13.0, 13.0]
+use_mapping_weights: True
+kind: training
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Jeon2012
+mappings: ['fm_Fig4_urine_vol_hctz25', 'fm_Fig6_bpsys_hctz25', 'fm_Fig6_bpdia_hctz25']
+weights: [None, None, None]
+use_mapping_weights: True
+kind: excluded
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Jordo1979
+mappings: ['fm_Fig2_25_hctz', 'fm_Tab2_1_25_amount_cumulative', 'fm_Tab2_2_25_amount_cumulative', 'fm_Tab2_3_25_amount_cumulative', 'fm_Tab2_4_25_amount_cumulative', 'fm_Tab2_5_25_amount_cumulative', 'fm_Tab2_6_25_amount_cumulative']
+weights: [6.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+use_mapping_weights: True
+kind: training
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Jordo1979
+mappings: ['fm_Fig1_12p5_hctz', 'fm_Tab2_1_12p5_amount_cumulative', 'fm_Tab2_2_12p5_amount_cumulative', 'fm_Tab2_3_12p5_amount_cumulative', 'fm_Tab2_4_12p5_amount_cumulative', 'fm_Tab2_5_12p5_amount_cumulative', 'fm_Tab2_6_12p5_amount_cumulative']
+weights: [6.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+use_mapping_weights: True
+kind: validation
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Jordo1979
+mappings: ['fm_Tab2_0_12p5_amount_cumulative', 'fm_Tab2_0_25_amount_cumulative']
+weights: [None, None]
+use_mapping_weights: True
+kind: excluded
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Knauf1995
+mappings: ['fm_hctz25_Fig1_na_urine_healthy', 'fm_Fig3_na_net_s01', 'fm_Fig3_na_net_s02', 'fm_Fig3_na_net_s03', 'fm_Fig3_na_net_s04', 'fm_Fig3_na_net_s05', 'fm_Fig3_na_net_s06', 'fm_Fig3_na_net_s07', 'fm_Fig3_na_net_s08', 'fm_Fig3_na_net_s09', 'fm_Fig3_na_net_s10', 'fm_Fig3_na_net_s11', 'fm_Fig3_na_net_s12', 'fm_Fig3_na_net_s13', 'fm_Fig3_na_net_s14', 'fm_Fig3_na_net_s15', 'fm_Fig3_na_net_s16', 'fm_Fig3_na_net_s17', 'fm_Fig3_na_net_s18', 'fm_Fig3_na_net_s19', 'fm_Fig3_na_net_s20', 'fm_Fig3_na_net_s21', 'fm_Fig3_na_net_s22', 'fm_Fig3_na_net_s23', 'fm_Fig3_na_net_s24', 'fm_Tab2_na_net', 'fm_Fig3_cl_net_s01', 'fm_Fig3_cl_net_s02', 'fm_Fig3_cl_net_s03', 'fm_Fig3_cl_net_s04', 'fm_Fig3_cl_net_s05', 'fm_Fig3_cl_net_s06', 'fm_Fig3_cl_net_s07', 'fm_Fig3_cl_net_s08', 'fm_Fig3_cl_net_s09', 'fm_Fig3_cl_net_s10', 'fm_Fig3_cl_net_s11', 'fm_Fig3_cl_net_s12', 'fm_Fig3_cl_net_s13', 'fm_Fig3_cl_net_s14', 'fm_Fig3_cl_net_s15', 'fm_Fig3_cl_net_s16', 'fm_Fig3_cl_net_s17', 'fm_Fig3_cl_net_s18', 'fm_Fig3_cl_net_s19', 'fm_Fig3_cl_net_s20', 'fm_Fig3_cl_net_s21', 'fm_Fig3_cl_net_s22', 'fm_Fig3_cl_net_s23', 'fm_Fig3_cl_net_s24', 'fm_Tab2_cl_net']
+weights: [None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+use_mapping_weights: True
+kind: excluded
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Koytchev2004
+mappings: ['fm_Fig2_test_hydro', 'fm_Fig2_reference_hydro']
+weights: [24.0, 24.0]
+use_mapping_weights: True
+kind: validation
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Niemeyer1983
+mappings: ['fm_Fig1_hctz50_C', 'fm_Fig1_hctz50_W']
+weights: [1.0, 1.0]
+use_mapping_weights: True
+kind: training
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Niemeyer1983
+mappings: ['fm_Fig1_hctz50_S']
+weights: [1.0]
+use_mapping_weights: True
+kind: validation
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Nilsen1989
+mappings: ['fm_Fig4_excretion_sodium_hctz25']
+weights: [None]
+use_mapping_weights: True
+kind: excluded
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Niopas2004
+mappings: ['fm_Fig2_hydrochlorothiazide_ENA20', 'fm_Fig2_hydrochlorothiazide_REF20']
+weights: [24.0, 24.0]
+use_mapping_weights: True
+kind: validation
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Patel1984
+mappings: ['fm_25_tab', 'fm_25_sus', 'fm_50_sus', 'fm_100_tab', 'fm_100_sus', 'fm_25_tab_urine', 'fm_25_sus_urine', 'fm_50_sus_urine', 'fm_100_tab_urine', 'fm_100_sus_urine', 'fm_200_tab_urine', 'fm_200_sus_urine']
+weights: [12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 12.0]
+use_mapping_weights: True
+kind: training
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Patel1984
+mappings: ['fm_50_tab', 'fm_50_tab_urine']
+weights: [12.0, 12.0]
+use_mapping_weights: True
+kind: validation
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Patel1984
+mappings: ['fm_Naurine_25_tab', 'fm_Clurine_25_tab', 'fm_Naurine_25_sus', 'fm_Clurine_25_sus', 'fm_Naurine_50_tab', 'fm_Clurine_50_tab', 'fm_Naurine_50_sus', 'fm_Clurine_50_sus', 'fm_Naurine_100_tab', 'fm_Clurine_100_tab', 'fm_Naurine_100_sus', 'fm_Clurine_100_sus']
+weights: [None, None, None, None, None, None, None, None, None, None, None, None]
+use_mapping_weights: True
+kind: excluded
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Ripley2000
+mappings: ['fm_Tab3_cumulative_amount_hydrochlorothiazide_urine_HCTZ25_black', 'fm_Tab3_cumulative_amount_hydrochlorothiazide_urine_HCTZ25_white']
+weights: [9.0, 9.0]
+use_mapping_weights: True
+kind: training
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Ripley2000
+mappings: ['fm_Fig1_2_sodium_baseline_black', 'fm_Fig1_2_sodium_baseline_white', 'fm_Fig1_2_sodium_hctz_black', 'fm_Fig1_2_sodium_hctz_white']
+weights: [None, None, None, None]
+use_mapping_weights: True
+kind: excluded
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Vaidyanathan2006
+mappings: ['fm_Fig3_hctz_HCTZ25']
+weights: [22.0]
+use_mapping_weights: True
+kind: training
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Vaidyanathan2006
+mappings: ['fm_Fig3_hctz_HCTZ25_ALI300HCTZ']
+weights: [22.0]
+use_mapping_weights: True
+kind: validation
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Weir1998
+mappings: ['fm_Fig2_hctz25', 'fm_Fig3_amount_cumulative_hctz25']
+weights: [15.0, 20.0]
+use_mapping_weights: True
+kind: training
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Weir1998
+mappings: ['fm_Fig2_hctz25_kombi', 'fm_Fig3_amount_cumulative_hctz25_kombi']
+weights: [15.0, 20.0]
+use_mapping_weights: True
+kind: validation
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Williams1982
+mappings: ['fm_Fig2_excretion_hctz50', 'fm_Fig2_excretion_hctz100']
+weights: [10.0, 10.0]
+use_mapping_weights: True
+kind: training
+fit_parameters: {}
+	*** FitMappingCollection ***
+experiment: Williams1982
+mappings: ['fm_Fig2_diuresis_hctz50', 'fm_Fig2_diuresis_hctz100', 'fm_Fig2_sodium_hctz50', 'fm_Fig2_sodium_hctz100', 'fm_Fig2_chlor_hctz50', 'fm_Fig2_chlor_hctz100']
+weights: [None, None, None, None, None, None]
+use_mapping_weights: True
+kind: excluded
+fit_parameters: {}
+Parameters
+	FitParameter<ftissue_hctz = 0.15064145712398289 [0.0024 - 24]>
+	FitParameter<MU__kps_hctz = 0.0007665324432167749 [3.362249e-06 - 0.336224867]>
+	FitParameter<Kp_hctz = 2.364260595086214 [0.25 - 10.0]>
+	FitParameter<KI__HCTZUP_k = 0.6846452231454097 [0.0211459 - 2.11459]>
+	FitParameter<Ka_dis_hctz = 1.301410953539714 [0.0001 - 10]>
+	FitParameter<ka_hctz = 0.30429987791310353 [0.006 - 600]>
+FitSettings:
+	residual: NORMALIZED
+	parameter_scale: LOG10
+	loss_function: LINEAR
+	weighting_curves: ['MAPPING', 'POINTS']
+	weighting_points: ERROR_WEIGHTING
+	variable_step_size: True
+	relative_tolerance: 1e-06
+	absolute_tolerance: {'amount': 1e-06, 'concentration': 1e-06, 'other': 1e-06, 'ids': {}, 'relative': None, 'scales': {}}
+	initial_time_step: 0.0
+	data_at_change: before
+	objective: least_squares
+Engine: core
+Mappings: 160 (96 training, 64 validation)
+Data
+	experiment_keys: ['Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Anderson1961', 'Azumaya1990', 'Azumaya1990', 'Barbhaiya1982', 'Barbhaiya1982', 'Barbhaiya1982', 'Barbhaiya1982', 'Barbhaiya1982a', 'Barbhaiya1982a', 'Barbhaiya1982a', 'Barbhaiya1982a', 'Beermann1976', 'Beermann1976', 'Beermann1976', 'Beermann1976', 'Beermann1976', 'Beermann1976', 'Beermann1976', 'Beermann1976', 'Beermann1976', 'Beermann1976', 'Beermann1976', 'Beermann1976', 'Beermann1976', 'Beermann1976', 'Beermann1976', 'Beermann1976', 'Beermann1976', 'Beermann1976', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Beermann1977a', 'Devineni2014', 'Giudicelli1987', 'Giudicelli1987', 'Heise2015', 'Heise2015', 'Howes1991', 'Howes1991', 'Howes1991', 'Howes1991', 'Howes1991', 'Howes1991', 'Hsiao2015', 'Hunninghake1986', 'Hunninghake1986', 'Hunninghake1986', 'Jeon2012', 'Jeon2012', 'Jordo1979', 'Jordo1979', 'Jordo1979', 'Jordo1979', 'Jordo1979', 'Jordo1979', 'Jordo1979', 'Jordo1979', 'Jordo1979', 'Jordo1979', 'Jordo1979', 'Jordo1979', 'Jordo1979', 'Jordo1979', 'Koytchev2004', 'Koytchev2004', 'Niemeyer1983', 'Niemeyer1983', 'Niemeyer1983', 'Niopas2004', 'Niopas2004', 'Patel1984', 'Patel1984', 'Patel1984', 'Patel1984', 'Patel1984', 'Patel1984', 'Patel1984', 'Patel1984', 'Patel1984', 'Patel1984', 'Patel1984', 'Patel1984', 'Patel1984', 'Patel1984', 'Ripley2000', 'Ripley2000', 'Vaidyanathan2006', 'Vaidyanathan2006', 'Weir1998', 'Weir1998', 'Weir1998', 'Weir1998', 'Williams1982', 'Williams1982']
+	mapping_keys: ['fm_amount_HCTZpo_5', 'fm_cmax_HCTZpo_5', 'fm_amount_HCTZiv_2', 'fm_cmax_HCTZiv_2', 'fm_amount_HCTZpo_6', 'fm_cmax_HCTZpo_6', 'fm_amount_HCTZpo_7', 'fm_cmax_HCTZpo_7', 'fm_amount_HCTZpo_8', 'fm_cmax_HCTZpo_8', 'fm_amount_HCTZpo_1', 'fm_cmax_HCTZpo_1', 'fm_amount_HCTZpo_3', 'fm_cmax_HCTZpo_3', 'fm_amount_HCTZpo_4', 'fm_cmax_HCTZpo_4', 'fm_amount_HCTZpo_12', 'fm_cmax_HCTZpo_12', 'fm_amount_HCTZpo_9', 'fm_cmax_HCTZpo_9', 'fm_amount_HCTZiv_8B', 'fm_cmax_HCTZiv_8B', 'fm_amount_HCTZiv_8C', 'fm_cmax_HCTZiv_8C', 'fm_amount_HCTZiv_12', 'fm_cmax_HCTZiv_12', 'fm_amount_HCTZiv_13A', 'fm_cmax_HCTZiv_13A', 'fm_amount_HCTZiv_13B', 'fm_cmax_HCTZiv_13B', 'fm_amount_HCTZiv_14', 'fm_cmax_HCTZiv_14', 'fm_amount_HCTZiv_15', 'fm_cmax_HCTZiv_15', 'fm_amount_HCTZiv_10', 'fm_cmax_HCTZiv_10', 'fm_amount_HCTZiv_11', 'fm_cmax_HCTZiv_11', 'fm_hctz25', 'fm_hctz12p5', 'fm_hctz50_fast250', 'fm_excretion_hctz50_fast250', 'fm_hctz50_fast20', 'fm_excretion_hctz50_fast20', 'fm_hctz50_msd', 'fm_amount_msd', 'fm_hctz50_stanlab', 'fm_amount_stanlab', 'fm_hctz_po5_3_feces', 'fm_hctz_po5_4_feces', 'fm_hctz_iv1_5_urine', 'fm_hctz_iv35_4_urine', 'fm_hctz_po50_III_urine', 'fm_hctz_po5_3_urine', 'fm_hctz_po5_4_urine', 'fm_hctz5po_4', 'fm_excretion_hctz5po_4', 'fm_hctz75po_6', 'fm_hctz_iv1_5_feces', 'fm_hctz_iv35_4_feces', 'fm_hctz_po5_1_feces', 'fm_hctz_po5_2_feces', 'fm_hctz_po50_I_urine', 'fm_hctz_po50_II_urine', 'fm_hctz_po5_1_urine', 'fm_hctz_po5_2_urine', 'fm_Fig1_2_hctz25_HD', 'fm_Fig1_2_hctz25_MLL', 'fm_Fig1_2_excretion_hctz25_HD', 'fm_Fig1_2_excretion_hctz25_MLL', 'fm_Tab4_amount_HCTZ12p5_IJ', 'fm_Tab4_amount_HCTZ12p5_YO', 'fm_Tab4_amount_HCTZ12p5_MLL', 'fm_Tab4_amount_HCTZ12p5_ACL', 'fm_Tab4_amount_HCTZ12p5_KCL', 'fm_Tab4_amount_HCTZ12p5_LE', 'fm_Tab4_amount_HCTZ25_IJ', 'fm_Tab4_amount_HCTZ25_YO', 'fm_Tab4_amount_HCTZ25_ACL', 'fm_Tab4_amount_HCTZ25_KCL', 'fm_Tab4_amount_HCTZ25_AH', 'fm_Tab4_amount_HCTZ25_LE', 'fm_Tab4_amount_HCTZ50_IJ', 'fm_Tab4_amount_HCTZ50_YO', 'fm_Tab4_amount_HCTZ50_MLL', 'fm_Tab4_amount_HCTZ50_ACL', 'fm_Tab4_amount_HCTZ50_HD', 'fm_Tab4_amount_HCTZ50_KCL', 'fm_Tab4_amount_HCTZ50_AH', 'fm_Tab4_amount_HCTZ50_LE', 'fm_Tab4_amount_HCTZ75_IJ', 'fm_Tab4_amount_HCTZ75_YO', 'fm_Tab4_amount_HCTZ75_MLL', 'fm_Tab4_amount_HCTZ75_ACL', 'fm_Tab4_amount_HCTZ75_HD', 'fm_Tab4_amount_HCTZ75_KCL', 'fm_Tab4_amount_HCTZ75_AH', 'fm_Tab4_amount_HCTZ75_LE', 'fm_Fig3_hydrochlorothiazide_HCTZ25', 'fm_Fig3_hctz25_acute', 'fm_Fig3_hctz25_chronic', 'fm_Fig3_hctz25', 'fm_Tab3_hctz25_aurine', 'fm_Fig1_HCTZ25_hydrochlorothiazide', 'fm_Tab2_HCTZ25_cumulative_amount_hydrochlorothiazide', 'fm_Fig1_HCTZ25_ENA10_multi_hydrochlorothiazide', 'fm_Tab2_ENA10_HCTZ25_cumulative_amount_hydrochlorothiazide', 'fm_Fig1_HCTZ25_combi_ENA10_combi_hydrochlorothiazide', 'fm_Tab2_ENA10_combi_HCTZ25_combi_cumulative_amount_hydrochlorothiazide', 'fm_Fig1_hctz25', 'fm_Fig1_amount_cumulative_hctz75', 'fm_Fig2_amount_cumulative_hctz75_def', 'fm_Fig3_hctz75', 'fm_Fig3_hctz25', 'fm_Tab2_cumulative_amount_hydrochlorothiazide_urine_HCTZ25_HCTZ_mono', 'fm_Fig2_25_hctz', 'fm_Tab2_1_25_amount_cumulative', 'fm_Tab2_2_25_amount_cumulative', 'fm_Tab2_3_25_amount_cumulative', 'fm_Tab2_4_25_amount_cumulative', 'fm_Tab2_5_25_amount_cumulative', 'fm_Tab2_6_25_amount_cumulative', 'fm_Fig1_12p5_hctz', 'fm_Tab2_1_12p5_amount_cumulative', 'fm_Tab2_2_12p5_amount_cumulative', 'fm_Tab2_3_12p5_amount_cumulative', 'fm_Tab2_4_12p5_amount_cumulative', 'fm_Tab2_5_12p5_amount_cumulative', 'fm_Tab2_6_12p5_amount_cumulative', 'fm_Fig2_test_hydro', 'fm_Fig2_reference_hydro', 'fm_Fig1_hctz50_C', 'fm_Fig1_hctz50_W', 'fm_Fig1_hctz50_S', 'fm_Fig2_hydrochlorothiazide_ENA20', 'fm_Fig2_hydrochlorothiazide_REF20', 'fm_25_tab', 'fm_25_sus', 'fm_50_sus', 'fm_100_tab', 'fm_100_sus', 'fm_25_tab_urine', 'fm_25_sus_urine', 'fm_50_sus_urine', 'fm_100_tab_urine', 'fm_100_sus_urine', 'fm_200_tab_urine', 'fm_200_sus_urine', 'fm_50_tab', 'fm_50_tab_urine', 'fm_Tab3_cumulative_amount_hydrochlorothiazide_urine_HCTZ25_black', 'fm_Tab3_cumulative_amount_hydrochlorothiazide_urine_HCTZ25_white', 'fm_Fig3_hctz_HCTZ25', 'fm_Fig3_hctz_HCTZ25_ALI300HCTZ', 'fm_Fig2_hctz25', 'fm_Fig3_amount_cumulative_hctz25', 'fm_Fig2_hctz25_kombi', 'fm_Fig3_amount_cumulative_hctz25_kombi', 'fm_Fig2_excretion_hctz50', 'fm_Fig2_excretion_hctz100']
+	xid_observable: ['time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time', 'time']
+	yid_observable: ['Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Carm_hctz', 'Carm_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Afeces_hctz', 'Afeces_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Carm_hctz', 'Rurine_hctz', 'Carm_hctz', 'Afeces_hctz', 'Afeces_hctz', 'Afeces_hctz', 'Afeces_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Carm_hctz', 'Carm_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Carm_hctz', 'Carm_hctz', 'Carm_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Carm_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Carm_hctz', 'Carm_hctz', 'Carm_hctz', 'Carm_hctz', 'Carm_hctz', 'Carm_hctz', 'Carm_hctz', 'Carm_hctz', 'Carm_hctz', 'Carm_hctz', 'Carm_hctz', 'Carm_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Carm_hctz', 'Carm_hctz', 'Carm_hctz', 'Aurine_hctz', 'Carm_hctz', 'Aurine_hctz', 'Aurine_hctz', 'Aurine_hctz']
+	x_references: [array([ 240.,  480., 1440.]), array([240.]), array([ 240.,  480., 1440.]), array([90.]), array([ 240.,  480., 1440.]), array([240.]), array([ 240.,  480., 1440.]), array([270.]), array([ 240.,  480., 1440.]), array([240.]), array([ 240.,  480., 1440.]), array([120.]), array([ 240.,  480., 1440.]), array([240.]), array([ 240.,  480., 1440.]), array([360.]), array([ 240.,  480., 1440.]), array([240.]), array([ 240.,  480., 1440.]), array([360.]), array([ 240.,  480., 1440.]), array([60.]), array([ 240.,  480., 1440.]), array([60.]), array([ 240.,  480., 1440.]), array([60.]), array([ 240.,  480., 1440.]), array([78.]), array([ 240.,  480., 1440.]), array([48.]), array([ 240.,  480., 1440.]), array([360.]), array([ 240.,  480., 1440.]), array([120.]), array([ 240.,  480., 1440.]), array([48.]), array([ 240.,  480., 1440.]), array([120.]), array([   0.,   60.,  120.,  180.,  240.,  360.,  480.,  720., 1440.,
+       2880.]), array([  60.,  120.,  180.,  240.,  360.,  480.,  720., 1440., 2880.]), array([  30.,   60.,   90.,  120.,  240.,  360.,  480.,  720., 1440.]), array([  60.,  120.,  240.,  360.,  480.,  720., 1440., 2880.]), array([  30.,   60.,   90.,  120.,  240.,  360.,  480.,  720., 1440.]), array([  60.,  120.,  240.,  360.,  480.,  720., 1440., 2880.]), array([  30.,   60.,   90.,  120.,  240.,  360.,  480.,  720., 1440.]), array([  60.,  120.,  180.,  240.,  360.,  480.,  720., 1440., 2880.]), array([  30.,   60.,   90.,  120.,  240.,  360.,  480.,  720., 1440.]), array([  60.,  120.,  180.,  240.,  360.,  480.,  720., 1440., 2880.]), array([10080.]), array([10080.]), array([ 720., 5760.]), array([  720.,  5760., 10080.]), array([ 720., 4320.]), array([  720.,  5760., 10080.]), array([  720.,  5760., 10080.]), array([ 14.30323213,  28.62233703,  43.08149578,  60.76469398,
+        90.06956008, 121.59848119, 180.        , 237.8823859 ,
+       297.08034422, 359.39870217, 417.95521389, 480.45284076,
+       600.        ]), array([ 28.22738519,  88.13961812, 149.74090039, 207.71478813,
+       266.84552061, 326.49165123, 386.00333017, 444.82874527,
+       505.56449479, 562.71766701]), array([  30.,   60.,   90.,  120.,  180.,  240.,  300.,  360.,  420.,
+        480.,  540.,  720.,  900., 1080., 1260., 1380., 2160.]), array([5760.]), array([10080.]), array([5760.]), array([10080.]), array([ 720., 5760.]), array([ 720., 5760.]), array([ 720., 5760.]), array([  720.,  5760., 10080.]), array([ 30.,  60.,  90., 120., 180., 240., 300., 360., 420.]), array([  30.,   60.,   90.,  120.,  180.,  240.,  300.,  360.,  420.,
+        480.,  540.,  720., 1440., 1800.]), array([  60.,  120.,  180.,  240.,  300.,  360.,  420.,  480.,  540.,
+        600.,  720., 1440., 2880.]), array([  60.,  120.,  180.,  240.,  300.,  360.,  420.,  480.,  540.,
+        600.,  720., 1440., 2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([   0.,   30.,   60.,   90.,  120.,  180.,  240.,  300.,  360.,
+        480.,  600.,  720.,  960., 1440.]), array([  30.,   60.,   90.,  120.,  180.,  360.,  540.,  720., 1440.]), array([  30.,   60.,   90.,  120.,  180.,  360.,  540.,  720., 1440.]), array([   0.,   30.,   60.,   90.,  120.,  150.,  180.,  240.,  360.,
+        480.,  720.,  960., 1440.]), array([1440.]), array([  30.,   60.,   90.,  120.,  180.,  240.,  360.,  480.,  720.,
+       1440.]), array([5760.]), array([  30.,   60.,   90.,  120.,  180.,  240.,  360.,  480.,  720.,
+       1440.]), array([5760.]), array([  30.,   60.,   90.,  120.,  180.,  240.,  360.,  480.,  720.,
+       1440.]), array([5760.]), array([   0.,   30.,   60.,   90.,  120.,  180.,  240.,  360.,  480.,
+        720., 1440.]), array([ 120.,  240.,  360.,  480.,  720., 1440.]), array([ 120.,  240.,  360.,  480.,  720., 1440.]), array([  30.,   45.,   60.,   90.,  120.,  180.,  240.,  300.,  360.,
+        480.,  720., 1080., 1440.]), array([   0.,   30.,   60.,   90.,  120.,  150.,  180.,  240.,  360.,
+        480.,  720., 1440.]), array([1440.]), array([  22.02643172,   41.85022026,   60.        ,   90.        ,
+        120.        ,  180.        ,  240.        ,  300.        ,
+        360.        ,  480.        , 1440.        , 1500.        ]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([  21.6730038 ,   46.76806084,   60.        ,   90.        ,
+        120.        ,  180.        ,  240.        ,  300.        ,
+        360.        ,  480.        , 1440.        , 1500.        ]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([2880.]), array([  30.,   60.,   90.,  120.,  150.,  180.,  240.,  300.,  360.,
+        480.,  600.,  720., 1440., 2160., 2880.]), array([  30.,   60.,   90.,  120.,  150.,  180.,  240.,  300.,  360.,
+        480.,  600.,  720., 1440., 2160., 2880.]), array([ 114.89361702,  240.        ,  480.        ,  720.        ,
+       1440.        ]), array([  61.86579378,  114.89361702,  173.81342062,  297.54500818,
+        474.30441899,  715.87561375, 1075.28641571, 1437.64320786,
+       2872.34042553]), array([  30.       ,   90.       ,  117.8396072,  150.       ,
+        180.       ,  300.       ,  480.       ,  720.       ,
+       1080.       , 1440.       ]), array([  30.,   45.,   60.,   90.,  120.,  150.,  180.,  210.,  240.,
+        300.,  360.,  480.,  600.,  720.,  960., 1440.]), array([   0.,   30.,   45.,   60.,   90.,  120.,  150.,  180.,  210.,
+        240.,  300.,  360.,  480.,  600.,  720.,  960., 1440.]), array([  30.,   60.,   90.,  120.,  180.,  240.,  360.,  480.,  720.,
+       1440., 2160.]), array([  30.,   60.,   90.,  120.,  180.,  240.,  360.,  480.,  720.,
+       1440., 2160.]), array([  30.,   60.,   90.,  120.,  180.,  240.,  360.,  480.,  720.,
+       1440., 2160.]), array([  30.,   60.,   90.,  120.,  180.,  240.,  360.,  480.,  720.,
+       1440., 2160.]), array([  30.,   60.,   90.,  120.,  180.,  240.,  360.,  480.,  720.,
+       1440., 2160.]), array([ 120.,  240.,  360.,  480.,  720., 1440., 1800., 2160., 2880.]), array([ 120.,  240.,  360.,  480.,  720., 1440., 1800., 2160., 2880.]), array([ 120.,  240.,  360.,  480.,  720., 1440., 1800., 2160., 2880.]), array([ 120.,  240.,  360.,  480.,  720., 1440., 1800., 2160., 2880.]), array([ 120.,  240.,  360.,  480.,  720., 1440., 1800., 2160., 2880.]), array([ 120.,  240.,  360.,  480.,  720., 1440., 1800., 2160., 2880.]), array([ 120.,  240.,  360.,  480.,  720., 1440., 1800., 2160., 2880.]), array([  30.,   60.,   90.,  120.,  180.,  240.,  360.,  480.,  720.,
+       1440., 2160.]), array([ 120.,  240.,  360.,  480.,  720., 1440., 1800., 2160., 2880.]), array([2160.]), array([2160.]), array([   0.,   15.,   30.,   60.,   90.,  120.,  180.,  240.,  360.,
+        480.,  720.,  960., 1440.]), array([   0.,   15.,   30.,   60.,   90.,  120.,  180.,  240.,  360.,
+        480.,  720.,  960., 1440.]), array([   0.,   30.,   60.,   90.,  120.,  180.,  240.,  360.,  480.,
+        600.,  720., 1080., 1440.]), array([ 240.,  480.,  720., 1440., 2160., 2880.]), array([   0.,   30.,   60.,   90.,  120.,  180.,  240.,  360.,  480.,
+        600.,  720., 1080., 1440.]), array([ 240.,  480.,  720., 1440., 2160., 2880.]), array([ 120.,  240.,  360.,  480.,  720., 1440.]), array([ 120.,  240.,  360.,  480.,  720., 1440.])]
+	y_references: [array([0.03275109, 0.08515284, 0.13318777]), array([0.00671817]), array([0.16375546, 0.18340611, 0.21834061]), array([0.0040309]), array([0.04585153, 0.08515284, 0.12227074]), array([0.00167954]), array([0.00764192, 0.03056769, 0.05458515]), array([0.00235136]), array([0.00436681, 0.03930131, 0.10043668]), array([0.00067182]), array([0.06113537, 0.10262009, 0.1441048 ]), array([0.00167954]), array([0.08296943, 0.11353712, 0.13537118]), array([0.00100773]), array([0.00655022, 0.04366812, 0.13973799]), array([0.00134363]), array([0.01091703, 0.05895197, 0.09606987]), array([0.00134363]), array([0.00218341, 0.00873362, 0.01965066]), array([0.00436681]), array([0.07423581, 0.09825328, 0.1419214 ]), array([0.0040309]), array([0.10917031, 0.16593886, 0.21834061]), array([0.0040309]), array([0.04585153, 0.069869  , 0.12882096]), array([0.00503863]), array([0.01528384, 0.03275109, 0.10043668]), array([0.00503863]), array([0.02947598, 0.04803493, 0.1441048 ]), array([0.00638226]), array([0.0371179 , 0.04803493, 0.09825328]), array([0.00470272]), array([0.09170306, 0.11790393, 0.13973799]), array([0.00335909]), array([0.08515284, 0.15502183, 0.18995633]), array([0.00335909]), array([0.01528384, 0.02401747, 0.05458515]), array([0.00470272]), array([7.01274406e-06, 4.96552887e-04, 6.06005916e-04, 4.04100339e-04,
+       3.28420540e-04, 2.05104690e-04, 1.29475498e-04, 9.04282502e-05,
+       5.46271073e-05, 2.69665313e-06]), array([5.47572407e-05, 2.38545357e-04, 2.87688788e-04, 2.58293100e-04,
+       1.39184895e-04, 9.58179416e-05, 5.95757911e-05, 2.09695507e-05,
+       2.69665313e-06]), array([8.30340060e-05, 3.53678960e-04, 7.19559873e-04, 9.25805322e-04,
+       7.40465362e-04, 4.52453966e-04, 2.91093234e-04, 1.85146155e-04,
+       7.48996644e-05]), array([0.00265602, 0.01455583, 0.03065174, 0.02671491, 0.01204987,
+       0.01191358, 0.01602894, 0.00806181]), array([8.92357305e-05, 3.74427353e-04, 6.66788214e-04, 8.47629918e-04,
+       7.95996195e-04, 4.54710322e-04, 3.01352475e-04, 1.71165879e-04,
+       6.86111759e-05]), array([0.00182753, 0.01476994, 0.03173479, 0.02128633, 0.01283271,
+       0.01330645, 0.01630999, 0.01119652]), array([1.78031575e-04, 6.61740007e-04, 8.76721532e-04, 9.64057776e-04,
+       7.42358079e-04, 4.13167618e-04, 2.82163252e-04, 1.71313403e-04,
+       7.38998992e-05]), array([0.00537454, 0.02267383, 0.04047699, 0.05676856, 0.07306013,
+       0.08448102, 0.09657373, 0.11336916, 0.12495801]), array([1.57877057e-04, 6.38226402e-04, 9.17030568e-04, 9.90930467e-04,
+       7.99462546e-04, 4.56835741e-04, 3.05676856e-04, 1.81390662e-04,
+       7.72589856e-05]), array([0.00487068, 0.0231777 , 0.04131676, 0.05777628, 0.07608331,
+       0.08817602, 0.10094054, 0.1187437 , 0.12898892]), array([0.00283843]), array([0.00191468]), array([0.00248908, 0.00302654]), array([0.08500168, 0.10980853, 0.10980853]), array([0.03157541, 0.09875714]), array([0.00822976, 0.01108498, 0.01113537]), array([0.01011085, 0.01387303, 0.01388982]), array([3.04876e-05, 7.02146e-05, 9.37682e-05, 1.07008e-04, 1.16801e-04,
+       1.16701e-04, 8.93916e-05, 7.58920e-05, 5.78394e-05, 4.91047e-05,
+       4.33635e-05, 3.82895e-05, 2.95688e-05]), array([8.58721e-06, 3.22727e-05, 2.34160e-05, 1.82005e-05, 1.36684e-05,
+       1.14917e-05, 9.38119e-06, 8.78704e-06, 7.03355e-06, 6.09065e-06]), array([2.52963638e-04, 7.79474391e-04, 8.85696893e-04, 1.03535739e-03,
+       1.23935629e-03, 1.39512581e-03, 1.02134498e-03, 7.95103421e-04,
+       6.21913305e-04, 4.66184107e-04, 3.82292403e-04, 1.72852487e-04,
+       1.57342908e-04, 1.61961964e-04, 1.30996760e-04, 1.16988744e-04,
+       5.07924674e-05]), array([0.00014444]), array([0.00117568]), array([0.00411488]), array([0.00342627]), array([0.09187101, 0.12445415]), array([0.03207927, 0.06902922]), array([0.00851528, 0.01229426]), array([0.00658381, 0.00962378, 0.00965737]), array([2.00171904e-05, 3.31134665e-05, 1.00512558e-04, 2.51568974e-04,
+       3.41507133e-04, 2.37667529e-04, 1.07286251e-04, 3.27723080e-05,
+       2.31315213e-05]), array([5.17834630e-05, 2.86201755e-04, 6.21067007e-04, 8.12231469e-04,
+       6.65600511e-04, 5.84551352e-04, 4.66743532e-04, 4.13472595e-04,
+       3.77548757e-04, 2.62469176e-04, 1.80894004e-04, 1.60247991e-04,
+       7.01083970e-05, 5.99930394e-05]), array([0.        , 0.00951196, 0.01115402, 0.00907274, 0.00526492,
+       0.00564763, 0.0039352 , 0.00412332, 0.00184884, 0.00094532,
+       0.00267447, 0.00839788, 0.00442392]), array([0.00099117, 0.00389162, 0.00550183, 0.00508947, 0.00522337,
+       0.00330143, 0.00587087, 0.00433634, 0.00443121, 0.00188895,
+       0.00314995, 0.00889995, 0.00525221]), array([0.02989587]), array([0.03930131]), array([0.02821633]), array([0.02015452]), array([0.0231777]), array([0.02989587]), array([0.04131676]), array([0.04098085]), array([0.05710447]), array([0.07994625]), array([0.07289217]), array([0.06348673]), array([0.10245213]), array([0.04232449]), array([0.11823984]), array([0.10278804]), array([0.12663755]), array([0.12294256]), array([0.1246221]), array([0.13033255]), array([0.12798119]), array([0.14612026]), array([0.14847162]), array([0.15351025]), array([0.17769567]), array([0.18743702]), array([0.16560296]), array([0.20691972]), array([4.65196653e-05, 2.38107311e-04, 4.43374854e-04, 4.49971543e-04,
+       4.22907229e-04, 3.76443101e-04, 3.18212990e-04, 2.75032425e-04,
+       2.01750005e-04, 1.51786133e-04, 1.29734337e-04, 9.23574081e-05,
+       6.65883047e-05, 4.65202179e-05]), array([6.50288766e-05, 2.23302758e-04, 3.09909398e-04, 3.75332389e-04,
+       4.38452274e-04, 3.07520080e-04, 1.80553661e-04, 1.47214046e-04,
+       6.02379234e-05]), array([0.0001947 , 0.00029073, 0.00046873, 0.00055034, 0.00060397,
+       0.0004144 , 0.00029395, 0.00024369, 0.00014081]), array([3.30467661e-05, 1.34604024e-04, 4.02008605e-04, 6.83489432e-04,
+       6.77931329e-04, 5.39380106e-04, 4.32663484e-04, 3.19848685e-04,
+       1.97571688e-04, 1.40213084e-04, 8.73202122e-05, 5.71107179e-05,
+       3.52774968e-05]), array([0.06046355]), array([1.12798948e-04, 3.47686170e-04, 4.93661280e-04, 4.93661280e-04,
+       4.49868747e-04, 3.63610728e-04, 2.21616757e-04, 1.45975110e-04,
+       7.96227870e-05, 3.05220684e-05]), array([0.06348673]), array([1.36685784e-04, 3.30434566e-04, 5.18239839e-04, 5.05604698e-04,
+       4.49868747e-04, 3.45032077e-04, 2.01711061e-04, 1.23415320e-04,
+       7.03334619e-05, 1.99056968e-05]), array([0.05307356]), array([1.91094689e-04, 3.86170517e-04, 5.13566976e-04, 4.72428536e-04,
+       4.11384400e-04, 3.55648449e-04, 1.93748782e-04, 1.23415320e-04,
+       7.03334619e-05, 2.38868361e-05]), array([0.05777628]), array([3.40051036e-05, 2.02089505e-04, 5.14422215e-04, 6.14132577e-04,
+       5.69600729e-04, 5.03306022e-04, 4.30505018e-04, 2.58493667e-04,
+       1.85418264e-04, 1.20580918e-04, 5.83107239e-05]), array([0.01479306, 0.04781181, 0.0751095 , 0.09848416, 0.11188781,
+       0.12185883]), array([0.01586235, 0.05915724, 0.08808271, 0.1031986 , 0.11719479,
+       0.13977531]), array([7.91462060e-05, 2.09023941e-04, 4.96384333e-04, 9.02925871e-04,
+       1.08623577e-03, 1.34127275e-03, 1.14988708e-03, 8.19364473e-04,
+       6.23407612e-04, 3.66008847e-04, 2.10491801e-04, 9.67960878e-05,
+       1.82731603e-05]), array([4.47070898e-05, 1.96550863e-04, 5.06736295e-04, 5.05574664e-04,
+       5.67632630e-04, 5.82607400e-04, 5.55757822e-04, 5.25196156e-04,
+       2.73100921e-04, 1.88538793e-04, 1.07523779e-04, 5.17812300e-05]), array([0.04467585]), array([8.34827784e-05, 3.45457645e-04, 5.66842627e-04, 4.85855883e-04,
+       4.30283817e-04, 3.22077733e-04, 2.72219256e-04, 2.00926727e-04,
+       1.69822743e-04, 1.15237490e-04, 5.04047332e-05, 4.12312858e-05]), array([0.07877057]), array([0.05567686]), array([0.08078603]), array([0.03988915]), array([0.07843467]), array([0.033087]), array([5.69857196e-05, 1.47220114e-04, 2.16681703e-04, 2.06335883e-04,
+       1.80803388e-04, 1.73863565e-04, 1.24051200e-04, 9.80873642e-05,
+       7.64277222e-05, 5.24379036e-05, 1.09043859e-05, 1.00341479e-05]), array([0.03585825]), array([0.02175008]), array([0.01805509]), array([0.02615888]), array([0.03098757]), array([0.01746725]), array([4.51771879e-05, 1.55219491e-04, 2.14296347e-04, 2.14303537e-04,
+       1.95771954e-04, 1.77820832e-04, 1.41921201e-04, 1.11811792e-04,
+       9.09701343e-05, 6.60809440e-05, 4.92998931e-05, 3.83097168e-05,
+       1.46513896e-05, 6.63018849e-06, 3.24351723e-06]), array([5.15491763e-05, 1.88810354e-04, 2.25299597e-04, 2.26463132e-04,
+       2.14304191e-04, 1.91141347e-04, 1.52925105e-04, 1.18182473e-04,
+       9.32867456e-05, 7.18724722e-05, 5.27748100e-05, 3.88882159e-05,
+       1.69680009e-05, 7.78849412e-06, 3.82201638e-06]), array([6.09322636e-04, 2.96849489e-04, 9.37419441e-05, 6.24946294e-05,
+       2.34354860e-05]), array([0.00123427, 0.00182797, 0.00254666, 0.00306224, 0.00335909,
+       0.00299974, 0.00149987, 0.00114053, 0.00057808]), array([0.00045309, 0.00071088, 0.00146081, 0.00165611, 0.00143738,
+       0.00085149, 0.00046871, 0.00058589, 0.00039059, 0.00030466]), array([6.09102981e-05, 1.25129547e-04, 1.87701706e-04, 2.53006705e-04,
+       2.57908580e-04, 2.42501278e-04, 2.24348828e-04, 2.12235705e-04,
+       1.92433703e-04, 1.57229323e-04, 1.24218601e-04, 8.07098380e-05,
+       5.36695064e-05, 4.41981274e-05, 2.96476075e-05, 1.92160419e-05]), array([5.51491785e-07, 5.81651492e-05, 1.22930966e-04, 1.71777381e-04,
+       2.23903203e-04, 2.33751270e-04, 2.29873594e-04, 2.17758009e-04,
+       2.17726002e-04, 2.04514820e-04, 1.72602157e-04, 1.35201658e-04,
+       9.22370011e-05, 5.75127148e-05, 4.63942464e-05, 3.12971588e-05,
+       2.08631312e-05]), array([7.65871683e-05, 2.40510581e-04, 3.28854552e-04, 3.59422237e-04,
+       3.86294928e-04, 3.11051394e-04, 1.82062479e-04, 1.32012093e-04,
+       7.82667115e-05, 3.02317770e-05, 1.54517971e-05]), array([1.40073900e-04, 3.45985892e-04, 4.09808532e-04, 4.13167618e-04,
+       3.96372187e-04, 3.24151831e-04, 1.72657037e-04, 1.25965737e-04,
+       6.81894525e-05, 3.56063151e-05, 2.48572388e-05]), array([3.52704064e-04, 7.15485388e-04, 8.63285186e-04, 7.62512597e-04,
+       6.98689956e-04, 5.81121935e-04, 3.45985892e-04, 2.25058784e-04,
+       1.41417534e-04, 5.71044676e-05, 2.72085993e-05]), array([3.86294928e-04, 9.53980517e-04, 1.18911656e-03, 1.23614377e-03,
+       1.34699362e-03, 1.18575747e-03, 6.91971784e-04, 4.76990259e-04,
+       2.83170977e-04, 1.08162580e-04, 4.19885791e-05]), array([4.19885791e-04, 1.14544844e-03, 1.51494793e-03, 1.54517971e-03,
+       1.34699362e-03, 1.15552570e-03, 6.61740007e-04, 4.66913000e-04,
+       2.30097414e-04, 9.53980517e-05, 4.03090359e-05]), array([0.00788394, 0.0180981 , 0.02577073, 0.02835534, 0.03352623,
+       0.04055996, 0.04323075, 0.04674927, 0.05124645]), array([0.01127485, 0.01894582, 0.02577073, 0.02920307, 0.0343723 ,
+       0.04310148, 0.04492621, 0.05014018, 0.05209252]), array([0.01721059, 0.04013899, 0.05289633, 0.05887351, 0.06658591,
+       0.078706  , 0.08222618, 0.08574305, 0.09193402]), array([0.02823104, 0.07574352, 0.10291221, 0.11821272, 0.1327086 ,
+       0.15161051, 0.15851994, 0.16373391, 0.16992489]), array([0.03925149, 0.08591458, 0.10799691, 0.12245136, 0.13694558,
+       0.15839067, 0.16699555, 0.17221118, 0.17924988]), array([0.07400663, 0.17322878, 0.22498321, 0.24960872, 0.28360232,
+       0.32963148, 0.34332272, 0.35362306, 0.36490039]), array([0.08926571, 0.17916453, 0.23600366, 0.26825871, 0.30818639,
+       0.34658601, 0.36366816, 0.37227305, 0.38524583]), array([1.66274773e-04, 6.18071884e-04, 7.79308028e-04, 8.43130668e-04,
+       7.12126302e-04, 5.97917366e-04, 3.79576755e-04, 2.71078267e-04,
+       1.48807524e-04, 6.61740007e-05, 2.92240511e-05]), array([0.01636287, 0.03335718, 0.04696224, 0.05548094, 0.06234728,
+       0.0753151 , 0.07968135, 0.08489532, 0.0910863 ]), array([0.04114881]), array([0.04618744]), array([4.64225731e-05, 8.12227074e-05, 2.66879409e-04, 6.86563655e-04,
+       7.81289889e-04, 6.78736984e-04, 5.56802150e-04, 4.31004367e-04,
+       2.56768559e-04, 1.88915015e-04, 1.13134028e-04, 8.18945247e-05,
+       4.44743030e-05]), array([4.83372523e-05, 8.12227074e-05, 2.12730937e-04, 4.17702385e-04,
+       5.31776957e-04, 5.78165939e-04, 5.10379577e-04, 3.92307692e-04,
+       2.33557272e-04, 1.73429627e-04, 1.03459859e-04, 7.60833053e-05,
+       5.02855223e-05]), array([1.77260940e-04, 2.80068890e-04, 5.60201451e-04, 6.41233811e-04,
+       6.34930351e-04, 5.56285665e-04, 4.01394580e-04, 2.89969779e-04,
+       2.24006297e-04, 1.86259819e-04, 1.86992040e-04, 1.08591427e-04,
+       7.84536717e-05]), array([0.03008752, 0.04368873, 0.05399268, 0.06615133, 0.07150938,
+       0.07501273]), array([1.75526780e-04, 3.40143159e-04, 5.69996371e-04, 6.72478762e-04,
+       6.75542583e-04, 5.96247770e-04, 4.31515272e-04, 2.94665545e-04,
+       2.24614544e-04, 1.92614317e-04, 1.83142075e-04, 9.95689526e-05,
+       7.58036372e-05]), array([0.03354723, 0.04983788, 0.0588085 , 0.06962017, 0.07364981,
+       0.07652565]), array([0.01404098, 0.02982869, 0.01941552, 0.01390662, 0.01061471,
+       0.01572052]), array([0.03285186, 0.04541485, 0.03043332, 0.01975143, 0.01813907,
+       0.02781323])]
+	y_errors: [None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, array([2.27846362e-05, 1.87624320e-04, 3.45031394e-04, 4.57531616e-04,
+       2.74866178e-04, 1.51182858e-04, 1.01656173e-04, 6.87276120e-05,
+       3.16807452e-05]), array([0.00197338, 0.00608743, 0.00680412, 0.00989255, 0.00381313,
+       0.0026446 , 0.00531541, 0.00134834]), array([3.27019063e-04, 2.27730878e-04, 3.27019063e-04, 3.07899990e-04,
+       2.37442617e-04, 1.18801689e-04, 6.42935011e-05, 3.72853429e-05,
+       1.46381831e-05]), array([0.00140087, 0.00910218, 0.00583993, 0.00482958, 0.00452908,
+       0.00273189, 0.00575708, 0.00550788]), array([1.74672489e-04, 3.62781323e-04, 4.13167618e-04, 3.49344978e-04,
+       2.25058784e-04, 1.31004367e-04, 6.71817266e-05, 4.36681223e-05,
+       2.01545180e-05]), array([0.0058784 , 0.00890158, 0.01024521, 0.01444407, 0.01394021,
+       0.01427612, 0.01696339, 0.01629157, 0.01713134]), array([1.64595230e-04, 4.73631172e-04, 3.99731273e-04, 3.62781323e-04,
+       2.51931475e-04, 1.37722539e-04, 8.06180719e-05, 4.36681223e-05,
+       2.01545180e-05]), array([0.00503863, 0.01108498, 0.01242862, 0.01192476, 0.01242862,
+       0.01326839, 0.01494793, 0.01612361, 0.01595566]), None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, array([1.36840424e-05, 1.25880480e-04, 1.61455398e-04, 1.19312526e-04,
+       9.85154344e-05, 8.34642311e-05, 8.01801162e-05, 9.19460993e-05,
+       6.26665866e-05, 3.74904907e-05, 3.50281644e-05, 2.38081062e-05,
+       1.80613886e-05, 1.36829371e-05]), array([9.73281762e-05, 1.69847209e-04, 1.44181236e-04, 1.67938814e-04,
+       1.64472544e-04, 1.83322819e-04, 1.33470852e-04, 1.30238264e-04,
+       8.74746233e-05]), array([0.00026009, 0.00029105, 0.0003677 , 0.00033708, 0.00041654,
+       0.00042526, 0.00040493, 0.00034896, 0.00031851]), array([1.83124431e-05, 9.90373008e-05, 2.58318508e-04, 2.47278703e-04,
+       1.47287980e-04, 8.86871817e-05, 8.09286082e-05, 4.37179288e-05,
+       4.47415789e-05, 2.62265020e-05, 2.15375653e-05, 1.76612647e-05,
+       1.28340737e-05]), array([0.01239503]), None, array([0.00806181]), None, array([0.00940544]), None, array([0.01209271]), array([8.40598378e-05, 1.33456478e-04, 2.12668538e-04, 2.13460659e-04,
+       1.33614902e-04, 1.41250945e-04, 1.30636529e-04, 7.11324297e-05,
+       5.58286597e-05, 3.27937927e-05, 1.96445908e-05]), array([0.00980755, 0.01013447, 0.01274982, 0.01994202, 0.02255737,
+       0.02615347]), array([0.01279919, 0.01279919, 0.01051362, 0.0100565 , 0.01051362,
+       0.00914228]), array([1.90997455e-04, 2.47169518e-04, 3.37019936e-04, 3.37019936e-04,
+       1.79750601e-04, 2.09721476e-04, 1.90997455e-04, 7.11637208e-05,
+       5.99168670e-05, 5.24396999e-05, 4.49376503e-05, 3.74480419e-05,
+       3.37156789e-05]), array([2.09913934e-05, 1.52353988e-04, 3.84338793e-04, 2.53344424e-04,
+       1.91330491e-04, 1.55191808e-04, 1.21948062e-04, 1.07722760e-04,
+       6.15012222e-05, 6.05919025e-05, 3.12387796e-05, 1.86078302e-05]), array([0.00884582]), array([4.54965239e-05, 1.69116093e-04, 2.77493382e-04, 2.31191423e-04,
+       2.89827011e-04, 1.03172480e-04, 6.53065646e-05, 9.28701213e-05,
+       7.61888895e-05, 5.48350245e-05, 4.85631454e-05, 4.03838163e-05]), None, None, None, None, None, None, array([5.99165293e-05, 1.23031901e-04, 1.88080401e-04, 1.53517817e-04,
+       6.96980644e-05, 5.63327143e-05, 2.28787654e-05, 4.84190823e-05,
+       3.69940671e-05, 2.58850382e-05, 8.38403122e-06, 7.71493321e-06]), None, None, None, None, None, None, None, None, None, None, None, array([6.58811102e-05, 7.74107353e-05, 9.22370011e-05, 1.04859762e-04,
+       7.79646891e-05, 7.79646891e-05, 7.30234212e-05, 6.42389449e-05,
+       5.92976770e-05, 4.44738733e-05, 3.45937994e-05, 2.08606692e-05,
+       1.42772360e-05, 1.09781334e-05, 8.78447629e-06, 9.33104405e-06]), array([3.83828434e-06, 4.83121576e-05, 7.46705105e-05, 9.16904333e-05,
+       9.99234178e-05, 8.83987167e-05, 8.61976736e-05, 7.68715536e-05,
+       7.30234212e-05, 7.79646891e-05, 7.57661080e-05, 5.92952150e-05,
+       4.99641709e-05, 2.41573098e-05, 1.92160419e-05, 1.09830574e-05,
+       8.78447629e-06]), array([7.35639906e-05, 1.08834397e-04, 1.31340275e-04, 1.20927108e-04,
+       9.74135035e-05, 7.08767215e-05, 3.89654014e-05, 3.19113201e-05,
+       3.99731273e-05, 2.11622439e-05, 1.74672489e-05]), array([9.87571381e-05, 1.74672489e-04, 1.51158885e-04, 1.47799798e-04,
+       1.17568021e-04, 9.03594222e-05, 5.17299295e-05, 3.15754115e-05,
+       2.45213302e-05, 1.84749748e-05, 2.01545180e-05]), array([1.71313403e-04, 2.65367820e-04, 2.82163252e-04, 2.25058784e-04,
+       1.67954316e-04, 1.14208935e-04, 7.05408129e-05, 6.18071884e-05,
+       3.69499496e-05, 2.55290561e-05, 2.38495129e-05]), array([3.79576755e-04, 5.03862949e-04, 4.97144777e-04, 4.63553913e-04,
+       3.02317770e-04, 3.32549547e-04, 2.01545180e-04, 1.17568021e-04,
+       5.44171985e-05, 3.49344978e-05, 1.81390662e-05]), array([4.03090359e-05, 5.07222036e-04, 4.16526705e-04, 3.93013100e-04,
+       3.79576755e-04, 3.15754115e-04, 1.91467921e-04, 1.07490763e-04,
+       7.69230769e-05, 3.49344978e-05, 3.02317770e-05]), None, None, None, None, None, None, None, array([1.29660732e-04, 4.19885791e-04, 3.09035942e-04, 3.42626806e-04,
+       1.91467921e-04, 9.40544172e-05, 5.37453813e-05, 4.53476654e-05,
+       3.52704064e-05, 2.58649647e-05, 1.54517971e-05]), None, array([0.01343635]), array([0.00755794]), array([0.00034473, 0.00034473, 0.00010887, 0.00033575, 0.00034473,
+       0.00028124, 0.00010887, 0.00011785, 0.00034473, 0.00034473,
+       0.00034473, 0.00034473, 0.00034473]), array([0.00017237, 0.00017237, 0.00017237, 0.00016323, 0.00017237,
+       0.00015425, 0.00017237, 0.00010887, 0.00017237, 0.00017237,
+       0.00017237, 0.00017237, 0.00017237]), array([6.73324153e-05, 1.36352121e-04, 2.55534210e-04, 2.06634640e-04,
+       1.81643649e-04, 1.68707760e-04, 1.17441740e-04, 8.09156292e-05,
+       7.72014691e-05, 7.12057537e-05, 7.50578682e-05, 4.77322623e-05,
+       3.78950442e-05]), array([0.01277689, 0.01421945, 0.01669239, 0.01916534, 0.01937142,
+       0.02060789]), array([6.36863625e-05, 1.91836702e-04, 2.67172057e-04, 2.29892236e-04,
+       1.83293410e-04, 1.46013588e-04, 1.19606096e-04, 8.46572142e-05,
+       7.68896328e-05, 6.60153996e-05, 7.68896328e-05, 5.59187812e-05,
+       3.65031590e-05]), array([0.00870573, 0.01147924, 0.01194149, 0.0156395 , 0.01664104,
+       0.0181051 ]), None, None]
+	y_errors_type: [None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, 'SD', 'SD', 'SD', 'SD', 'SD', 'SD', 'SD', 'SD', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, 'SD', 'SD', 'SD', 'SD', 'SD', None, 'SD', None, 'SD', None, 'SD', 'SD', 'SD', 'SD', 'SD', 'SD', 'SD', 'SD', None, None, None, None, None, None, 'SD', None, None, None, None, None, None, None, None, None, None, None, 'SD', 'SD', 'SD', 'SD', 'SD', 'SD', 'SD', None, None, None, None, None, None, None, 'SD', None, 'SD', 'SD', 'SD', 'SD', 'SD', 'SD', 'SD', 'SD', None, None]
+	y_errors_log: [None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+	weights: [array([0.66666667, 0.66666667, 0.66666667]), array([2.]), array([0.66666667, 0.66666667, 0.66666667]), array([2.]), array([0.66666667, 0.66666667, 0.66666667]), array([2.]), array([0.66666667, 0.66666667, 0.66666667]), array([2.]), array([0.66666667, 0.66666667, 0.66666667]), array([2.]), array([0.66666667, 0.66666667, 0.66666667]), array([2.]), array([0.66666667, 0.66666667, 0.66666667]), array([2.]), array([0.66666667, 0.66666667, 0.66666667]), array([2.]), array([0.66666667, 0.66666667, 0.66666667]), array([2.]), array([0.66666667, 0.66666667, 0.66666667]), array([2.]), array([0.66666667, 0.66666667, 0.66666667]), array([2.]), array([0.66666667, 0.66666667, 0.66666667]), array([2.]), array([0.66666667, 0.66666667, 0.66666667]), array([2.]), array([0.66666667, 0.66666667, 0.66666667]), array([2.]), array([0.66666667, 0.66666667, 0.66666667]), array([2.]), array([0.66666667, 0.66666667, 0.66666667]), array([2.]), array([0.66666667, 0.66666667, 0.66666667]), array([2.]), array([0.66666667, 0.66666667, 0.66666667]), array([2.]), array([0.66666667, 0.66666667, 0.66666667]), array([2.]), array([0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2]), array([0.22222222, 0.22222222, 0.22222222, 0.22222222, 0.22222222,
+       0.22222222, 0.22222222, 0.22222222, 0.22222222]), array([3.23937607, 1.67558927, 1.85376979, 1.79864743, 2.39458866,
+       2.66023084, 2.54534017, 2.39458866, 2.10151242]), array([1.34592304, 2.3911292 , 4.50487731, 2.70050705, 3.16009877,
+       4.50487731, 3.01556101, 5.97904475]), array([0.24255665, 1.46148083, 1.81243451, 2.44705697, 2.97988702,
+       3.4021987 , 4.16634438, 4.08062354, 4.16634438]), array([1.30456777, 1.62268193, 5.43410108, 4.40748872, 2.83340402,
+       4.87078623, 2.83303123, 2.03281924]), array([2.26495726, 4.05349794, 4.71544715, 6.13247863, 7.33001658,
+       7.00854701, 9.33333333, 8.71794872, 8.14814815]), array([ 2.03174603,  5.66037736,  8.77959927,  8.73385013, 11.64658635,
+       13.1503268 , 12.65126513, 15.46391753, 16.20915033]), array([2.13151927, 2.99448385, 5.09803922, 6.06995885, 7.05185185,
+       7.37127371, 8.42592593, 9.23076923, 8.51851852]), array([ 2.14814815,  4.64646465,  7.38738739, 10.76682316, 13.6036036 ,
+       14.76793249, 15.0062422 , 16.36574074, 17.96491228]), array([2.]), array([2.]), array([1., 1.]), array([0.66666667, 0.66666667, 0.66666667]), array([1., 1.]), array([0.66666667, 0.66666667, 0.66666667]), array([0.66666667, 0.66666667, 0.66666667]), array([0.15384615, 0.15384615, 0.15384615, 0.15384615, 0.15384615,
+       0.15384615, 0.15384615, 0.15384615, 0.15384615, 0.15384615,
+       0.15384615, 0.15384615, 0.15384615]), array([0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2]), array([0.11764706, 0.11764706, 0.11764706, 0.11764706, 0.11764706,
+       0.11764706, 0.11764706, 0.11764706, 0.11764706, 0.11764706,
+       0.11764706, 0.11764706, 0.11764706, 0.11764706, 0.11764706,
+       0.11764706, 0.11764706]), array([2.]), array([2.]), array([2.]), array([2.]), array([1., 1.]), array([1., 1.]), array([1., 1.]), array([0.66666667, 0.66666667, 0.66666667]), array([0.22222222, 0.22222222, 0.22222222, 0.22222222, 0.22222222,
+       0.22222222, 0.22222222, 0.22222222, 0.22222222]), array([0.14285714, 0.14285714, 0.14285714, 0.14285714, 0.14285714,
+       0.14285714, 0.14285714, 0.14285714, 0.14285714, 0.14285714,
+       0.14285714, 0.14285714, 0.14285714, 0.14285714]), array([0.15384615, 0.15384615, 0.15384615, 0.15384615, 0.15384615,
+       0.15384615, 0.15384615, 0.15384615, 0.15384615, 0.15384615,
+       0.15384615, 0.15384615, 0.15384615]), array([0.15384615, 0.15384615, 0.15384615, 0.15384615, 0.15384615,
+       0.15384615, 0.15384615, 0.15384615, 0.15384615, 0.15384615,
+       0.15384615, 0.15384615, 0.15384615]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([7.28476239, 4.0532889 , 5.88452901, 8.08150465, 9.19886089,
+       9.66478427, 8.50441495, 6.40979008, 6.89875519, 8.67569333,
+       7.9365321 , 8.31266167, 7.90023555, 7.28543735]), array([0.74237811, 1.46080808, 2.38827039, 2.48326148, 2.96200923,
+       1.86386495, 1.5030636 , 1.25593783, 0.76514792]), array([0.83179341, 1.10990271, 1.41639849, 1.81406223, 1.61108445,
+       1.082732  , 0.80657969, 0.7759031 , 0.49121383]), array([1.5269753 , 1.15002844, 1.31682832, 2.3388072 , 3.8946437 ,
+       5.1461614 , 4.52373863, 6.19062254, 3.73648066, 4.52373863,
+       3.43057966, 2.73618308, 2.32585461]), array([53.65853659]), array([2.4, 2.4, 2.4, 2.4, 2.4, 2.4, 2.4, 2.4, 2.4, 2.4]), array([94.5]), array([2.4, 2.4, 2.4, 2.4, 2.4, 2.4, 2.4, 2.4, 2.4, 2.4]), array([67.71428571]), array([2.4, 2.4, 2.4, 2.4, 2.4, 2.4, 2.4, 2.4, 2.4, 2.4]), array([57.33333333]), array([ 0.99294829,  3.71685124,  5.93728024,  7.06179928, 10.46373463,
+        8.74604774,  8.08881056,  8.91976357,  8.15204163,  9.0252246 ,
+        7.28578791]), array([1.00555556, 3.14516129, 3.92735043, 3.29234973, 3.30676329,
+       3.10625   ]), array([ 1.23932517,  4.62195386,  8.37796492, 10.26187748, 11.14695332,
+       15.28889848]), array([0.19125395, 0.39030941, 0.67978311, 1.23652928, 2.78908433,
+       2.95176714, 2.77866066, 5.3140591 , 4.80209672, 3.22136016,
+       2.16188567, 1.19298941, 0.25014375]), array([2.30726373, 1.3976011 , 1.4283344 , 2.16190227, 3.21399557,
+       4.06695446, 4.93710981, 5.28172974, 4.81062523, 3.37091841,
+       3.72882986, 3.01466274]), array([65.65656566]), array([0.91746326, 1.02136243, 1.02136243, 1.05076537, 0.74231145,
+       1.56087036, 2.08416457, 1.08176195, 1.11448496, 1.05076537,
+       0.51896075, 0.51049269]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([0.47554256, 0.59830057, 0.57603478, 0.67202585, 1.29704741,
+       1.5431847 , 2.71105537, 1.01289987, 1.03297269, 1.01289987,
+       0.65030685, 0.65030685]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([3.2, 3.2, 3.2, 3.2, 3.2, 3.2, 3.2, 3.2, 3.2, 3.2, 3.2, 3.2, 3.2,
+       3.2, 3.2]), array([3.2, 3.2, 3.2, 3.2, 3.2, 3.2, 3.2, 3.2, 3.2, 3.2, 3.2, 3.2, 3.2,
+       3.2, 3.2]), array([0.4, 0.4, 0.4, 0.4, 0.4]), array([0.22222222, 0.22222222, 0.22222222, 0.22222222, 0.22222222,
+       0.22222222, 0.22222222, 0.22222222, 0.22222222]), array([0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2]), array([1.38682312, 2.42465492, 3.05249039, 3.61921533, 4.96202672,
+       4.66559826, 4.60842886, 4.95577188, 4.8678223 , 5.3029783 ,
+       5.38616469, 5.80349345, 5.63864459, 6.0390222 , 5.0625    ,
+       3.08905013]), array([0.20284496, 1.69968614, 2.32420533, 2.64486964, 3.163409  ,
+       3.73310615, 3.76492094, 3.99917858, 4.20930546, 3.70330219,
+       3.21612974, 3.21902752, 2.60620641, 3.36107048, 3.4084938 ,
+       4.02294395, 3.35294118]), array([1.13574097, 2.41077441, 2.7314578 , 3.24242424, 4.32601881,
+       4.78759156, 5.09717868, 4.51291866, 2.13598167, 1.55844156,
+       0.96503497]), array([1.54730983, 2.16083916, 2.95757576, 3.04958678, 3.67792208,
+       3.91348429, 3.64108619, 4.35203095, 3.03362391, 2.10247934,
+       1.34545455]), array([2.2459893 , 2.94131185, 3.33766234, 3.69606513, 4.53818182,
+       5.55080214, 5.35064935, 3.97233202, 4.17520661, 2.44019139,
+       1.24455826]), array([1.11021722, 2.06545455, 2.60933661, 2.90909091, 4.86060606,
+       3.88980716, 3.74545455, 4.42597403, 5.67676768, 3.37762238,
+       2.52525253]), array([11.36363636,  2.46357616,  3.96774194,  4.28904429,  3.87127916,
+        3.99226306,  3.77033493,  4.73863636,  3.26319968,  2.97902098,
+        1.45454545]), array([2.66666667, 2.66666667, 2.66666667, 2.66666667, 2.66666667,
+       2.66666667, 2.66666667, 2.66666667, 2.66666667]), array([2.66666667, 2.66666667, 2.66666667, 2.66666667, 2.66666667,
+       2.66666667, 2.66666667, 2.66666667, 2.66666667]), array([2.66666667, 2.66666667, 2.66666667, 2.66666667, 2.66666667,
+       2.66666667, 2.66666667, 2.66666667, 2.66666667]), array([2.66666667, 2.66666667, 2.66666667, 2.66666667, 2.66666667,
+       2.66666667, 2.66666667, 2.66666667, 2.66666667]), array([2.66666667, 2.66666667, 2.66666667, 2.66666667, 2.66666667,
+       2.66666667, 2.66666667, 2.66666667, 2.66666667]), array([2.66666667, 2.66666667, 2.66666667, 2.66666667, 2.66666667,
+       2.66666667, 2.66666667, 2.66666667, 2.66666667]), array([2.66666667, 2.66666667, 2.66666667, 2.66666667, 2.66666667,
+       2.66666667, 2.66666667, 2.66666667, 2.66666667]), array([1.39896373, 1.60581818, 2.75098814, 2.68449198, 4.05741627,
+       6.93506494, 7.70454545, 6.52121212, 4.6025974 , 2.79102715,
+       2.06324111]), array([2.66666667, 2.66666667, 2.66666667, 2.66666667, 2.66666667,
+       2.66666667, 2.66666667, 2.66666667, 2.66666667]), array([27.5625]), array([55.]), array([0.22789181, 0.39872821, 4.14843073, 3.46054246, 3.83540923,
+       4.0842293 , 8.65505195, 6.18909138, 1.26049564, 0.92739763,
+       0.55538322, 0.40202621, 0.21832761]), array([0.47458222, 0.79745643, 2.08862347, 4.33065934, 5.22106398,
+       6.34332019, 5.01098137, 6.09811485, 2.29309948, 1.70275746,
+       1.01578403, 0.74699703, 0.49371062]), array([3.03764321, 2.37001383, 2.52954894, 3.5806444 , 4.03323731,
+       3.804615  , 3.94363701, 4.13493064, 3.3479778 , 3.01822767,
+       2.87458265, 2.62501283, 2.38879435]), array([ 7.84946237, 10.24154589, 10.781893  , 11.50537634, 12.30496454,
+       12.13333333]), array([3.18012981, 2.04586959, 2.46166507, 3.3752207 , 4.25259267,
+       4.71174091, 4.16285002, 4.01618113, 3.37068365, 3.36659765,
+       2.74832602, 2.05453786, 2.39611413]), array([12.84488597, 14.47188999, 16.41573574, 14.83853578, 14.75264357,
+       14.08915206]), array([3.33333333, 3.33333333, 3.33333333, 3.33333333, 3.33333333,
+       3.33333333]), array([3.33333333, 3.33333333, 3.33333333, 3.33333333, 3.33333333,
+       3.33333333])]
+	weights_points: [array([2., 2., 2.]), array([2.]), array([2., 2., 2.]), array([2.]), array([2., 2., 2.]), array([2.]), array([2., 2., 2.]), array([2.]), array([2., 2., 2.]), array([2.]), array([2., 2., 2.]), array([2.]), array([2., 2., 2.]), array([2.]), array([2., 2., 2.]), array([2.]), array([2., 2., 2.]), array([2.]), array([2., 2., 2.]), array([2.]), array([2., 2., 2.]), array([2.]), array([2., 2., 2.]), array([2.]), array([2., 2., 2.]), array([2.]), array([2., 2., 2.]), array([2.]), array([2., 2., 2.]), array([2.]), array([2., 2., 2.]), array([2.]), array([2., 2., 2.]), array([2.]), array([2., 2., 2.]), array([2.]), array([2., 2., 2.]), array([2.]), array([2., 2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([3.64429808, 1.88503793, 2.08549102, 2.02347836, 2.69391224,
+       2.9927597 , 2.86350769, 2.69391224, 2.36420147]), array([1.34592304, 2.3911292 , 4.50487731, 2.70050705, 3.16009877,
+       4.50487731, 3.01556101, 5.97904475]), array([0.27287623, 1.64416594, 2.03898882, 2.75293909, 3.3523729 ,
+       3.82747354, 4.68713743, 4.59070149, 4.68713743]), array([1.30456777, 1.62268193, 5.43410108, 4.40748872, 2.83340402,
+       4.87078623, 2.83303123, 2.03281924]), array([1.01923077, 1.82407407, 2.12195122, 2.75961538, 3.29850746,
+       3.15384615, 4.2       , 3.92307692, 3.66666667]), array([0.91428571, 2.54716981, 3.95081967, 3.93023256, 5.24096386,
+       5.91764706, 5.69306931, 6.95876289, 7.29411765]), array([0.95918367, 1.34751773, 2.29411765, 2.73148148, 3.17333333,
+       3.31707317, 3.79166667, 4.15384615, 3.83333333]), array([0.96666667, 2.09090909, 3.32432432, 4.84507042, 6.12162162,
+       6.64556962, 6.75280899, 7.36458333, 8.08421053]), array([2.]), array([2.]), array([2., 2.]), array([2., 2., 2.]), array([2., 2.]), array([2., 2., 2.]), array([2., 2., 2.]), array([2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([2., 2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2., 2.]), array([2., 2.]), array([2., 2.]), array([2., 2., 2.]), array([2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([3.39955578, 1.89153482, 2.74611354, 3.77136884, 4.29280175,
+       4.51023266, 3.96872698, 2.99123537, 3.21941909, 4.04865689,
+       3.70371498, 3.87924211, 3.68677659, 3.39987076]), array([0.6681403 , 1.31472727, 2.14944335, 2.23493534, 2.6658083 ,
+       1.67747846, 1.35275724, 1.13034405, 0.68863313]), array([0.74861407, 0.99891244, 1.27475864, 1.63265601, 1.44997601,
+       0.9744588 , 0.72592172, 0.69831279, 0.44209245]), array([1.80460717, 1.35912453, 1.55625165, 2.76404487, 4.60276073,
+       6.08182711, 5.34623657, 7.31619027, 4.41584078, 5.34623657,
+       4.05432141, 3.23367092, 2.74873727]), array([4.87804878]), array([2., 2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([7.875]), array([2., 2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([5.64285714]), array([2., 2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([4.77777778]), array([0.40453449, 1.51427273, 2.41889195, 2.87702934, 4.263003  ,
+       3.56320463, 3.29544134, 3.63397775, 3.32120214, 3.67694336,
+       2.96828396]), array([1.50833333, 4.71774194, 5.89102564, 4.93852459, 4.96014493,
+       4.659375  ]), array([ 1.23932517,  4.62195386,  8.37796492, 10.26187748, 11.14695332,
+       15.28889848]), array([ 0.41438356,  0.84567038,  1.47286341,  2.67914676,  6.04301604,
+        6.39549547,  6.02043143, 11.51379472, 10.40454288,  6.97961368,
+        4.68408562,  2.58481039,  0.54197812]), array([2.1297819 , 1.29009332, 1.31846252, 1.9956021 , 2.96676514,
+       3.75411181, 4.55733214, 4.87544284, 4.44057713, 3.11161699,
+       3.4419968 , 2.78276561]), array([5.05050505]), array([1.83492652, 2.04272485, 2.04272485, 2.10153074, 1.4846229 ,
+       3.12174072, 4.16832914, 2.1635239 , 2.22896992, 2.10153074,
+       1.03792151, 1.02098537]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([0.95108512, 1.19660114, 1.15206955, 1.3440517 , 2.59409482,
+       3.08636939, 5.42211073, 2.02579974, 2.06594539, 2.02579974,
+       1.30061371, 1.30061371]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2.]), array([2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([2., 2., 2., 2., 2.]), array([2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([2., 2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([0.92454875, 1.61643661, 2.03499359, 2.41281022, 3.30801781,
+       3.11039884, 3.07228591, 3.30384792, 3.24521486, 3.53531887,
+       3.59077646, 3.86899563, 3.7590964 , 4.0260148 , 3.375     ,
+       2.05936675]), array([0.14368185, 1.20394435, 1.64631211, 1.87344933, 2.24074804,
+       2.64428353, 2.666819  , 2.8327515 , 2.98159137, 2.62317239,
+       2.2780919 , 2.28014449, 1.84606288, 2.38075826, 2.41434978,
+       2.84958529, 2.375     ]), array([1.04109589, 2.20987654, 2.50383632, 2.97222222, 3.96551724,
+       4.38862559, 4.67241379, 4.13684211, 1.95798319, 1.42857143,
+       0.88461538]), array([1.41836735, 1.98076923, 2.71111111, 2.79545455, 3.37142857,
+       3.58736059, 3.33766234, 3.9893617 , 2.78082192, 1.92727273,
+       1.23333333]), array([2.05882353, 2.69620253, 3.05952381, 3.3880597 , 4.16      ,
+       5.08823529, 4.9047619 , 3.64130435, 3.82727273, 2.23684211,
+       1.14084507]), array([1.01769912, 1.89333333, 2.39189189, 2.66666667, 4.45555556,
+       3.56565657, 3.43333333, 4.05714286, 5.2037037 , 3.09615385,
+       2.31481481]), array([10.41666667,  2.25827815,  3.63709677,  3.93162393,  3.54867257,
+        3.65957447,  3.45614035,  4.34375   ,  2.99126638,  2.73076923,
+        1.33333333]), array([2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([1.28238342, 1.472     , 2.52173913, 2.46078431, 3.71929825,
+       6.35714286, 7.0625    , 5.97777778, 4.21904762, 2.55844156,
+       1.89130435]), array([2., 2., 2., 2., 2., 2., 2., 2., 2.]), array([3.0625]), array([6.11111111]), array([0.13466334, 0.23561213, 2.45134543, 2.044866  , 2.26637818,
+       2.41340822, 5.11434888, 3.65719036, 0.74483833, 0.54800769,
+       0.32818099, 0.23756094, 0.12901177]), array([0.28043495, 0.47122425, 1.2341866 , 2.55902597, 3.08517417,
+       3.74832557, 2.96103445, 3.6034315 , 1.35501333, 1.00617486,
+       0.60023602, 0.44140733, 0.29173809]), array([2.63262411, 2.05401199, 2.19227575, 3.10322514, 3.49547234,
+       3.297333  , 3.41781874, 3.58360656, 2.90158076, 2.61579732,
+       2.49130496, 2.27501112, 2.07028843]), array([2.35483871, 3.07246377, 3.2345679 , 3.4516129 , 3.69148936,
+       3.64      ]), array([2.75611251, 1.77308698, 2.13344306, 2.92519128, 3.68558031,
+       4.08350879, 3.60780335, 3.48069031, 2.92125916, 2.91771796,
+       2.38188255, 1.78059948, 2.07663225]), array([3.85346579, 4.341567  , 4.92472072, 4.45156073, 4.42579307,
+       4.22674562]), array([2., 2., 2., 2., 2., 2.]), array([2., 2., 2., 2., 2., 2.])]
+	weights_curves: [0.3333333333333333, 1.0, 0.3333333333333333, 1.0, 0.3333333333333333, 1.0, 0.3333333333333333, 1.0, 0.3333333333333333, 1.0, 0.3333333333333333, 1.0, 0.3333333333333333, 1.0, 0.3333333333333333, 1.0, 0.3333333333333333, 1.0, 0.3333333333333333, 1.0, 0.3333333333333333, 1.0, 0.3333333333333333, 1.0, 0.3333333333333333, 1.0, 0.3333333333333333, 1.0, 0.3333333333333333, 1.0, 0.3333333333333333, 1.0, 0.3333333333333333, 1.0, 0.3333333333333333, 1.0, 0.3333333333333333, 1.0, 0.1, 0.1111111111111111, 0.8888888888888888, 1.0, 0.8888888888888888, 1.0, 2.2222222222222223, 2.2222222222222223, 2.2222222222222223, 2.2222222222222223, 1.0, 1.0, 0.5, 0.3333333333333333, 0.5, 0.3333333333333333, 0.3333333333333333, 0.07692307692307693, 0.1, 0.058823529411764705, 1.0, 1.0, 1.0, 1.0, 0.5, 0.5, 0.5, 0.3333333333333333, 0.1111111111111111, 0.07142857142857142, 0.07692307692307693, 0.07692307692307693, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 2.142857142857143, 1.1111111111111112, 1.1111111111111112, 0.8461538461538461, 11.0, 1.2, 12.0, 1.2, 12.0, 1.2, 12.0, 2.4545454545454546, 0.6666666666666666, 1.0, 0.46153846153846156, 1.0833333333333333, 13.0, 0.5, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.5, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.6, 1.6, 0.2, 0.1111111111111111, 0.1, 1.5, 1.411764705882353, 1.0909090909090908, 1.0909090909090908, 1.0909090909090908, 1.0909090909090908, 1.0909090909090908, 1.3333333333333333, 1.3333333333333333, 1.3333333333333333, 1.3333333333333333, 1.3333333333333333, 1.3333333333333333, 1.3333333333333333, 1.0909090909090908, 1.3333333333333333, 9.0, 9.0, 1.6923076923076923, 1.6923076923076923, 1.1538461538461537, 3.3333333333333335, 1.1538461538461537, 3.3333333333333335, 1.6666666666666667, 1.6666666666666667]
+--------------------------------------------------------------------------------
+Parameter sets: ['PK_20261125_173251__e3e47_0']
+--------------------------------------------------------------------------------
+   parameter          unit  PK_20261125_173251__e3e47_0
+ftissue_hctz         l/min                     0.029617
+MU__kps_hctz         1/min                     0.021790
+     Kp_hctz dimensionless                     1.374777
+KI__HCTZUP_k         1/min                     0.362307
+ Ka_dis_hctz          1/hr                     1.522576
+     ka_hctz          1/hr                     0.304821
+
+PK_20261125_173251__e3e47_0: cost = 56.5868
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Metrics: PK_20261125_173251__e3e47_0
+--------------------------------------------------------------------------------
+              parameter_set       kind   n  k      cost      MSE     RMSE    NRMSE   RMSE_w       R2  within_2fold          AIC          BIC     GMFE      AFE  within_1.25fold  within_1.5fold  within_1sd  within_2sd
+PK_20261125_173251__e3e47_0   training 522  6 56.586795 0.000128 0.011329 0.371523 0.465626 0.969535      92.23301 -4665.523279 -4639.977273 1.297072 0.981718        62.524272       83.300971   84.046693   99.221790
+PK_20261125_173251__e3e47_0 validation 255  6       NaN 0.000776 0.027850 0.693198 0.634080 0.543401      85.31746 -1814.266561 -1793.018980 1.400676 1.087341        55.952381       78.571429   98.780488   98.780488
+
+      experiment                                                                mapping       kind  n          MSE     RMSE    NRMSE   RMSE_w         R2  within_2fold     GMFE      AFE  within_1.25fold  within_1.5fold  within_1sd  within_2sd
+    Anderson1961                                                     fm_amount_HCTZpo_5   training  3 2.178687e-04 0.014760 0.176354 0.143993   0.870495    100.000000 1.248187 1.192791        66.666667       66.666667         NaN         NaN
+    Anderson1961                                                       fm_cmax_HCTZpo_5   training  1 3.440969e-05 0.005866 0.873151 1.234822        NaN      0.000000 7.883369 0.126849         0.000000        0.000000         NaN         NaN
+    Anderson1961                                                     fm_amount_HCTZiv_2   training  3 1.438594e-04 0.011994 0.063629 0.051953   0.717683    100.000000 1.061727 0.941862       100.000000      100.000000         NaN         NaN
+    Anderson1961                                                       fm_cmax_HCTZiv_2   training  1 6.131080e-06 0.002476 0.614280 0.868723        NaN      0.000000 2.592551 0.385720         0.000000        0.000000         NaN         NaN
+    Anderson1961                                                     fm_amount_HCTZpo_6 validation  3 1.303373e-05 0.003610 0.042763 0.034915   0.986613    100.000000 1.052186 1.029039       100.000000      100.000000         NaN         NaN
+    Anderson1961                                                       fm_cmax_HCTZpo_6 validation  1 5.254775e-07 0.000725 0.431604 0.610381        NaN    100.000000 1.759338 0.568396         0.000000        0.000000         NaN         NaN
+    Anderson1961                                                     fm_amount_HCTZpo_7 validation  3 3.043170e-03 0.055165 1.783450 1.456181  -7.284250      0.000000 3.442524 3.442524         0.000000        0.000000         NaN         NaN
+    Anderson1961                                                       fm_cmax_HCTZpo_7 validation  1 2.253622e-06 0.001501 0.638442 0.902893        NaN      0.000000 2.765807 0.361558         0.000000        0.000000         NaN         NaN
+    Anderson1961                                                     fm_amount_HCTZpo_8 validation  3 1.528601e-03 0.039097 0.813935 0.664575   0.030306     33.333333 3.113404 3.113404        33.333333       33.333333         NaN         NaN
+    Anderson1961                                                       fm_cmax_HCTZpo_8 validation  1 7.999145e-08 0.000283 0.420989 0.595368        NaN    100.000000 1.420989 1.420989         0.000000      100.000000         NaN         NaN
+    Anderson1961                                                     fm_amount_HCTZpo_1 validation  3 1.897616e-04 0.013775 0.134237 0.109604   0.834605    100.000000 1.127735 0.886733       100.000000      100.000000         NaN         NaN
+    Anderson1961                                                       fm_cmax_HCTZpo_1 validation  1 2.507554e-07 0.000501 0.298149 0.421647        NaN    100.000000 1.424805 0.701851         0.000000      100.000000         NaN         NaN
+    Anderson1961                                                     fm_amount_HCTZpo_3 validation  3 4.616455e-04 0.021486 0.194222 0.158581   0.000540    100.000000 1.264736 0.790679        33.333333      100.000000         NaN         NaN
+    Anderson1961                                                       fm_cmax_HCTZpo_3 validation  1 2.418965e-08 0.000156 0.154338 0.218267        NaN    100.000000 1.182505 0.845662       100.000000      100.000000         NaN         NaN
+    Anderson1961                                                     fm_amount_HCTZpo_4 validation  3 1.619000e-03 0.040237 0.635464 0.518854   0.485962     33.333333 2.709554 2.507740        33.333333       33.333333         NaN         NaN
+    Anderson1961                                                       fm_cmax_HCTZpo_4 validation  1 6.687341e-07 0.000818 0.608619 0.860717        NaN      0.000000 2.555056 0.391381         0.000000        0.000000         NaN         NaN
+    Anderson1961                                                    fm_amount_HCTZpo_12 validation  3 6.186704e-04 0.024873 0.449679 0.367162   0.490857     66.666667 1.852810 1.852810        33.333333       66.666667         NaN         NaN
+    Anderson1961                                                      fm_cmax_HCTZpo_12 validation  1 4.717341e-08 0.000217 0.161647 0.228603        NaN    100.000000 1.192815 0.838353       100.000000      100.000000         NaN         NaN
+    Anderson1961                                                     fm_amount_HCTZpo_9 validation  3 1.557583e-03 0.039466 3.873328 3.162559 -29.005344      0.000000 4.851208 4.851208         0.000000        0.000000         NaN         NaN
+    Anderson1961                                                       fm_cmax_HCTZpo_9 validation  1 5.766853e-06 0.002401 0.549927 0.777714        NaN      0.000000 2.221861 0.450073         0.000000        0.000000         NaN         NaN
+    Anderson1961                                                    fm_amount_HCTZiv_8B validation  3 4.085253e-03 0.063916 0.609865 0.497953  -4.204083    100.000000 1.644006 1.644006         0.000000       33.333333         NaN         NaN
+    Anderson1961                                                      fm_cmax_HCTZiv_8B validation  1 4.166456e-06 0.002041 0.506385 0.716137        NaN      0.000000 2.025871 0.493615         0.000000        0.000000         NaN         NaN
+    Anderson1961                                                    fm_amount_HCTZiv_8C validation  3 4.019640e-04 0.020049 0.121891 0.099524   0.797746    100.000000 1.128056 1.076135        66.666667      100.000000         NaN         NaN
+    Anderson1961                                                      fm_cmax_HCTZiv_8C validation  1 4.435339e-06 0.002106 0.522470 0.738884        NaN      0.000000 2.094107 0.477530         0.000000        0.000000         NaN         NaN
+    Anderson1961                                                    fm_amount_HCTZiv_12 validation  3 6.089450e-03 0.078035 0.957321 0.781650  -4.011389     33.333333 2.094256 2.094256         0.000000        0.000000         NaN         NaN
+    Anderson1961                                                      fm_cmax_HCTZiv_12 validation  1 6.910012e-06 0.002629 0.521707 0.737806        NaN      0.000000 2.090770 0.478293         0.000000        0.000000         NaN         NaN
+    Anderson1961                                                   fm_amount_HCTZiv_13A validation  3 1.680538e-02 0.129636 2.619401 2.138732 -11.461304      0.000000 4.776596 4.776596         0.000000        0.000000         NaN         NaN
+    Anderson1961                                                     fm_cmax_HCTZiv_13A validation  1 1.155245e-05 0.003399 0.674566 0.953981        NaN      0.000000 3.072822 0.325434         0.000000        0.000000         NaN         NaN
+    Anderson1961                                                   fm_amount_HCTZiv_13B validation  3 1.176310e-02 0.108458 1.468188 1.198770  -3.660989     33.333333 2.994567 2.994567         0.000000       33.333333         NaN         NaN
+    Anderson1961                                                     fm_cmax_HCTZiv_13B validation  1 1.891482e-05 0.004349 0.681438 0.963699        NaN      0.000000 3.139106 0.318562         0.000000        0.000000         NaN         NaN
+    Anderson1961                                                    fm_amount_HCTZiv_14 validation  3 9.719991e-03 0.098590 1.612651 1.316724 -12.714602      0.000000 2.786605 2.786605         0.000000        0.000000         NaN         NaN
+    Anderson1961                                                      fm_cmax_HCTZiv_14 validation  1 1.435974e-05 0.003789 0.805794 1.139565        NaN      0.000000 5.149175 0.194206         0.000000        0.000000         NaN         NaN
+    Anderson1961                                                    fm_amount_HCTZiv_15 validation  3 1.958848e-03 0.044259 0.380073 0.310328  -4.079755    100.000000 1.358822 1.358822         0.000000      100.000000         NaN         NaN
+    Anderson1961                                                      fm_cmax_HCTZiv_15 validation  1 2.032508e-06 0.001426 0.424419 0.600219        NaN    100.000000 1.737375 0.575581         0.000000        0.000000         NaN         NaN
+    Anderson1961                                                    fm_amount_HCTZiv_10 validation  3 1.595312e-03 0.039941 0.278576 0.227456   0.159668    100.000000 1.297638 1.297638        66.666667       66.666667         NaN         NaN
+    Anderson1961                                                      fm_cmax_HCTZiv_10 validation  1 1.758116e-06 0.001326 0.394732 0.558236        NaN    100.000000 1.652161 0.605268         0.000000        0.000000         NaN         NaN
+    Anderson1961                                                    fm_amount_HCTZiv_11 validation  3 2.463679e-03 0.049635 1.586026 1.294985  -7.677463      0.000000 2.633445 2.633445         0.000000        0.000000         NaN         NaN
+    Anderson1961                                                      fm_cmax_HCTZiv_11 validation  1 2.247517e-06 0.001499 0.318788 0.450835        NaN    100.000000 1.467972 0.681212         0.000000      100.000000         NaN         NaN
+     Azumaya1990                                                              fm_hctz25   training 10 6.124092e-09 0.000078 0.336671 0.150564   0.852332     77.777778 1.390546 0.933063        44.444444       66.666667         NaN         NaN
+     Azumaya1990                                                            fm_hctz12p5 validation  9 3.158399e-09 0.000056 0.436962 0.205986   0.694537     88.888889 1.560175 0.886798        11.111111       44.444444         NaN         NaN
+   Barbhaiya1982                                                      fm_hctz50_fast250   training  9 1.247477e-08 0.000112 0.262723 0.377011   0.851864     88.888889 1.346493 1.079433        55.555556       77.777778   77.777778   88.888889
+   Barbhaiya1982                                            fm_excretion_hctz50_fast250   training  8 2.139558e-05 0.004626 0.301749 0.542959   0.715365    100.000000 1.235383 0.911017        71.428571       71.428571   62.500000   87.500000
+   Barbhaiya1982                                                       fm_hctz50_fast20   training  9 1.446682e-08 0.000120 0.287142 0.376446   0.813275     88.888889 1.337471 1.090237        55.555556       77.777778   75.000000  100.000000
+   Barbhaiya1982                                             fm_excretion_hctz50_fast20   training  8 1.046652e-05 0.003235 0.209968 0.443038   0.837588    100.000000 1.180955 0.867636        71.428571      100.000000   62.500000  100.000000
+  Barbhaiya1982a                                                          fm_hctz50_msd   training  9 2.150611e-09 0.000046 0.095652 0.235038   0.978212    100.000000 1.140298 0.922216        66.666667      100.000000   88.888889  100.000000
+  Barbhaiya1982a                                                          fm_amount_msd   training  9 1.731846e-04 0.013160 0.191732 0.692681   0.882566    100.000000 1.237059 0.808369        55.555556      100.000000   77.777778  100.000000
+  Barbhaiya1982a                                                      fm_hctz50_stanlab   training  9 5.199858e-09 0.000072 0.143433 0.359397   0.951279    100.000000 1.207135 0.894727        66.666667      100.000000   77.777778  100.000000
+  Barbhaiya1982a                                                      fm_amount_stanlab   training  9 2.615819e-04 0.016173 0.227413 0.876191   0.838478    100.000000 1.260272 0.793480        44.444444      100.000000   33.333333  100.000000
+    Beermann1976                                                    fm_hctz_po5_3_feces   training  1 3.765872e-06 0.001941 0.683683 0.966874        NaN    100.000000 1.683683 1.683683         0.000000        0.000000         NaN         NaN
+    Beermann1976                                                    fm_hctz_po5_4_feces   training  1 8.204411e-06 0.002864 1.495987 2.115644        NaN      0.000000 2.495987 2.495987         0.000000        0.000000         NaN         NaN
+    Beermann1976                                                    fm_hctz_iv1_5_urine   training  2 1.723119e-07 0.000415 0.150520 0.150520  -1.386123    100.000000 1.150494 1.150494       100.000000      100.000000         NaN         NaN
+    Beermann1976                                                   fm_hctz_iv35_4_urine   training  3 1.630299e-04 0.012768 0.125747 0.102672  -0.192165    100.000000 1.118763 1.118763       100.000000      100.000000         NaN         NaN
+    Beermann1976                                                 fm_hctz_po50_III_urine   training  2 1.294537e-03 0.035980 0.552121 0.552121  -0.147287     50.000000 1.699118 1.699118        50.000000       50.000000         NaN         NaN
+    Beermann1976                                                    fm_hctz_po5_3_urine   training  3 6.534181e-07 0.000808 0.079639 0.065025   0.645682    100.000000 1.079756 1.079756       100.000000      100.000000         NaN         NaN
+    Beermann1976                                                    fm_hctz_po5_4_urine   training  3 2.907360e-06 0.001705 0.135062 0.110278   0.079784    100.000000 1.150669 0.869060       100.000000      100.000000         NaN         NaN
+    Beermann1976                                                           fm_hctz5po_4   training 13 2.031037e-10 0.000014 0.201723 0.079122   0.783696    100.000000 1.272011 0.786157        53.846154       84.615385         NaN         NaN
+    Beermann1976                                                 fm_excretion_hctz5po_4   training 10 6.571417e-12 0.000003 0.184517 0.082519   0.896575    100.000000 1.146729 1.031501        90.000000       90.000000         NaN         NaN
+    Beermann1976                                                          fm_hctz75po_6   training 17 3.323116e-08 0.000182 0.320617 0.109971   0.815054    100.000000 1.259416 0.916834        41.176471      100.000000         NaN         NaN
+    Beermann1976                                                    fm_hctz_iv1_5_feces validation  1 2.086312e-08 0.000144 1.000000 1.414214        NaN           NaN      NaN      NaN              NaN             NaN         NaN         NaN
+    Beermann1976                                                   fm_hctz_iv35_4_feces validation  1 1.382224e-06 0.001176 1.000000 1.414214        NaN           NaN      NaN      NaN              NaN             NaN         NaN         NaN
+    Beermann1976                                                    fm_hctz_po5_1_feces validation  1 4.364136e-07 0.000661 0.160543 0.227042        NaN    100.000000 1.160543 1.160543       100.000000      100.000000         NaN         NaN
+    Beermann1976                                                    fm_hctz_po5_2_feces validation  1 1.829920e-06 0.001353 0.394816 0.558354        NaN    100.000000 1.394816 1.394816         0.000000      100.000000         NaN         NaN
+    Beermann1976                                                   fm_hctz_po50_I_urine validation  2 1.332363e-04 0.011543 0.106717 0.106717   0.498008    100.000000 1.121529 0.891640       100.000000      100.000000         NaN         NaN
+    Beermann1976                                                  fm_hctz_po50_II_urine validation  2 1.433221e-03 0.037858 0.748857 0.748857  -3.198996     50.000000 1.810280 1.810280         0.000000        0.000000         NaN         NaN
+    Beermann1976                                                    fm_hctz_po5_1_urine validation  2 1.519351e-07 0.000390 0.037462 0.037462   0.957443    100.000000 1.039512 1.008610       100.000000      100.000000         NaN         NaN
+    Beermann1976                                                    fm_hctz_po5_2_urine validation  3 5.443873e-06 0.002333 0.270622 0.220962  -1.621537    100.000000 1.278520 1.278520        66.666667      100.000000         NaN         NaN
+   Beermann1977a                                                    fm_Fig1_2_hctz25_HD   training  9 3.406133e-08 0.000185 1.447410 0.682315  -1.670465     33.333333 3.432157 3.432157        11.111111       22.222222         NaN         NaN
+   Beermann1977a                                                   fm_Fig1_2_hctz25_MLL   training 14 3.386844e-08 0.000184 0.513967 0.194261   0.397489     57.142857 1.914806 0.588275         7.142857       14.285714         NaN         NaN
+   Beermann1977a                                          fm_Fig1_2_excretion_hctz25_HD   training 13 3.838575e-06 0.001959 0.380147 0.149106   0.657169    100.000000 1.383434 0.827260        33.333333       58.333333         NaN         NaN
+   Beermann1977a                                         fm_Fig1_2_excretion_hctz25_MLL   training 13 2.799585e-06 0.001673 0.376140 0.147534   0.216219     83.333333 1.419975 0.849139        50.000000       66.666667         NaN         NaN
+   Beermann1977a                                             fm_Tab4_amount_HCTZ12p5_IJ   training  1 8.531222e-06 0.002921 0.097700 0.138169        NaN    100.000000 1.108279 0.902300       100.000000      100.000000         NaN         NaN
+   Beermann1977a                                             fm_Tab4_amount_HCTZ12p5_YO   training  1 1.519369e-04 0.012326 0.313635 0.443547        NaN    100.000000 1.456951 0.686365         0.000000      100.000000         NaN         NaN
+   Beermann1977a                                            fm_Tab4_amount_HCTZ12p5_MLL   training  1 1.540782e-06 0.001241 0.043992 0.062214        NaN    100.000000 1.046016 0.956008       100.000000      100.000000         NaN         NaN
+   Beermann1977a                                            fm_Tab4_amount_HCTZ12p5_ACL   training  1 4.651956e-05 0.006821 0.338412 0.478586        NaN    100.000000 1.338412 1.338412         0.000000      100.000000         NaN         NaN
+   Beermann1977a                                            fm_Tab4_amount_HCTZ12p5_KCL   training  1 1.441985e-05 0.003797 0.163836 0.231699        NaN    100.000000 1.163836 1.163836       100.000000      100.000000         NaN         NaN
+   Beermann1977a                                             fm_Tab4_amount_HCTZ12p5_LE   training  1 8.531222e-06 0.002921 0.097700 0.138169        NaN    100.000000 1.108279 0.902300       100.000000      100.000000         NaN         NaN
+   Beermann1977a                                               fm_Tab4_amount_HCTZ25_IJ   training  1 1.596009e-04 0.012633 0.305768 0.432421        NaN    100.000000 1.305768 1.305768         0.000000      100.000000         NaN         NaN
+   Beermann1977a                                               fm_Tab4_amount_HCTZ25_YO   training  1 1.682010e-04 0.012969 0.316471 0.447557        NaN    100.000000 1.316471 1.316471         0.000000      100.000000         NaN         NaN
+   Beermann1977a                                              fm_Tab4_amount_HCTZ25_ACL   training  1 9.950128e-06 0.003154 0.055239 0.078119        NaN    100.000000 1.058469 0.944761       100.000000      100.000000         NaN         NaN
+   Beermann1977a                                              fm_Tab4_amount_HCTZ25_KCL   training  1 6.758008e-04 0.025996 0.325171 0.459861        NaN    100.000000 1.481856 0.674829         0.000000      100.000000         NaN         NaN
+   Beermann1977a                                               fm_Tab4_amount_HCTZ25_AH   training  1 3.588027e-04 0.018942 0.259864 0.367504        NaN    100.000000 1.351104 0.740136         0.000000      100.000000         NaN         NaN
+   Beermann1977a                                               fm_Tab4_amount_HCTZ25_LE   training  1 9.094762e-05 0.009537 0.150215 0.212436        NaN    100.000000 1.176768 0.849785       100.000000      100.000000         NaN         NaN
+   Beermann1977a                                               fm_Tab4_amount_HCTZ50_IJ   training  1 2.968111e-05 0.005448 0.053176 0.075203        NaN    100.000000 1.053176 1.053176       100.000000      100.000000         NaN         NaN
+   Beermann1977a                                               fm_Tab4_amount_HCTZ50_YO   training  1 4.300170e-03 0.065576 1.549356 2.191120        NaN      0.000000 2.549356 2.549356         0.000000        0.000000         NaN         NaN
+   Beermann1977a                                              fm_Tab4_amount_HCTZ50_MLL   training  1 1.069087e-04 0.010340 0.087447 0.123668        NaN    100.000000 1.095826 0.912553       100.000000      100.000000         NaN         NaN
+   Beermann1977a                                              fm_Tab4_amount_HCTZ50_ACL   training  1 2.613386e-05 0.005112 0.049735 0.070335        NaN    100.000000 1.049735 1.049735       100.000000      100.000000         NaN         NaN
+   Beermann1977a                                               fm_Tab4_amount_HCTZ50_HD   training  1 3.510896e-04 0.018737 0.147961 0.209248        NaN    100.000000 1.173655 0.852039       100.000000      100.000000         NaN         NaN
+   Beermann1977a                                              fm_Tab4_amount_HCTZ50_KCL   training  1 2.262735e-04 0.015042 0.122353 0.173033        NaN    100.000000 1.139410 0.877647       100.000000      100.000000         NaN         NaN
+   Beermann1977a                                               fm_Tab4_amount_HCTZ50_AH   training  1 2.796230e-04 0.016722 0.134181 0.189761        NaN    100.000000 1.154976 0.865819       100.000000      100.000000         NaN         NaN
+   Beermann1977a                                               fm_Tab4_amount_HCTZ50_LE   training  1 5.032116e-04 0.022432 0.172116 0.243409        NaN    100.000000 1.207899 0.827884       100.000000      100.000000         NaN         NaN
+   Beermann1977a                                               fm_Tab4_amount_HCTZ75_IJ   training  1 1.147114e-03 0.033869 0.264641 0.374259        NaN    100.000000 1.264641 1.264641         0.000000      100.000000         NaN         NaN
+   Beermann1977a                                               fm_Tab4_amount_HCTZ75_YO   training  1 2.474329e-04 0.015730 0.107651 0.152242        NaN    100.000000 1.107651 1.107651       100.000000      100.000000         NaN         NaN
+   Beermann1977a                                              fm_Tab4_amount_HCTZ75_MLL   training  1 1.789880e-04 0.013379 0.090109 0.127433        NaN    100.000000 1.090109 1.090109       100.000000      100.000000         NaN         NaN
+   Beermann1977a                                              fm_Tab4_amount_HCTZ75_ACL   training  1 6.955577e-05 0.008340 0.054329 0.076832        NaN    100.000000 1.054329 1.054329       100.000000      100.000000         NaN         NaN
+   Beermann1977a                                               fm_Tab4_amount_HCTZ75_HD   training  1 2.510771e-04 0.015845 0.089172 0.126108        NaN    100.000000 1.097902 0.910828       100.000000      100.000000         NaN         NaN
+   Beermann1977a                                              fm_Tab4_amount_HCTZ75_KCL   training  1 6.546824e-04 0.025587 0.136509 0.193052        NaN    100.000000 1.158089 0.863491       100.000000      100.000000         NaN         NaN
+   Beermann1977a                                               fm_Tab4_amount_HCTZ75_AH   training  1 1.408276e-05 0.003753 0.022661 0.032047        NaN    100.000000 1.023186 0.977339       100.000000      100.000000         NaN         NaN
+   Beermann1977a                                               fm_Tab4_amount_HCTZ75_LE   training  1 2.031256e-03 0.045069 0.217811 0.308032        NaN    100.000000 1.278464 0.782189         0.000000      100.000000         NaN         NaN
+    Devineni2014                                     fm_Fig3_hydrochlorothiazide_HCTZ25   training 14 2.161726e-09 0.000046 0.199712 0.516876   0.896458    100.000000 1.149777 0.958849        85.714286       92.857143  100.000000  100.000000
+  Giudicelli1987                                                   fm_Fig3_hctz25_acute   training  9 5.627638e-09 0.000075 0.320352 0.433986   0.643795     77.777778 1.543319 0.872480        22.222222       44.444444  100.000000  100.000000
+  Giudicelli1987                                                 fm_Fig3_hctz25_chronic   training  9 1.398203e-08 0.000118 0.332429 0.340121   0.396233     66.666667 1.649834 0.628733        33.333333       55.555556  100.000000  100.000000
+       Heise2015                                                         fm_Fig3_hctz25   training 13 7.761694e-09 0.000088 0.306193 0.534661   0.852178    100.000000 1.151387 0.982628        84.615385       92.307692   92.307692  100.000000
+       Heise2015                                                  fm_Tab3_hctz25_aurine   training  1 1.828089e-05 0.004276 0.070714 0.517994        NaN    100.000000 1.076095 0.929286       100.000000      100.000000  100.000000  100.000000
+       Howes1991                                     fm_Fig1_HCTZ25_hydrochlorothiazide   training 10 1.280564e-09 0.000036 0.130649 0.202400   0.954762    100.000000 1.112633 0.898769       100.000000      100.000000         NaN         NaN
+       Howes1991                   fm_Tab2_HCTZ25_cumulative_amount_hydrochlorothiazide   training  1 5.327244e-05 0.007299 0.114966 1.117594        NaN    100.000000 1.129900 0.885034       100.000000      100.000000  100.000000  100.000000
+       Howes1991                         fm_Fig1_HCTZ25_ENA10_multi_hydrochlorothiazide validation 10 1.622211e-09 0.000040 0.149105 0.230992   0.946831    100.000000 1.122700 0.959346        90.000000      100.000000         NaN         NaN
+       Howes1991             fm_Tab2_ENA10_HCTZ25_cumulative_amount_hydrochlorothiazide validation  1 9.699304e-06 0.003114 0.058680 0.482872        NaN    100.000000 1.058680 1.058680       100.000000      100.000000  100.000000  100.000000
+       Howes1991                   fm_Fig1_HCTZ25_combi_ENA10_combi_hydrochlorothiazide validation 10 2.352019e-09 0.000048 0.176890 0.274037   0.914446    100.000000 1.146854 0.912836        80.000000       90.000000         NaN         NaN
+       Howes1991 fm_Tab2_ENA10_combi_HCTZ25_combi_cumulative_amount_hydrochlorothiazide validation  1 2.522857e-06 0.001588 0.027491 0.208161        NaN    100.000000 1.028269 0.972509       100.000000      100.000000  100.000000  100.000000
+       Hsiao2015                                                         fm_Fig1_hctz25   training 11 7.053787e-09 0.000084 0.264649 0.699942   0.830656    100.000000 1.263764 0.804971        54.545455       81.818182   90.909091  100.000000
+ Hunninghake1986                                       fm_Fig1_amount_cumulative_hctz75   training  6 2.006367e-04 0.014165 0.180846 0.314923   0.856786    100.000000 1.251959 1.251959        66.666667       83.333333   50.000000  100.000000
+ Hunninghake1986                                   fm_Fig2_amount_cumulative_hctz75_def   training  6 2.915673e-05 0.005400 0.061915 0.124646   0.982142    100.000000 1.119247 1.119247        83.333333       83.333333  100.000000  100.000000
+ Hunninghake1986                                                         fm_Fig3_hctz75   training 13 5.207046e-08 0.000228 0.400916 0.406938   0.723633     76.923077 1.561821 1.476067        53.846154       69.230769   58.333333  100.000000
+        Jeon2012                                                         fm_Fig3_hctz25   training 12 7.604343e-09 0.000087 0.254873 0.482997   0.824174    100.000000 1.246312 0.802367        66.666667      100.000000   91.666667  100.000000
+        Jeon2012   fm_Tab2_cumulative_amount_hydrochlorothiazide_urine_HCTZ25_HCTZ_mono   training  1 1.415792e-04 0.011899 0.266334 2.158072        NaN    100.000000 1.266334 1.266334         0.000000      100.000000    0.000000  100.000000
+       Jordo1979                                                        fm_Fig2_25_hctz   training 12 4.459896e-09 0.000067 0.259867 0.283148   0.843000     83.333333 1.347785 1.047103        50.000000       75.000000   75.000000  100.000000
+       Jordo1979                                         fm_Tab2_1_25_amount_cumulative   training  1 4.540967e-04 0.021310 0.270527 0.382583        NaN    100.000000 1.370852 0.729473         0.000000      100.000000         NaN         NaN
+       Jordo1979                                         fm_Tab2_2_25_amount_cumulative   training  1 3.183273e-06 0.001784 0.032045 0.045319        NaN    100.000000 1.032045 1.032045       100.000000      100.000000         NaN         NaN
+       Jordo1979                                         fm_Tab2_3_25_amount_cumulative   training  1 5.440555e-04 0.023325 0.288726 0.408320        NaN    100.000000 1.405927 0.711274         0.000000      100.000000         NaN         NaN
+       Jordo1979                                         fm_Tab2_4_25_amount_cumulative   training  1 3.087709e-04 0.017572 0.440518 0.622986        NaN    100.000000 1.440518 1.440518         0.000000      100.000000         NaN         NaN
+       Jordo1979                                         fm_Tab2_5_25_amount_cumulative   training  1 4.398934e-04 0.020974 0.267403 0.378164        NaN    100.000000 1.365006 0.732597         0.000000      100.000000         NaN         NaN
+       Jordo1979                                         fm_Tab2_6_25_amount_cumulative   training  1 5.940933e-04 0.024374 0.736665 1.041801        NaN    100.000000 1.736665 1.736665         0.000000        0.000000         NaN         NaN
+       Jordo1979                                                      fm_Fig1_12p5_hctz validation 12 1.229339e-09 0.000035 0.310779 0.353077   0.747598    100.000000 1.269581 1.269581        41.666667      100.000000   91.666667   91.666667
+       Jordo1979                                       fm_Tab2_1_12p5_amount_cumulative validation  1 5.080456e-05 0.007128 0.198775 0.281111        NaN    100.000000 1.248089 0.801225       100.000000      100.000000         NaN         NaN
+       Jordo1979                                       fm_Tab2_2_12p5_amount_cumulative validation  1 4.872641e-05 0.006980 0.320938 0.453875        NaN    100.000000 1.320938 1.320938         0.000000      100.000000         NaN         NaN
+       Jordo1979                                       fm_Tab2_3_12p5_amount_cumulative validation  1 1.139647e-04 0.010675 0.591270 0.836182        NaN    100.000000 1.591270 1.591270         0.000000        0.000000         NaN         NaN
+       Jordo1979                                       fm_Tab2_4_12p5_amount_cumulative validation  1 6.613280e-06 0.002572 0.098308 0.139029        NaN    100.000000 1.098308 1.098308       100.000000      100.000000         NaN         NaN
+       Jordo1979                                       fm_Tab2_5_12p5_amount_cumulative validation  1 5.094305e-06 0.002257 0.072837 0.103008        NaN    100.000000 1.078560 0.927163       100.000000      100.000000         NaN         NaN
+       Jordo1979                                       fm_Tab2_6_12p5_amount_cumulative validation  1 1.268612e-04 0.011263 0.644822 0.911916        NaN    100.000000 1.644822 1.644822         0.000000        0.000000         NaN         NaN
+    Koytchev2004                                                     fm_Fig2_test_hydro validation 15 1.765046e-10 0.000013 0.130634 0.233684   0.967806    100.000000 1.118637 1.071321        93.333333      100.000000         NaN         NaN
+    Koytchev2004                                                fm_Fig2_reference_hydro validation 15 1.507776e-10 0.000012 0.111354 0.199195   0.976514    100.000000 1.097823 0.976502        93.333333      100.000000         NaN         NaN
+    Niemeyer1983                                                       fm_Fig1_hctz50_C   training  5 7.592826e-08 0.000276 1.268832 0.802480  -0.603049     20.000000 2.541656 2.541656         0.000000        0.000000         NaN         NaN
+    Niemeyer1983                                                       fm_Fig1_hctz50_W   training  9 1.007787e-06 0.001004 0.495110 0.233397  -0.149049     77.777778 1.543849 0.652946        22.222222       55.555556         NaN         NaN
+    Niemeyer1983                                                       fm_Fig1_hctz50_S validation 10 1.013441e-07 0.000318 0.382646 0.171124   0.552593     80.000000 1.456716 1.176689        30.000000       70.000000         NaN         NaN
+      Niopas2004                                      fm_Fig2_hydrochlorothiazide_ENA20 validation 16 5.443330e-10 0.000023 0.164805 0.343391   0.919680    100.000000 1.202233 0.831785        81.250000      100.000000  100.000000  100.000000
+      Niopas2004                                      fm_Fig2_hydrochlorothiazide_REF20 validation 17 4.757483e-10 0.000022 0.165752 0.304904   0.927361    100.000000 1.217023 0.821677        62.500000       93.750000  100.000000  100.000000
+       Patel1984                                                              fm_25_tab   training 11 2.129923e-09 0.000046 0.237143 0.402936   0.875544    100.000000 1.157052 1.102133        63.636364      100.000000  100.000000  100.000000
+       Patel1984                                                              fm_25_sus   training 11 4.936790e-10 0.000022 0.099481 0.162003   0.977712    100.000000 1.142362 0.936183        72.727273       90.909091  100.000000  100.000000
+       Patel1984                                                              fm_50_sus   training 11 6.851152e-09 0.000083 0.190855 0.364527   0.917573    100.000000 1.166206 1.015867        90.909091       90.909091  100.000000  100.000000
+       Patel1984                                                             fm_100_tab   training 11 6.897411e-08 0.000263 0.365660 0.633358   0.676771    100.000000 1.215424 1.203212        63.636364       90.909091   81.818182  100.000000
+       Patel1984                                                             fm_100_sus   training 11 2.206713e-08 0.000149 0.189511 0.379039   0.926027    100.000000 1.174486 1.174486        90.909091       90.909091  100.000000  100.000000
+       Patel1984                                                        fm_25_tab_urine   training  9 2.751629e-05 0.005246 0.159807 0.260964   0.846231    100.000000 1.152485 1.152485       100.000000      100.000000         NaN         NaN
+       Patel1984                                                        fm_25_sus_urine   training  9 1.663259e-05 0.004078 0.118469 0.193458   0.907732    100.000000 1.134545 1.072953        88.888889      100.000000         NaN         NaN
+       Patel1984                                                        fm_50_sus_urine   training  9 1.714279e-04 0.013093 0.205179 0.335056   0.672852    100.000000 1.156128 1.156128       100.000000      100.000000         NaN         NaN
+       Patel1984                                                       fm_100_tab_urine   training  9 9.964974e-04 0.031567 0.257904 0.421155   0.492538    100.000000 1.219862 1.219862        55.555556      100.000000         NaN         NaN
+       Patel1984                                                       fm_100_sus_urine   training  9 6.385860e-04 0.025270 0.194485 0.317593   0.664885    100.000000 1.148108 1.119812       100.000000      100.000000         NaN         NaN
+       Patel1984                                                       fm_200_tab_urine   training  9 1.856443e-03 0.043086 0.161783 0.264190   0.777863    100.000000 1.113953 1.100672       100.000000      100.000000         NaN         NaN
+       Patel1984                                                       fm_200_sus_urine   training  9 8.089630e-04 0.028442 0.100438 0.164014   0.909387    100.000000 1.090048 1.025400        88.888889      100.000000         NaN         NaN
+       Patel1984                                                              fm_50_tab validation 11 2.431228e-09 0.000049 0.117610 0.229837   0.970416    100.000000 1.110565 1.044346        90.909091      100.000000  100.000000  100.000000
+       Patel1984                                                        fm_50_tab_urine validation  9 2.497109e-04 0.015802 0.260721 0.425755   0.551833    100.000000 1.232317 1.232317        44.444444      100.000000         NaN         NaN
+      Ripley2000       fm_Tab3_cumulative_amount_hydrochlorothiazide_urine_HCTZ25_black   training  1 1.125978e-04 0.010611 0.257874 1.353839        NaN    100.000000 1.257874 1.257874         0.000000      100.000000  100.000000  100.000000
+      Ripley2000       fm_Tab3_cumulative_amount_hydrochlorothiazide_urine_HCTZ25_white   training  1 3.105368e-05 0.005573 0.120651 0.894775        NaN    100.000000 1.120651 1.120651       100.000000      100.000000  100.000000  100.000000
+Vaidyanathan2006                                                    fm_Fig3_hctz_HCTZ25   training 13 2.305432e-08 0.000152 0.468397 0.930379   0.657591     92.307692 1.364672 0.732777        38.461538       76.923077   50.000000  100.000000
+Vaidyanathan2006                                         fm_Fig3_hctz_HCTZ25_ALI300HCTZ validation 13 2.425523e-09 0.000049 0.187786 0.409497   0.932853    100.000000 1.203859 0.830662        61.538462      100.000000  100.000000  100.000000
+        Weir1998                                                         fm_Fig2_hctz25   training 13 3.776922e-09 0.000061 0.184698 0.324293   0.900024    100.000000 1.199909 0.839598        61.538462      100.000000  100.000000  100.000000
+        Weir1998                                       fm_Fig3_amount_cumulative_hctz25   training  6 4.595143e-05 0.006779 0.119470 0.413308   0.819661    100.000000 1.091308 1.070111       100.000000      100.000000  100.000000  100.000000
+        Weir1998                                                   fm_Fig2_hctz25_kombi validation 13 6.224124e-09 0.000079 0.226311 0.403164   0.856906    100.000000 1.224825 0.816443        61.538462      100.000000  100.000000  100.000000
+        Weir1998                                 fm_Fig3_amount_cumulative_hctz25_kombi validation  6 3.353358e-05 0.005791 0.095983 0.362079   0.851593    100.000000 1.093208 0.996678       100.000000      100.000000  100.000000  100.000000
+    Williams1982                                               fm_Fig2_excretion_hctz50   training  6 4.044841e-05 0.006360 0.368594 0.672957  -0.051723    100.000000 1.178233 0.880077        80.000000      100.000000         NaN         NaN
+    Williams1982                                              fm_Fig2_excretion_hctz100   training  6 1.912754e-04 0.013830 0.475801 0.868689  -1.336351    100.000000 1.105158 1.105158        80.000000      100.000000         NaN         NaN
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Optimization results: PK_20261125_173251__e3e47
+--------------------------------------------------------------------------------
+    run  success   duration        cost  ftissue_hctz  MU__kps_hctz   Kp_hctz  KI__HCTZUP_k  Ka_dis_hctz     ka_hctz                 message                                                  x                                                 x0
+0    17     True   3.567401   56.586795      0.029617      0.021790  1.374777      0.362307     1.522576    0.304821   RelativeCostTolerance  [0.029617, 0.02179, 1.374777, 0.362307, 1.5225...  [0.204774, 0.32256, 3.900194, 0.022469, 0.0313...
+1    44     True   4.119588   56.586806      0.029557      0.021774  1.374872      0.362309     1.521247    0.304845   RelativeCostTolerance  [0.029557, 0.021774, 1.374872, 0.362309, 1.521...  [1.24451, 0.21593, 6.713153, 1.691687, 0.00068...
+2     9     True   4.401277   56.586814      0.029602      0.021788  1.374706      0.362308     1.522569    0.304806   RelativeCostTolerance  [0.029602, 0.021788, 1.374706, 0.362308, 1.522...  [0.003569, 0.079133, 7.624622, 0.029052, 6.624...
+3    24     True   3.339520   56.586816      0.029667      0.021798  1.374308      0.362310     1.523623    0.304774   RelativeCostTolerance  [0.029667, 0.021798, 1.374308, 0.36231, 1.5236...  [0.052069, 0.011727, 0.717179, 0.334373, 0.000...
+4    34     True   4.617319   56.586816      0.029687      0.021798  1.374140      0.362275     1.523363    0.304778   RelativeCostTolerance  [0.029687, 0.021798, 1.37414, 0.362275, 1.5233...  [0.025196, 0.002143, 4.653931, 0.057754, 0.539...
+5    19     True   7.611368   56.586816      0.029502      0.021769  1.375292      0.362311     1.520796    0.304859   RelativeCostTolerance  [0.029502, 0.021769, 1.375292, 0.362311, 1.520...  [0.446087, 0.003361, 0.402826, 0.992978, 1.433...
+6    26     True   4.201850   56.586818      0.029678      0.021807  1.374438      0.362268     1.524421    0.304750   RelativeCostTolerance  [0.029678, 0.021807, 1.374438, 0.362268, 1.524...  [0.157059, 0.015163, 5.157601, 0.032067, 0.000...
+7    37     True   4.831131   56.586821      0.029837      0.021820  1.373685      0.362253     1.525158    0.304758   RelativeCostTolerance  [0.029837, 0.02182, 1.373685, 0.362253, 1.5251...  [0.008799, 0.00472, 4.025435, 0.124426, 0.0002...
+8    13     True   3.329192   56.586830      0.029805      0.021811  1.373344      0.362315     1.524276    0.304767   RelativeCostTolerance  [0.029805, 0.021811, 1.373344, 0.362315, 1.524...  [0.011912, 0.000512, 1.120056, 0.278024, 4.985...
+9    29     True   4.000981   56.586842      0.029842      0.021804  1.372940      0.362271     1.523940    0.304760   RelativeCostTolerance  [0.029842, 0.021804, 1.37294, 0.362271, 1.5239...  [1.004722, 0.005785, 0.439941, 1.581909, 1.146...
+10   21     True   3.883641   56.586854      0.029829      0.021801  1.372970      0.362277     1.523747    0.304764   RelativeCostTolerance  [0.029829, 0.021801, 1.37297, 0.362277, 1.5237...  [0.050104, 0.168621, 1.013787, 0.211949, 0.007...
+11   18     True   3.816116   56.586877      0.029401      0.021776  1.376500      0.362251     1.522181    0.304804   RelativeCostTolerance  [0.029401, 0.021776, 1.3765, 0.362251, 1.52218...  [0.006597, 0.01024, 0.38864, 0.09773, 0.001613...
+12    5     True   2.949358   56.586958      0.029272      0.021767  1.377764      0.362243     1.521180    0.304851   RelativeCostTolerance  [0.029272, 0.021767, 1.377764, 0.362243, 1.521...  [0.031102, 0.125064, 2.607254, 0.176045, 0.248...
+13   12     True   3.704727   56.856206      0.645199      0.000816  1.151122      0.350191     1.519334    0.300293   RelativeCostTolerance  [0.645199, 0.000816, 1.151122, 0.350191, 1.519...  [0.689448, 0.080649, 1.824043, 1.41368, 0.3570...
+14   20     True   5.873468   56.856208      0.645361      0.000814  1.151376      0.350220     1.520036    0.300260   RelativeCostTolerance  [0.645361, 0.000814, 1.151376, 0.35022, 1.5200...  [0.004303, 0.000096, 1.669561, 1.749859, 0.007...
+15   47     True   6.820603   56.856208      0.645340      0.000814  1.151368      0.350221     1.519973    0.300262   RelativeCostTolerance  [0.64534, 0.000814, 1.151368, 0.350221, 1.5199...  [14.900268, 0.002311, 1.914859, 0.039499, 0.72...
+16   46     True   4.629354   56.856210      0.645307      0.000813  1.151400      0.350227     1.519739    0.300271   RelativeCostTolerance  [0.645307, 0.000813, 1.1514, 0.350227, 1.51973...  [0.187128, 0.000609, 0.347543, 0.879721, 0.597...
+17   45     True   6.083462   56.856215      0.645778      0.000817  1.151048      0.350181     1.520261    0.300288   RelativeCostTolerance  [0.645778, 0.000817, 1.151048, 0.350181, 1.520...  [0.002458, 0.137414, 2.06721, 0.077849, 0.1556...
+18   31     True   4.545345   56.856216      0.645774      0.000818  1.150982      0.350169     1.520406    0.300279   RelativeCostTolerance  [0.645774, 0.000818, 1.150982, 0.350169, 1.520...  [0.016076, 0.000004, 3.094703, 0.168587, 4.195...
+19   33     True   3.690138   56.856218      0.646363      0.000821  1.150277      0.350171     1.522904    0.300172   RelativeCostTolerance  [0.646363, 0.000821, 1.150277, 0.350171, 1.522...  [13.035484, 0.000009, 4.60481, 0.044235, 0.105...
+20   41     True   5.206611   56.856219      0.646197      0.000814  1.151699      0.350171     1.522299    0.300201   RelativeCostTolerance  [0.646197, 0.000814, 1.151699, 0.350171, 1.522...  [0.294342, 0.000382, 6.103314, 0.706145, 0.002...
+21    1     True   5.271421   56.856220      0.646472      0.000815  1.151612      0.350207     1.522777    0.300204   RelativeCostTolerance  [0.646472, 0.000815, 1.151612, 0.350207, 1.522...  [0.019349, 0.000005, 1.230423, 0.036903, 0.012...
+22   43     True   4.435928   56.856220      0.646183      0.000818  1.151104      0.350136     1.523666    0.300135   RelativeCostTolerance  [0.646183, 0.000818, 1.151104, 0.350136, 1.523...  [0.089676, 0.000012, 6.967252, 0.237099, 0.001...
+23    4     True   3.466855   56.856221      0.646360      0.000818  1.150825      0.350164     1.523364    0.300153   RelativeCostTolerance  [0.64636, 0.000818, 1.150825, 0.350164, 1.5233...  [0.622384, 0.001168, 0.747037, 0.118088, 0.001...
+24    8     True   4.306762   56.856222      0.646269      0.000818  1.151112      0.350150     1.523818    0.300135   RelativeCostTolerance  [0.646269, 0.000818, 1.151112, 0.35015, 1.5238...  [4.892721, 0.000161, 3.166681, 0.532461, 0.000...
+25   10     True   2.909596   56.856224      0.645462      0.000818  1.150700      0.350161     1.521975    0.300165   RelativeCostTolerance  [0.645462, 0.000818, 1.1507, 0.350161, 1.52197...  [1.698675, 0.004245, 2.180122, 0.070414, 9.861...
+26   38     True   5.246604   56.856225      0.646402      0.000814  1.151856      0.350197     1.522773    0.300196   RelativeCostTolerance  [0.646402, 0.000814, 1.151856, 0.350197, 1.522...  [0.019864, 0.00012, 0.532821, 0.027209, 2.4961...
+27   40     True   6.772011   56.856225      0.646084      0.000814  1.151957      0.350172     1.521692    0.300235   RelativeCostTolerance  [0.646084, 0.000814, 1.151957, 0.350172, 1.521...  [0.005589, 0.041189, 1.355816, 0.981368, 0.003...
+28    7     True   5.327684   56.856225      0.646851      0.000821  1.150305      0.350172     1.524372    0.300127   RelativeCostTolerance  [0.646851, 0.000821, 1.150305, 0.350172, 1.524...  [19.476893, 0.001366, 0.266006, 0.142132, 0.02...
+29   42     True   4.449198   56.856226      0.646537      0.000814  1.151756      0.350203     1.523306    0.300174   RelativeCostTolerance  [0.646537, 0.000814, 1.151756, 0.350203, 1.523...  [2.327652, 0.000007, 2.880845, 0.759105, 0.000...
+30    0     True   5.336226   56.856228      0.646506      0.000814  1.151858      0.350209     1.523183    0.300179   RelativeCostTolerance  [0.646506, 0.000814, 1.151858, 0.350209, 1.523...  [21.681987, 0.000072, 0.320668, 0.455835, 0.01...
+31   32     True   4.659197   56.856231      0.646550      0.000813  1.151994      0.350213     1.523238    0.300185   RelativeCostTolerance  [0.64655, 0.000813, 1.151994, 0.350213, 1.5232...  [0.038043, 0.02376, 0.541735, 0.42981, 0.00033...
+32   30     True   4.054486   56.856232      0.645128      0.000811  1.151951      0.350227     1.518949    0.300302   RelativeCostTolerance  [0.645128, 0.000811, 1.151951, 0.350227, 1.518...  [0.424111, 0.000009, 8.499988, 0.051905, 0.333...
+33   35     True   4.439350   56.856237      0.646912      0.000822  1.150194      0.350176     1.524655    0.300122   RelativeCostTolerance  [0.646912, 0.000822, 1.150194, 0.350176, 1.524...  [6.81187, 0.000243, 0.943552, 0.065708, 0.0045...
+34    3     True   3.350920   56.856238      0.646621      0.000822  1.149911      0.350168     1.523789    0.300140   RelativeCostTolerance  [0.646621, 0.000822, 1.149911, 0.350168, 1.523...  [3.407279, 0.049417, 8.677234, 0.557755, 0.095...
+35   16     True   5.122586   56.856373      0.646102      0.000829  1.148417      0.350205     1.521258    0.300232   RelativeCostTolerance  [0.646102, 0.000829, 1.148417, 0.350205, 1.521...  [8.095937, 0.000025, 0.289648, 1.252051, 0.000...
+36   28     True   5.250657   56.856461      0.646750      0.000832  1.147872      0.350198     1.523724    0.300143   RelativeCostTolerance  [0.64675, 0.000832, 1.147872, 0.350198, 1.5237...  [0.109579, 0.000021, 3.540407, 0.407037, 0.000...
+37   22     True  10.087669  177.430427     17.374361      0.002399  6.195404      0.042338     0.930036  431.121461   RelativeCostTolerance  [17.374361, 0.002399, 6.195404, 0.042338, 0.93...  [5.20975, 0.000034, 1.431308, 0.157776, 0.0604...
+38    6     True   9.157640  177.441478     17.431469      0.002397  6.233055      0.039628     0.942525  209.728681   RelativeCostTolerance  [17.431469, 0.002397, 6.233055, 0.039628, 0.94...  [4.248718, 0.000015, 0.46657, 0.374687, 1.7581...
+39   36     True   7.810069  177.461558     17.300657      0.002413  6.197333      0.043416     0.929758  422.238697  RelativeParamTolerance  [17.300657, 0.002413, 6.197333, 0.043416, 0.92...  [9.26954, 0.000853, 1.495989, 0.049599, 0.0028...
+40   25     True   9.408908  177.563236     17.272157      0.002489  6.196509      0.046670     0.938311  393.181650  RelativeParamTolerance  [17.272157, 0.002489, 6.196509, 0.04667, 0.938...  [2.408745, 0.00066, 5.616181, 0.303009, 0.0054...
+41   15     True   8.845329  177.587835     17.075832      0.002393  6.229014      0.048698     0.934554  475.669511   RelativeCostTolerance  [17.075832, 0.002393, 6.229014, 0.048698, 0.93...  [0.260698, 0.000042, 9.729324, 0.105397, 0.033...
+42   27     True   6.742291  177.690512     17.121899      0.002381  6.238576      0.047576     0.942670  166.892273  RelativeParamTolerance  [17.121899, 0.002381, 6.238576, 0.047576, 0.94...  [1.576663, 0.028159, 0.613311, 0.025515, 0.171...
+43   39     True   8.160016  178.035907     16.876604      0.002309  6.281815      0.054330     0.951935  102.174473  RelativeParamTolerance  [16.876604, 0.002309, 6.281815, 0.05433, 0.951...  [0.009542, 0.000052, 0.920838, 0.647935, 3.816...
+44   23     True   7.421248  178.080953     16.285349      0.002290  6.251661      0.065092     0.929846  427.971995  RelativeParamTolerance  [16.285349, 0.00229, 6.251661, 0.065092, 0.929...  [0.876185, 0.000154, 2.406097, 1.10856, 2.2104...
+45   11     True   8.163528  205.458921      0.111946      0.334422  5.100114      0.367546     0.607721  599.963374   RelativeCostTolerance  [0.111946, 0.334422, 5.100114, 0.367546, 0.607...  [0.003495, 0.008798, 0.635732, 1.93319, 0.0111...
+46   14     True   8.621976  205.617516      0.112233      0.334079  5.088769      0.367252     0.605950  399.096419   RelativeCostTolerance  [0.112233, 0.334079, 5.088769, 0.367252, 0.605...  [0.073736, 0.031555, 0.29646, 0.196397, 0.0741...
+47    2     True   7.144682  235.894562      0.533987      0.001889  9.999998      0.378931     0.243277  590.417193   RelativeCostTolerance  [0.533987, 0.001889, 9.999998, 0.378931, 0.243...  [0.130123, 0.000286, 0.820505, 0.086684, 0.047...
+--------------------------------------------------------------------------------
+Optimal parameters:
+	'ftissue_hctz': Q(0.02961732656759478, 'l/min'),  # [0.0024 - 24]
+	'MU__kps_hctz': Q(0.021790232300118974, '1/min'),  # [3.362249e-06 - 0.336224867]
+	'Kp_hctz': Q(1.3747766726017823, 'dimensionless'),  # [0.25 - 10.0]
+	'KI__HCTZUP_k': Q(0.3623073773320968, '1/min'),  # [0.0211459 - 2.11459]
+	'Ka_dis_hctz': Q(1.5225755854745529, '1/hr'),  # [0.0001 - 10]
+	'ka_hctz': Q(0.30482053565064127, '1/hr'),  # [0.006 - 600]
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Identifiability 'PK_20261125_173251__e3e47'
+--------------------------------------------------------------------------------
+parameter set: PK_20261125_173251__e3e47_0
+cost: 56.5868
+cost_min: 56.5868
+alpha: 0.95
+degrees of freedom: 1
+threshold: 58.5075
+reoptimize: True
+duration: 573.8 s
+
+   parameter    value          unit  lower_bound  upper_bound  ci_lower  ci_upper        identifiability  n_points  cost_min  converged
+ftissue_hctz 0.029617         l/min     0.002400    24.000000       NaN  1.323822 non_identifiable_lower        19 56.586795       True
+MU__kps_hctz 0.021790         1/min     0.000003     0.336225  0.012342  0.048478           identifiable        15 56.586795       True
+     Kp_hctz 1.374777 dimensionless     0.250000    10.000000  0.560513  1.878331           identifiable        17 56.586795       True
+KI__HCTZUP_k 0.362307         1/min     0.021146     2.114590  0.289290  0.445255           identifiable        15 56.586795       True
+ Ka_dis_hctz 1.522576          1/hr     0.000100    10.000000  0.767059  4.347647           identifiable        16 56.586795       True
+     ka_hctz 0.304821          1/hr     0.006000   600.000000  0.258501  0.377681           identifiable        15 56.586795       True
+--------------------------------------------------------------------------------

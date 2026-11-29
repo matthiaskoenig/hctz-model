@@ -154,10 +154,11 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,7 +182,7 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
@@ -530,7 +531,7 @@ td.status .soft { font-size: 12.5px; }
         <tbody>
         <tr>
           <td>pharmacokinetics</td>
-<td class="num">1.3</td><td class="num">0.982</td><td class="num">62.3</td><td class="num">83.5</td><td class="num">92.4</td><td class="num">85.2</td><td class="num">98.8</td>        </tr>
+<td class="num">1.3</td><td class="num">0.982</td><td class="num">62.5</td><td class="num">83.3</td><td class="num">92.2</td><td class="num">84</td><td class="num">99.2</td>        </tr>
         <tr>
           <td>pharmacodynamics</td>
 <td class="num">1.75</td><td class="num">0.679</td><td class="num">38.5</td><td class="num">64</td><td class="num">88.8</td><td class="num">70</td><td class="num">97.5</td>        </tr>
@@ -545,7 +546,7 @@ td.status .soft { font-size: 12.5px; }
         <tbody>
         <tr>
           <td class="mono">within_2fold</td>
-          <td class="num">91.6</td>
+          <td class="num">91.4</td>
           <td class="mono nowrap">&gt;= 70</td>
           <td><span class="state met">met</span></td>
         </tr>
@@ -652,7 +653,7 @@ td.status .soft { font-size: 12.5px; }
           <td class="named">tolerances</td>
           <td class="mono">discretization_error</td>
           <td class="num">688</td>
-          <td class="num">0.000801</td>
+          <td class="num">0.000296</td>
           <td class="mono wrap">Anderson1961.fm_cmax_HCTZiv_2 at 90</td>
           <td>unchanged</td>
           <td><span class="state passed">passed</span></td>
@@ -661,7 +662,7 @@ td.status .soft { font-size: 12.5px; }
           <td class="named">second integration method</td>
           <td class="mono">numerical_solver_error</td>
           <td class="num">688</td>
-          <td class="num">0.000782</td>
+          <td class="num">0.000275</td>
           <td class="mono wrap">Anderson1961.fm_cmax_HCTZiv_2 at 90</td>
           <td>unchanged</td>
           <td><span class="state passed">passed</span></td>
@@ -697,19 +698,19 @@ td.status .soft { font-size: 12.5px; }
         <tbody>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Software quality assurance</b><br><span class="soft">sbmlsim and the libraries of the model are released packages with tests and continuous integration; the model is released reproducibly from its repository with the versions and the commit of the provenance. Rebuild of 13 cases: passed.</span></td>
+          <td><b class="factor">Software quality assurance</b><br><span class="soft">sbmlsim and the libraries of the model are released packages with tests and continuous integration; the model is released reproducibly from its repository with the versions and the commit of the provenance. Rebuild of 10 cases: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Numerical code verification</b><br><span class="soft">sbmlsim runs the SBML Test Suite and the PEtab test suite. Mass balance of 5 cases, largest deviation 3.5e-15 at male PODOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 6.3e-31 at male PODOSE_hctz small at 0 and 720 min: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 6.9e-15 at male: FLUID__cl_loop: passed. Superposition of 4 cases, largest deviation 3.4e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.</span></td>
+          <td><b class="factor">Numerical code verification</b><br><span class="soft">sbmlsim runs the SBML Test Suite and the PEtab test suite. Mass balance of 5 cases, largest deviation 5e-15 at male SOLDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 7e-31 at male PODOSE_hctz small at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 3.5e-15 at male: FLUID__na_loop: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Discretization error</b><br><span class="soft">Largest relative difference 0.0008 of 688 decisive predictions with the tolerances of the fits divided by 100, at Anderson1961.fm_cmax_HCTZiv_2 at 90, acceptance unchanged: passed.</span></td>
+          <td><b class="factor">Discretization error</b><br><span class="soft">Largest relative difference 0.0003 of 688 decisive predictions with the tolerances of the fits divided by 100, at Anderson1961.fm_cmax_HCTZiv_2 at 90, acceptance unchanged: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Numerical solver error</b><br><span class="soft">Largest relative difference 0.00078 of 688 decisive predictions with the BDF of CVODE of at most order 2 at the tightened tolerances, at Anderson1961.fm_cmax_HCTZiv_2 at 90, acceptance unchanged: passed.</span></td>
+          <td><b class="factor">Numerical solver error</b><br><span class="soft">Largest relative difference 0.00028 of 688 decisive predictions with the BDF of CVODE of at most order 2 at the tightened tolerances, at Anderson1961.fm_cmax_HCTZiv_2 at 90, acceptance unchanged: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
@@ -885,13 +886,13 @@ td.status .soft { font-size: 12.5px; }
         <tbody>
         <tr>
           <td>doses</td>
-<td class="num">1.22</td><td class="num">1.18</td><td class="num">57.9</td><td class="num">92.1</td><td class="num">100</td><td class="num">91.3</td><td class="num">95.7</td>        </tr>
+<td class="num">1.22</td><td class="num">1.18</td><td class="num">57.9</td><td class="num">94.7</td><td class="num">100</td><td class="num">95.7</td><td class="num">95.7</td>        </tr>
         <tr>
           <td>subjects</td>
 <td class="num">1.47</td><td class="num">1.01</td><td class="num">42.9</td><td class="num">71.4</td><td class="num">85.7</td><td class="num">n/a</td><td class="num">n/a</td>        </tr>
         <tr>
           <td>fitted</td>
-<td class="num">1.29</td><td class="num">1.01</td><td class="num">63.3</td><td class="num">84.6</td><td class="num">93.4</td><td class="num">80</td><td class="num">98.1</td>        </tr>
+<td class="num">1.29</td><td class="num">1.01</td><td class="num">63.6</td><td class="num">84.6</td><td class="num">93.1</td><td class="num">78.8</td><td class="num">98.8</td>        </tr>
         </tbody>
       </table>
     </div>
@@ -980,8 +981,8 @@ td.status .soft { font-size: 12.5px; }
           <td class="named">tolerances</td>
           <td class="mono">discretization_error</td>
           <td class="num">66</td>
-          <td class="num">8.87e-06</td>
-          <td class="mono wrap">Azumaya1990.fm_hctz12p5 at 1440</td>
+          <td class="num">1.34e-05</td>
+          <td class="mono wrap">Jordo1979.fm_Fig1_12p5_hctz at 1440</td>
           <td>unchanged</td>
           <td><span class="state passed">passed</span></td>
         </tr>
@@ -989,8 +990,8 @@ td.status .soft { font-size: 12.5px; }
           <td class="named">second integration method</td>
           <td class="mono">numerical_solver_error</td>
           <td class="num">66</td>
-          <td class="num">1.13e-05</td>
-          <td class="mono wrap">Azumaya1990.fm_hctz12p5 at 1440</td>
+          <td class="num">1.62e-05</td>
+          <td class="mono wrap">Jordo1979.fm_Fig1_12p5_hctz at 1440</td>
           <td>unchanged</td>
           <td><span class="state passed">passed</span></td>
         </tr>
@@ -1025,19 +1026,19 @@ td.status .soft { font-size: 12.5px; }
         <tbody>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Software quality assurance</b><br><span class="soft">sbmlsim and the libraries of the model are released packages with tests and continuous integration; the model is released reproducibly from its repository with the versions and the commit of the provenance. Rebuild of 13 cases: passed.</span></td>
+          <td><b class="factor">Software quality assurance</b><br><span class="soft">sbmlsim and the libraries of the model are released packages with tests and continuous integration; the model is released reproducibly from its repository with the versions and the commit of the provenance. Rebuild of 10 cases: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Numerical code verification</b><br><span class="soft">sbmlsim runs the SBML Test Suite and the PEtab test suite. Mass balance of 5 cases, largest deviation 3.5e-15 at male PODOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 6.3e-31 at male PODOSE_hctz small at 0 and 720 min: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 6.9e-15 at male: FLUID__cl_loop: passed. Superposition of 4 cases, largest deviation 3.4e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.</span></td>
+          <td><b class="factor">Numerical code verification</b><br><span class="soft">sbmlsim runs the SBML Test Suite and the PEtab test suite. Mass balance of 5 cases, largest deviation 5e-15 at male SOLDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 7e-31 at male PODOSE_hctz small at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 3.5e-15 at male: FLUID__na_loop: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Discretization error</b><br><span class="soft">Largest relative difference 8.9e-06 of 66 decisive predictions with the tolerances of the fits divided by 100, at Azumaya1990.fm_hctz12p5 at 1440, acceptance unchanged: passed.</span></td>
+          <td><b class="factor">Discretization error</b><br><span class="soft">Largest relative difference 1.3e-05 of 66 decisive predictions with the tolerances of the fits divided by 100, at Jordo1979.fm_Fig1_12p5_hctz at 1440, acceptance unchanged: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Numerical solver error</b><br><span class="soft">Largest relative difference 1.1e-05 of 66 decisive predictions with the BDF of CVODE of at most order 2 at the tightened tolerances, at Azumaya1990.fm_hctz12p5 at 1440, acceptance unchanged: passed.</span></td>
+          <td><b class="factor">Numerical solver error</b><br><span class="soft">Largest relative difference 1.6e-05 of 66 decisive predictions with the BDF of CVODE of at most order 2 at the tightened tolerances, at Jordo1979.fm_Fig1_12p5_hctz at 1440, acceptance unchanged: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
@@ -1203,10 +1204,10 @@ td.status .soft { font-size: 12.5px; }
         <tbody>
         <tr>
           <td>subjects</td>
-<td class="num">1.46</td><td class="num">1.17</td><td class="num">30</td><td class="num">70</td><td class="num">80</td><td class="num">n/a</td><td class="num">n/a</td>        </tr>
+<td class="num">1.46</td><td class="num">1.18</td><td class="num">30</td><td class="num">70</td><td class="num">80</td><td class="num">n/a</td><td class="num">n/a</td>        </tr>
         <tr>
           <td>pharmacokinetics</td>
-<td class="num">1.55</td><td class="num">0.651</td><td class="num">22.2</td><td class="num">55.6</td><td class="num">77.8</td><td class="num">n/a</td><td class="num">n/a</td>        </tr>
+<td class="num">1.54</td><td class="num">0.653</td><td class="num">22.2</td><td class="num">55.6</td><td class="num">77.8</td><td class="num">n/a</td><td class="num">n/a</td>        </tr>
         <tr>
           <td>pharmacodynamics</td>
 <td class="num">1.35</td><td class="num">1.06</td><td class="num">50</td><td class="num">70.8</td><td class="num">91.7</td><td class="num">n/a</td><td class="num">n/a</td>        </tr>
@@ -1311,7 +1312,7 @@ td.status .soft { font-size: 12.5px; }
           <td class="named">tolerances</td>
           <td class="mono">discretization_error</td>
           <td class="num">10</td>
-          <td class="num">6.56e-06</td>
+          <td class="num">4.27e-06</td>
           <td class="mono wrap">Niemeyer1983.fm_Fig1_hctz50_S at 30</td>
           <td>unchanged</td>
           <td><span class="state passed">passed</span></td>
@@ -1320,7 +1321,7 @@ td.status .soft { font-size: 12.5px; }
           <td class="named">second integration method</td>
           <td class="mono">numerical_solver_error</td>
           <td class="num">10</td>
-          <td class="num">4.5e-06</td>
+          <td class="num">2.27e-06</td>
           <td class="mono wrap">Niemeyer1983.fm_Fig1_hctz50_S at 30</td>
           <td>unchanged</td>
           <td><span class="state passed">passed</span></td>
@@ -1356,19 +1357,19 @@ td.status .soft { font-size: 12.5px; }
         <tbody>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Software quality assurance</b><br><span class="soft">sbmlsim and the libraries of the model are released packages with tests and continuous integration; the model is released reproducibly from its repository with the versions and the commit of the provenance. Rebuild of 13 cases: passed.</span></td>
+          <td><b class="factor">Software quality assurance</b><br><span class="soft">sbmlsim and the libraries of the model are released packages with tests and continuous integration; the model is released reproducibly from its repository with the versions and the commit of the provenance. Rebuild of 10 cases: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Numerical code verification</b><br><span class="soft">sbmlsim runs the SBML Test Suite and the PEtab test suite. Mass balance of 5 cases, largest deviation 3.5e-15 at male PODOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 6.3e-31 at male PODOSE_hctz small at 0 and 720 min: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 6.9e-15 at male: FLUID__cl_loop: passed. Superposition of 4 cases, largest deviation 3.4e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.</span></td>
+          <td><b class="factor">Numerical code verification</b><br><span class="soft">sbmlsim runs the SBML Test Suite and the PEtab test suite. Mass balance of 5 cases, largest deviation 5e-15 at male SOLDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 7e-31 at male PODOSE_hctz small at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 3.5e-15 at male: FLUID__na_loop: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Discretization error</b><br><span class="soft">Largest relative difference 6.6e-06 of 10 decisive predictions with the tolerances of the fits divided by 100, at Niemeyer1983.fm_Fig1_hctz50_S at 30, acceptance unchanged: passed.</span></td>
+          <td><b class="factor">Discretization error</b><br><span class="soft">Largest relative difference 4.3e-06 of 10 decisive predictions with the tolerances of the fits divided by 100, at Niemeyer1983.fm_Fig1_hctz50_S at 30, acceptance unchanged: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Numerical solver error</b><br><span class="soft">Largest relative difference 4.5e-06 of 10 decisive predictions with the BDF of CVODE of at most order 2 at the tightened tolerances, at Niemeyer1983.fm_Fig1_hctz50_S at 30, acceptance unchanged: passed.</span></td>
+          <td><b class="factor">Numerical solver error</b><br><span class="soft">Largest relative difference 2.3e-06 of 10 decisive predictions with the BDF of CVODE of at most order 2 at the tightened tolerances, at Niemeyer1983.fm_Fig1_hctz50_S at 30, acceptance unchanged: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
@@ -1536,7 +1537,7 @@ td.status .soft { font-size: 12.5px; }
         <tbody>
         <tr>
           <td>interactions</td>
-<td class="num">1.16</td><td class="num">0.904</td><td class="num">80.2</td><td class="num">98.3</td><td class="num">100</td><td class="num">100</td><td class="num">100</td>        </tr>
+<td class="num">1.16</td><td class="num">0.903</td><td class="num">79.3</td><td class="num">98.3</td><td class="num">100</td><td class="num">100</td><td class="num">100</td>        </tr>
         </tbody>
       </table>
     </div>
@@ -1622,7 +1623,7 @@ td.status .soft { font-size: 12.5px; }
           <td class="named">tolerances</td>
           <td class="mono">discretization_error</td>
           <td class="num">117</td>
-          <td class="num">1.77e-05</td>
+          <td class="num">1.56e-05</td>
           <td class="mono wrap">Koytchev2004.fm_Fig2_test_hydro at 30</td>
           <td>unchanged</td>
           <td><span class="state passed">passed</span></td>
@@ -1631,8 +1632,8 @@ td.status .soft { font-size: 12.5px; }
           <td class="named">second integration method</td>
           <td class="mono">numerical_solver_error</td>
           <td class="num">117</td>
-          <td class="num">1.53e-05</td>
-          <td class="mono wrap">Koytchev2004.fm_Fig2_test_hydro at 30</td>
+          <td class="num">1.44e-05</td>
+          <td class="mono wrap">Vaidyanathan2006.fm_Fig3_hctz_HCTZ25_ALI300HCTZ at 15</td>
           <td>unchanged</td>
           <td><span class="state passed">passed</span></td>
         </tr>
@@ -1667,19 +1668,19 @@ td.status .soft { font-size: 12.5px; }
         <tbody>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Software quality assurance</b><br><span class="soft">sbmlsim and the libraries of the model are released packages with tests and continuous integration; the model is released reproducibly from its repository with the versions and the commit of the provenance. Rebuild of 13 cases: passed.</span></td>
+          <td><b class="factor">Software quality assurance</b><br><span class="soft">sbmlsim and the libraries of the model are released packages with tests and continuous integration; the model is released reproducibly from its repository with the versions and the commit of the provenance. Rebuild of 10 cases: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Numerical code verification</b><br><span class="soft">sbmlsim runs the SBML Test Suite and the PEtab test suite. Mass balance of 5 cases, largest deviation 3.5e-15 at male PODOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 6.3e-31 at male PODOSE_hctz small at 0 and 720 min: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 6.9e-15 at male: FLUID__cl_loop: passed. Superposition of 4 cases, largest deviation 3.4e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.</span></td>
+          <td><b class="factor">Numerical code verification</b><br><span class="soft">sbmlsim runs the SBML Test Suite and the PEtab test suite. Mass balance of 5 cases, largest deviation 5e-15 at male SOLDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 7e-31 at male PODOSE_hctz small at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 3.5e-15 at male: FLUID__na_loop: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Discretization error</b><br><span class="soft">Largest relative difference 1.8e-05 of 117 decisive predictions with the tolerances of the fits divided by 100, at Koytchev2004.fm_Fig2_test_hydro at 30, acceptance unchanged: passed.</span></td>
+          <td><b class="factor">Discretization error</b><br><span class="soft">Largest relative difference 1.6e-05 of 117 decisive predictions with the tolerances of the fits divided by 100, at Koytchev2004.fm_Fig2_test_hydro at 30, acceptance unchanged: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Numerical solver error</b><br><span class="soft">Largest relative difference 1.5e-05 of 117 decisive predictions with the BDF of CVODE of at most order 2 at the tightened tolerances, at Koytchev2004.fm_Fig2_test_hydro at 30, acceptance unchanged: passed.</span></td>
+          <td><b class="factor">Numerical solver error</b><br><span class="soft">Largest relative difference 1.4e-05 of 117 decisive predictions with the BDF of CVODE of at most order 2 at the tightened tolerances, at Vaidyanathan2006.fm_Fig3_hctz_HCTZ25_ALI300HCTZ at 15, acceptance unchanged: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
@@ -1840,10 +1841,10 @@ td.status .soft { font-size: 12.5px; }
         <tbody>
         <tr>
           <td>doses</td>
-<td class="num">1.14</td><td class="num">0.901</td><td class="num">50</td><td class="num">100</td><td class="num">100</td><td class="num">100</td><td class="num">100</td>        </tr>
+<td class="num">1.14</td><td class="num">0.902</td><td class="num">50</td><td class="num">100</td><td class="num">100</td><td class="num">100</td><td class="num">100</td>        </tr>
         <tr>
           <td>fitted</td>
-<td class="num">1.51</td><td class="num">0.716</td><td class="num">23.4</td><td class="num">53.1</td><td class="num">85.9</td><td class="num">80</td><td class="num">100</td>        </tr>
+<td class="num">1.5</td><td class="num">0.716</td><td class="num">23.4</td><td class="num">53.1</td><td class="num">85.9</td><td class="num">80</td><td class="num">100</td>        </tr>
         </tbody>
       </table>
     </div>
@@ -1923,8 +1924,8 @@ td.status .soft { font-size: 12.5px; }
           <td class="named">tolerances</td>
           <td class="mono">discretization_error</td>
           <td class="num">2</td>
-          <td class="num">1.04e-06</td>
-          <td class="mono wrap">Patel1984.fm_Clurine_50_tab at 720</td>
+          <td class="num">2.02e-06</td>
+          <td class="mono wrap">Patel1984.fm_Naurine_50_tab at 720</td>
           <td>unchanged</td>
           <td><span class="state passed">passed</span></td>
         </tr>
@@ -1932,8 +1933,8 @@ td.status .soft { font-size: 12.5px; }
           <td class="named">second integration method</td>
           <td class="mono">numerical_solver_error</td>
           <td class="num">2</td>
-          <td class="num">1.32e-06</td>
-          <td class="mono wrap">Patel1984.fm_Clurine_50_tab at 720</td>
+          <td class="num">1.72e-06</td>
+          <td class="mono wrap">Patel1984.fm_Naurine_50_tab at 720</td>
           <td>unchanged</td>
           <td><span class="state passed">passed</span></td>
         </tr>
@@ -1968,19 +1969,19 @@ td.status .soft { font-size: 12.5px; }
         <tbody>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Software quality assurance</b><br><span class="soft">sbmlsim and the libraries of the model are released packages with tests and continuous integration; the model is released reproducibly from its repository with the versions and the commit of the provenance. Rebuild of 13 cases: passed.</span></td>
+          <td><b class="factor">Software quality assurance</b><br><span class="soft">sbmlsim and the libraries of the model are released packages with tests and continuous integration; the model is released reproducibly from its repository with the versions and the commit of the provenance. Rebuild of 10 cases: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Numerical code verification</b><br><span class="soft">sbmlsim runs the SBML Test Suite and the PEtab test suite. Mass balance of 5 cases, largest deviation 3.5e-15 at male PODOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 6.3e-31 at male PODOSE_hctz small at 0 and 720 min: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 6.9e-15 at male: FLUID__cl_loop: passed. Superposition of 4 cases, largest deviation 3.4e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.</span></td>
+          <td><b class="factor">Numerical code verification</b><br><span class="soft">sbmlsim runs the SBML Test Suite and the PEtab test suite. Mass balance of 5 cases, largest deviation 5e-15 at male SOLDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 7e-31 at male PODOSE_hctz small at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 3.5e-15 at male: FLUID__na_loop: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Discretization error</b><br><span class="soft">Largest relative difference 1e-06 of 2 decisive predictions with the tolerances of the fits divided by 100, at Patel1984.fm_Clurine_50_tab at 720, acceptance unchanged: passed.</span></td>
+          <td><b class="factor">Discretization error</b><br><span class="soft">Largest relative difference 2e-06 of 2 decisive predictions with the tolerances of the fits divided by 100, at Patel1984.fm_Naurine_50_tab at 720, acceptance unchanged: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Numerical solver error</b><br><span class="soft">Largest relative difference 1.3e-06 of 2 decisive predictions with the BDF of CVODE of at most order 2 at the tightened tolerances, at Patel1984.fm_Clurine_50_tab at 720, acceptance unchanged: passed.</span></td>
+          <td><b class="factor">Numerical solver error</b><br><span class="soft">Largest relative difference 1.7e-06 of 2 decisive predictions with the BDF of CVODE of at most order 2 at the tightened tolerances, at Patel1984.fm_Naurine_50_tab at 720, acceptance unchanged: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
@@ -2121,16 +2122,16 @@ td.status .soft { font-size: 12.5px; }
         <td class="named">mass balance<br><span class="soft">The amounts of the substances, of their sinks and doses change by the infusion and the flows of the reactions which read no dose alone, at most 1e-06 of the largest term.</span></td>
         <td class="mono">numerical_code_verification</td>
         <td class="num">5</td>
-        <td class="num">3.51e-15</td>
-        <td class="mono wrap">male PODOSE_hctz</td>
+        <td class="num">4.96e-15</td>
+        <td class="mono wrap">male SOLDOSE_hctz</td>
         <td><span class="state passed">passed</span></td>
       </tr>
       <tr>
         <td class="named">non-negativity<br><span class="soft">No species becomes negative beyond 1e-06 of its largest value.</span></td>
         <td class="mono">numerical_code_verification</td>
         <td class="num">64</td>
-        <td class="num">6.31e-31</td>
-        <td class="mono wrap">male PODOSE_hctz small at 0 and 720 min: GU__Asolid_ile2_hctz</td>
+        <td class="num">6.98e-31</td>
+        <td class="mono wrap">male PODOSE_hctz small at 0: GU__Asolid_ile2_hctz</td>
         <td><span class="state passed">passed</span></td>
       </tr>
       <tr>
@@ -2145,15 +2146,15 @@ td.status .soft { font-size: 12.5px; }
         <td class="named">steady state<br><span class="soft">Without a change every state but the sinks stays at its start, within 1e-06 of it.</span></td>
         <td class="mono">numerical_code_verification</td>
         <td class="num">65</td>
-        <td class="num">6.85e-15</td>
-        <td class="mono wrap">male: FLUID__cl_loop</td>
+        <td class="num">3.52e-15</td>
+        <td class="mono wrap">male: FLUID__na_loop</td>
         <td><span class="state passed">passed</span></td>
       </tr>
       <tr>
         <td class="named">superposition<br><span class="soft">Twice a dose of 0.01 mg gives twice the response, and two doses at 0 and 720 min the sum of their responses, within 0.01 of the largest response.</span></td>
         <td class="mono">numerical_code_verification</td>
         <td class="num">4</td>
-        <td class="num">3.44e-09</td>
+        <td class="num">3.19e-09</td>
         <td class="mono wrap">male IVDOSE_hctz two doses: MU__Cti_hctz</td>
         <td><span class="state passed">passed</span></td>
       </tr>
@@ -2176,7 +2177,7 @@ td.status .soft { font-size: 12.5px; }
       <tr>
         <td class="named">rebuild<br><span class="soft">The factory builds the models of the project again, equal but for the dates of the model history.</span></td>
         <td class="mono">software_quality_assurance</td>
-        <td class="num">13</td>
+        <td class="num">10</td>
         <td class="num"></td>
         <td class="mono wrap"></td>
         <td><span class="state passed">passed</span></td>
@@ -2194,29 +2195,29 @@ td.status .soft { font-size: 12.5px; }
       <td>male</td>
       <td class="mono">IVDOSE_hctz</td>
       <td class="num">0.0336</td>
-      <td class="mono wrap">body 0.0252, urine 0.975</td>
-      <td class="num">3.1e-15</td>
+      <td class="mono wrap">body 0.0262, urine 0.974</td>
+      <td class="num">1.86e-15</td>
     </tr>
     <tr>
       <td>male</td>
       <td class="mono">Ri_hctz</td>
       <td class="num">0.0336</td>
-      <td class="mono wrap">body 0.0256, urine 0.974</td>
-      <td class="num">1.03e-15</td>
+      <td class="mono wrap">body 0.0266, urine 0.973</td>
+      <td class="num">2.07e-16</td>
     </tr>
     <tr>
       <td>male</td>
       <td class="mono">PODOSE_hctz</td>
       <td class="num">0.0336</td>
-      <td class="mono wrap">body 0.0882, urine 0.644, feces 0.268</td>
-      <td class="num">3.51e-15</td>
+      <td class="mono wrap">body 0.0889, urine 0.642, feces 0.269</td>
+      <td class="num">2.07e-16</td>
     </tr>
     <tr>
       <td>male</td>
       <td class="mono">SOLDOSE_hctz</td>
       <td class="num">0.0336</td>
-      <td class="mono wrap">body 0.0801, urine 0.688, feces 0.232</td>
-      <td class="num">3.31e-15</td>
+      <td class="mono wrap">body 0.0812, urine 0.684, feces 0.235</td>
+      <td class="num">4.96e-15</td>
     </tr>
     </tbody>
   </table>
@@ -2485,14 +2486,14 @@ td.status .soft { font-size: 12.5px; }
     <dl class="kv">
       <dt>model</dt><dd class="mono">hctz</dd>
       <dt>title</dt><dd>HCTZ PBPK/PD model</dd>
-      <dt>adopted fits</dt><dd class="mono">PK_20261110_080555__bb639
-PD_20261110_084942__d8038</dd>
-      <dt>sbmlsim</dt><dd class="mono">0.34.0</dd>
-      <dt>sbmlutils</dt><dd class="mono">0.17.2</dd>
-      <dt>libroadrunner</dt><dd class="mono">2.12.0.dev700</dd>
-      <dt>pkpdsim</dt><dd class="mono">0.31.0</dd>
-      <dt>commit</dt><dd class="mono">1044679e4444538e5fe6820cc6fbe5473d5745f9</dd>
-      <dt>date</dt><dd class="mono">2026-11-20T16:32:14+01:00</dd>
+      <dt>adopted fits</dt><dd class="mono">PK_20261125_173251__e3e47
+PD_20261125_184142__0bd7f</dd>
+      <dt>sbmlsim</dt><dd class="mono">0.58.0</dd>
+      <dt>sbmlutils</dt><dd class="mono">0.19.1</dd>
+      <dt>libroadrunner</dt><dd class="mono">2.12.0.dev724</dd>
+      <dt>pkpdsim</dt><dd class="mono">0.48.0</dd>
+      <dt>commit</dt><dd class="mono">84ebd85869706830fcb79c620f77b75126b21f3d</dd>
+      <dt>date</dt><dd class="mono">2026-11-29T11:26:24+01:00</dd>
       <dt>lock</dt><dd><span class="soft">the declaration has no lock</span></dd>
     </dl>
   </div>
@@ -2500,9 +2501,9 @@ PD_20261110_084942__d8038</dd>
 </main>
 
 <footer>
-created by sbmlsim 0.34.0 on 2026-11-20T16:32:14+01:00</footer>
+created by sbmlsim 0.58.0 on 2026-11-29T11:26:24+01:00</footer>
 
-<div id="lightbox"><img alt=""></div>
+<div id="lightbox"></div>
 
 <script>
 (function () {
@@ -2617,14 +2618,31 @@ created by sbmlsim 0.34.0 on 2026-11-20T16:32:14+01:00</footer>
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

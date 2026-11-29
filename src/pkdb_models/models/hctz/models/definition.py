@@ -12,6 +12,7 @@ records of the adopted fits (`models/fits.py`).
 """
 
 from pkpdsim.pbpk import (
+    NONNEGATIVE,
     Direction,
     Erythrocytes,
     Excretion,
@@ -179,6 +180,7 @@ DEFINITION = PBPKDefinition(
             ),
             U.g_per_mole,
             name="molecular weight renin",
+            domain=NONNEGATIVE,
         )
     ],
     name="Hydrochlorothiazide (HCTZ) body model",

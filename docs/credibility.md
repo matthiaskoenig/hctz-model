@@ -45,7 +45,7 @@ Beyond the metadata: the training data of the fits PK and PD: oral doses of 5 to
 
 | Acceptance criterion | Value | Limit | Met |
 | --- | --- | --- | --- |
-| `within_2fold` | 91.57 | >= 70 | yes |
+| `within_2fold` | 91.42 | >= 70 | yes |
 
 Inputs, the simulated covariates of the subjects and the doses of 173 of the 173 decisive mappings against the ones their studies report:
 
@@ -64,8 +64,8 @@ Inputs, the simulated covariates of the subjects and the doses of 173 of the 173
 
 | Verification | Factor | Points | Largest difference | Result |
 | --- | --- | --- | --- | --- |
-| tolerances | `discretization_error` | 688 | 0.0008 | passed |
-| second integration method | `numerical_solver_error` | 688 | 0.00078 | passed |
+| tolerances | `discretization_error` | 688 | 0.0003 | passed |
+| second integration method | `numerical_solver_error` | 688 | 0.00028 | passed |
 | setup of the simulations | `use_error` | 688 |  | passed |
 
 ## dose: Oral doses in healthy adults
@@ -108,8 +108,8 @@ Inputs, the simulated covariates of the subjects and the doses of 20 of the 20 d
 
 | Verification | Factor | Points | Largest difference | Result |
 | --- | --- | --- | --- | --- |
-| tolerances | `discretization_error` | 66 | 8.9e-06 | passed |
-| second integration method | `numerical_solver_error` | 66 | 1.1e-05 | passed |
+| tolerances | `discretization_error` | 66 | 1.3e-05 | passed |
+| second integration method | `numerical_solver_error` | 66 | 1.6e-05 | passed |
 | setup of the simulations | `use_error` | 66 |  | passed |
 
 ## renal: Impaired renal function
@@ -136,7 +136,7 @@ Beyond the metadata: single oral doses of 25 mg (Knauf1995, 19 patients with a c
 | Acceptance criterion | Value | Limit | Met |
 | --- | --- | --- | --- |
 | `within_2fold` | 80 | >= 80 | yes |
-| `GMFE` | 1.456 | <= 1.5 | yes |
+| `GMFE` | 1.457 | <= 1.5 | yes |
 
 Temporal validation: no decisive study was collected after its fit (1 collected before).
 
@@ -154,8 +154,8 @@ Inputs, the simulated covariates of the subjects and the doses of 1 of the 1 dec
 
 | Verification | Factor | Points | Largest difference | Result |
 | --- | --- | --- | --- | --- |
-| tolerances | `discretization_error` | 10 | 6.6e-06 | passed |
-| second integration method | `numerical_solver_error` | 10 | 4.5e-06 | passed |
+| tolerances | `discretization_error` | 10 | 4.3e-06 | passed |
+| second integration method | `numerical_solver_error` | 10 | 2.3e-06 | passed |
 | setup of the simulations | `use_error` | 10 |  | passed |
 
 ## interaction: Coadministration without an interaction
@@ -186,7 +186,7 @@ Beyond the metadata: 12.5 and 25 mg of HCTZ with the doses of the coadministered
 | Acceptance criterion | Value | Limit | Met |
 | --- | --- | --- | --- |
 | `within_2fold` | 100 | >= 80 | yes |
-| `GMFE` | 1.162 | <= 1.5 | yes |
+| `GMFE` | 1.161 | <= 1.5 | yes |
 
 Temporal validation: no decisive study was collected after its fit (5 collected before).
 
@@ -200,8 +200,8 @@ Inputs, the simulated covariates of the subjects and the doses of 11 of the 11 d
 
 | Verification | Factor | Points | Largest difference | Result |
 | --- | --- | --- | --- | --- |
-| tolerances | `discretization_error` | 117 | 1.8e-05 | passed |
-| second integration method | `numerical_solver_error` | 117 | 1.5e-05 | passed |
+| tolerances | `discretization_error` | 117 | 1.6e-05 | passed |
+| second integration method | `numerical_solver_error` | 117 | 1.4e-05 | passed |
 | setup of the simulations | `use_error` | 117 |  | passed |
 
 ## pd: Natriuresis and chloruresis in healthy adults
@@ -242,8 +242,8 @@ Inputs, the simulated covariates of the subjects and the doses of 2 of the 2 dec
 
 | Verification | Factor | Points | Largest difference | Result |
 | --- | --- | --- | --- | --- |
-| tolerances | `discretization_error` | 2 | 1e-06 | passed |
-| second integration method | `numerical_solver_error` | 2 | 1.3e-06 | passed |
+| tolerances | `discretization_error` | 2 | 2e-06 | passed |
+| second integration method | `numerical_solver_error` | 2 | 1.7e-06 | passed |
 | setup of the simulations | `use_error` | 2 |  | passed |
 
 ## Study data
@@ -284,11 +284,11 @@ The variants of the model are checked without data, the same for every context o
 | Check | Factor | Cases | Largest deviation | Result |
 | --- | --- | --- | --- | --- |
 | dose states of the model | `use_error` | 1 |  | passed |
-| mass balance | `numerical_code_verification` | 5 | 3.5e-15 | passed |
-| non-negativity | `numerical_code_verification` | 64 | 6.3e-31 | passed |
+| mass balance | `numerical_code_verification` | 5 | 5e-15 | passed |
+| non-negativity | `numerical_code_verification` | 64 | 7e-31 | passed |
 | zero dose | `numerical_code_verification` | 58 | 0 | passed |
-| steady state | `numerical_code_verification` | 65 | 6.9e-15 | passed |
-| superposition | `numerical_code_verification` | 4 | 3.4e-09 | passed |
+| steady state | `numerical_code_verification` | 65 | 3.5e-15 | passed |
+| superposition | `numerical_code_verification` | 4 | 3.2e-09 | passed |
 | second simulator | `numerical_code_verification` |  |  | not applicable: AMICI is not installed, install sbmlsim with the extra 'amici'. |
 | plausibility of the values | `use_error` | 495 |  | passed |
-| rebuild | `software_quality_assurance` | 13 |  | passed |
+| rebuild | `software_quality_assurance` | 10 |  | passed |

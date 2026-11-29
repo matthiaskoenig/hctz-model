@@ -579,7 +579,7 @@ _m.parameters.extend(
             "vin_na",
             NaN,
             U.mmole_per_min,
-            constant=True,
+            constant=False,
             name="Na uptake via food",
             sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
         ),
@@ -587,7 +587,7 @@ _m.parameters.extend(
             "vin_cl",
             NaN,
             U.mmole_per_min,
-            constant=True,
+            constant=False,
             name="Cl uptake via food",
             sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
         ),
@@ -618,6 +618,7 @@ _m.parameters.extend(
         Parameter(
             "k_na",
             **k_na,
+            name="sodium excretion constant (urine)",
             sboTerm=SBO.KINETIC_CONSTANT,
             constant=True,
             notes="""Excretion rate sodium urine.""",
@@ -625,6 +626,7 @@ _m.parameters.extend(
         Parameter(
             "k_cl",
             **k_cl,
+            name="chloride excretion constant (urine)",
             sboTerm=SBO.KINETIC_CONSTANT,
             constant=True,
             notes="""Excretion rate chloride urine.""",
@@ -633,7 +635,9 @@ _m.parameters.extend(
             "k_h2o",
             NaN,
             U.l_per_ml,
-            constant=False,
+            constant=True,
+            name="baseline fractional excretion of water",
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
             notes="""Excretion rate water urine.""",
         ),
         Parameter(
@@ -649,6 +653,8 @@ _m.parameters.extend(
             NaN,
             U.l_per_min,
             constant=False,
+            name="urine flow (diuresis)",
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
             notes="""Excretion rate water urine.""",
         ),
         Parameter(
@@ -657,6 +663,7 @@ _m.parameters.extend(
             U.dimensionless,
             constant=True,
             name="maximal fractional excretion of water",
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
             notes="""
             The urine is at most this fraction of the filtration, the rest of
             the filtered water is reabsorbed. Without the limit an expanded
@@ -672,23 +679,28 @@ _m.parameters.extend(
             counter_gamma,
             U.dimensionless,
             constant=True,
+            name="exponent of the counter-regulation",
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
             notes="""Counter-regulation feedback.""",
         ),
         Parameter(
             "E50_hctz_nacl",
             **FITS.parameter("FLUID__E50_hctz_nacl", unit=U.mM),
+            name="EC50 of HCTZ on the sodium and chloride excretion",
             sboTerm=SBO.EC50,
             notes="""E50 for HCTZ effect on sodium and chloride excretion.""",
         ),
         Parameter(
             "Emax_hctz_na",
             **FITS.parameter("FLUID__Emax_hctz_na", unit=U.dimensionless),
+            name="Emax of HCTZ on the sodium excretion",
             sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
             notes="""Emax for HCTZ effect on sodium excretion.""",
         ),
         Parameter(
             "Emax_hctz_cl",
             **FITS.parameter("FLUID__Emax_hctz_cl", unit=U.dimensionless),
+            name="Emax of HCTZ on the chloride excretion",
             sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
             notes="""Emax for HCTZ effect on chloride excretion.""",
         ),
@@ -710,6 +722,8 @@ _m.parameters.extend(
             na_init,
             U.mM,
             constant=True,
+            name="reference sodium concentration",
+            sboTerm=SBO.MOLAR_CONCENTRATION_OF_AN_ENTITY,
             notes="""reference sodium concentration.""",
         ),
         Parameter(
@@ -717,7 +731,51 @@ _m.parameters.extend(
             cl_init,
             U.mM,
             constant=True,
+            name="reference chloride concentration",
+            sboTerm=SBO.MOLAR_CONCENTRATION_OF_AN_ENTITY,
             notes="""reference chloride concentration.""",
+        ),
+        # the variables of the assignment rules, which the rules would create
+        # without a name and an SBO term
+        Parameter(
+            "GFR",
+            None,
+            U.ml_per_min,
+            constant=False,
+            name="glomerular filtration rate",
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
+        ),
+        Parameter(
+            "vout_na",
+            None,
+            U.mg_per_min,
+            constant=False,
+            name="sodium excretion rate (mass)",
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
+        ),
+        Parameter(
+            "vout_cl",
+            None,
+            U.mg_per_min,
+            constant=False,
+            name="chloride excretion rate (mass)",
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
+        ),
+        Parameter(
+            "H2O_UPTAKE",
+            None,
+            U.l_per_min,
+            constant=False,
+            name="water uptake (counter-regulated)",
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
+        ),
+        Parameter(
+            "hctz_urine_excretion",
+            None,
+            U.mM,
+            constant=False,
+            name="HCTZ concentration in excreted urine",
+            sboTerm=SBO.MOLAR_CONCENTRATION_OF_AN_ENTITY,
         ),
     ]
 )

@@ -400,7 +400,7 @@ class Beermann1976(HCTZSimulationExperiment):
             xid="time",
             yid="value",
             count="count",
-            label="5 mg HCTZ",
+            label="po5 mg HCTZ",
             color=self.colors[5],
         )
 

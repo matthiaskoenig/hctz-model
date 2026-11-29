@@ -1,5 +1,188 @@
 # Release notes
 
+## Release notes for hctz-model 0.12.0
+
+Made from pkdb_models 84ebd85869 with pkpdsim 0.48.0.
+
+App: <https://matthiaskoenig.github.io/hctz-model/hctz_app.html>
+
+The changes since 0.11.0.
+
+### Core libraries
+
+pkpdsim 0.31.0 → 0.48.0 (latest 5 of 88):
+
+- **The workflow of simrun of a model repository** (#291): a release built with `pkpd_release` has `specs/analysis.yaml`, a task `sbmlsim.<kind>` per spec of `specs/` (the models, the simulations, the simulations over the draws of the adopted fits, the reports of the adopted fits, the credibility), and the dependency group `simrun` of its project, so a clone runs every analysis with `uv run --group simrun simrun submit specs/analysis.yaml --source model=.
+- **The browser examples** (cardiovascular, lobes) are exported again, their provenance names sbmlsim 0.58.0.
+- **sbmlsim 0.57.0 and sbmlsim-core 0.46.0** (#289): the distributions, the domains, the designs of a scan, the sensitivity analysis, the chaos expansion and the propagation of uncertainty are the Rust of sbmlsim-core.
+- **The values of an individual from the references of sbmlsim** (#289): `individual_values` (and `healthy_gfr`, which reads the GFR with it) takes the values after the pre-initialization from `sbmlsim.simulation.sampling.references` for every engine.
+- **`import pkpdsim.pbpk` loads the bindings of sbmlsim-core**: sbmlsim 0.57.0 checks a domain in sbmlsim-core when it is created, so the constants of `pkpdsim.sbml.domains` (`FRACTION`) import `sbmlsim_core` (a few milliseconds); the import still loads no simulator of sbmlsim, roadrunner, COPASI or AMICI, which the test of the import checks.
+
+sbmlsim 0.34.0 → 0.58.0 (latest 5 of 211):
+
+- **The workflow of the analyses of a release** (#736).
+- **The group `simrun` of a release project.**
+- **The docs of a release.**
+- **The CI of a release plans the workflow.**
+- **Docs.**
+
+sbmlutils 0.17.2 → 0.19.1 (latest 5 of 24):
+
+- An `Uncertainty` is no longer hinted to carry an `sboTerm`, like its `UncertParameter` and `UncertSpan` children: SBO has no term for an uncertainty, a confidence interval, a standard error or a distribution, and the `type` of the children says what the uncertainty states.
+- An `InitialAssignment`, an `AssignmentRule` and a `RateRule` are not hinted to carry a `name` or an `sboTerm`: they are identified by the symbol they set, which carries both.
+- A `Deletion` is not hinted to carry a `name` or an `sboTerm`, like a replaced element: it is identified by the element of the submodel it references.
+- Import `OdeSystem` from `sbmlsim_core`.
+- The deprecated `sbmlutils.converters.ode` namespace retains its six public aliases and `system`/`formats` imports.
+
+### Libraries
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `libroadrunner` | 2.12.0.dev700 | 2.12.0.dev724 |
+| `numpy` | 2.5.4 | 2.5.5 |
+| `pandas` | 3.1.0 | 3.1.1 |
+| `pkpdsim` | 0.31.0 | 0.48.0 |
+| `pkpdutils` | 1.7.0 | 2.0.1 |
+| `pymetadata` | 0.8.3 | 0.9.2 |
+| `sbmlsim` | 0.34.0 | 0.58.0 |
+| `sbmlsim-core` | 0.13.0 | 0.46.0 |
+| `sbmlutils` | 0.17.2 | 0.19.1 |
+| `typst` | 0.15.0 | 0.15.2 |
+
+93 other packages changed.
+
+<details>
+<summary>All changed packages</summary>
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `aiofile` | - | 3.12.3 |
+| `aiohappyeyeballs` | - | 2.7.1 |
+| `aiohttp` | - | 3.14.5 |
+| `aiohttp-retry` | - | 2.9.1 |
+| `aiosignal` | - | 1.4.0 |
+| `annotated-doc` | - | 0.0.7 |
+| `beartype` | - | 0.23.1 |
+| `cachetools` | - | 8.0.2 |
+| `caio` | - | 0.12.10 |
+| `certifi` | 2026.10.23 | 2026.11.20 |
+| `cffi` | - | 2.1.1 |
+| `charset-normalizer` | 3.5.2 | 3.5.3 |
+| `click` | 8.5.0 | 8.5.1 |
+| `cloudpickle` | 3.1.2 | 3.1.3 |
+| `cryptography` | - | 50.0.2 |
+| `cycler` | 0.12.1 | - |
+| `cyclopts` | - | 5.5.3 |
+| `deepmerge` | 4.0.0 | - |
+| `dill` | 0.4.1 | - |
+| `dnspython` | - | 2.9.2 |
+| `docstring-parser` | - | 0.18.0 |
+| `durationpy` | - | 0.12 |
+| `email-validator` | - | 2.4.0 |
+| `exceptiongroup` | - | 1.3.2 |
+| `fastapi` | - | 0.165.0 |
+| `fastmcp` | - | 4.2.6 |
+| `fastmcp-slim` | - | 4.2.6 |
+| `fonttools` | 4.68.0 | - |
+| `frozenlist` | - | 1.8.0 |
+| `griffelib` | - | 2.4.1 |
+| `h5netcdf` | 1.8.2 | 1.8.3 |
+| `hera` | - | 7.2.0 |
+| `httpcore` | - | 1.0.9 |
+| `httpcore2` | 2.16.0 | 2.16.2 |
+| `httpx` | - | 0.29.0 |
+| `httpx2` | 2.16.0 | 2.16.2 |
+| `joserfc` | - | 1.8.0 |
+| `jsonref` | - | 1.1.0 |
+| `jsonschema-path` | - | 0.5.0 |
+| `kiwisolver` | 1.5.1 | - |
+| `kubernetes` | - | 37.0.3 |
+| `libroadrunner` | 2.12.0.dev700 | 2.12.0.dev724 |
+| `markdown` | 3.11.2 | 3.11.3 |
+| `markdown-it-py` | 4.2.0 | 4.3.0 |
+| `matplotlib` | 3.11.2 | - |
+| `mcp` | - | 2.3.0 |
+| `mcp-types` | - | 2.3.0 |
+| `multidict` | - | 7.2.1 |
+| `multiprocess` | 0.70.19 | - |
+| `narwhals` | 2.28.0 | 2.29.0 |
+| `numpy` | 2.5.4 | 2.5.5 |
+| `oauthlib` | - | 4.0.1 |
+| `openapi-pydantic` | - | 0.6.0 |
+| `opentelemetry-api` | - | 1.45.2 |
+| `packaging` | 26.3 | 26.4 |
+| `pandas` | 3.1.0 | 3.1.1 |
+| `pathable` | - | 0.6.0 |
+| `pkdb` | 0.12.19 | 0.12.20 |
+| `pkpdsim` | 0.31.0 | 0.48.0 |
+| `pkpdutils` | 1.7.0 | 2.0.1 |
+| `pkpdutils-core` | 0.6.0 | 0.7.1 |
+| `platformdirs` | 4.14.3 | 4.14.8 |
+| `propcache` | - | 0.5.4 |
+| `py-key-value-aio` | - | 0.5.0 |
+| `pycparser` | - | 3.12 |
+| `pydantic` | 2.14.2 | 2.14.4 |
+| `pydantic-core` | 2.50.2 | 2.50.5 |
+| `pydantic-settings` | - | 2.16.3 |
+| `pyjwt` | - | 2.15.1 |
+| `pymdown-extensions` | 12.3 | 13.1.2 |
+| `pymetadata` | 0.8.3 | 0.9.2 |
+| `pymetadata-core` | - | 0.4.0 |
+| `pyparsing` | 3.3.3 | - |
+| `pyperclip` | - | 1.11.0 |
+| `python-dotenv` | - | 1.2.4 |
+| `python-multipart` | - | 0.0.34 |
+| `pywin32` | - | 312 |
+| `pyyaml` | 6.0.3 | 6.0.4 |
+| `requests-oauthlib` | - | 2.0.0 |
+| `rich-rst` | - | 2.2.0 |
+| `salib` | 1.6.0 | - |
+| `sbmlode` | 0.3.2 | - |
+| `sbmlsim` | 0.34.0 | 0.58.0 |
+| `sbmlsim-core` | 0.13.0 | 0.46.0 |
+| `sbmlutils` | 0.17.2 | 0.19.1 |
+| `seaborn` | 0.13.2 | - |
+| `shellingham` | - | 1.5.4 |
+| `simrun` | - | 0.3.2 |
+| `sse-starlette` | - | 3.7.1 |
+| `starlette` | - | 1.10.0 |
+| `threadpoolctl` | 3.7.0 | 3.8.0 |
+| `tomlkit` | - | 0.15.3 |
+| `typer` | - | 0.29.3 |
+| `typing-inspection` | 0.4.4 | 0.4.5 |
+| `typst` | 0.15.0 | 0.15.2 |
+| `uncalled-for` | - | 0.6.2 |
+| `uvicorn` | - | 0.54.0 |
+| `watchfiles` | - | 1.3.0 |
+| `websocket-client` | - | 1.9.2 |
+| `websockets` | - | 17.4 |
+| `yarl` | - | 1.25.1 |
+| `zensical` | 0.0.74 | 0.1.3 |
+| `zensical-ui` | 0.0.41 | 0.0.43 |
+
+</details>
+
+### Data
+
+No changes.
+
+### Analysis
+
+#### Models
+
+- `hctz_body.xml`: changed values `Ka_dis_hctz` 1.46649 → 1.52258, `Kp_hctz` 1.36016 → 1.37478, `ftissue_hctz` 0.0317693 → 0.0296173, `ka_hctz` 0.307841 → 0.304821
+- `hctz_body_flat.xml`: changed values `FLUID__E50_hctz_nacl` 7.47395e-05 → 7.44909e-05, `FLUID__Emax_hctz_cl` 0.511521 → 0.510123, `FLUID__Emax_hctz_na` 1.82023 → 1.81903, `FLUID__f_ECF_start` 0.999841 → 0.999841, `FLUID__k_cl` 0.0037605 → 0.00376562, `FLUID__k_na` 0.000658006 → 0.00065803, `KI__HCTZUP_k` 0.362349 → 0.362307, `Ka_dis_hctz` 1.46649 → 1.52258, `Kp_hctz` 1.36016 → 1.37478, `MU__kps_hctz` 0.0215555 → 0.0217902, `ftissue_hctz` 0.0317693 → 0.0296173, `ka_hctz` 0.307841 → 0.304821
+- `hctz_fluid.xml`: changed values `E50_hctz_nacl` 7.47395e-05 → 7.44909e-05, `Emax_hctz_cl` 0.511521 → 0.510123, `Emax_hctz_na` 1.82023 → 1.81903, `f_ECF_start` 0.999841 → 0.999841, `k_cl` 0.0037605 → 0.00376562, `k_na` 0.000658006 → 0.00065803
+
+#### Experiments
+
+No changes.
+
+#### Fits
+
+- `PD`: `PD_20261110_084942__d8038` → `PD_20261125_184142__0bd7f`, moved `FLUID__E50_hctz_nacl` 7.47395e-05 → 7.44909e-05, `FLUID__Emax_hctz_cl` 0.511521 → 0.510123, `FLUID__Emax_hctz_na` 1.82023 → 1.81903, `FLUID__k_cl` 0.0037605 → 0.00376562, `FLUID__k_na` 0.000658006 → 0.00065803
+- `PK`: `PK_20261110_080555__bb639` → `PK_20261125_173251__e3e47`, moved `KI__HCTZUP_k` 0.362349 → 0.362307, `Ka_dis_hctz` 1.46649 → 1.52258, `Kp_hctz` 1.36016 → 1.37478, `MU__kps_hctz` 0.0215555 → 0.0217902, `ftissue_hctz` 0.0317693 → 0.0296173, `ka_hctz` 0.307841 → 0.304821
+
 ## Release notes for hctz-model 0.11.0
 
 Made from pkdb_models 1044679e44 with pkpdsim 0.31.0.

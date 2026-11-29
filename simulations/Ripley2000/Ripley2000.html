@@ -154,10 +154,11 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +182,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -274,21 +273,717 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">Tab3</span>
       <span class="exp">
-<a href="Ripley2000_Tab3.svg">svg</a>      </span>
+<a href="Ripley2000_Tab3.svg">svg</a><a href="Ripley2000_Tab3.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Ripley2000_Tab3.svg" alt="Tab3">
-    </figure>
+    <figure data-figure="Tab3">
+<svg width="504" height="360" viewBox="0 0 504 360" class="sbmlsim-figure" role="img" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>Ripley2000 Tab3</title><defs><clipPath id="sbmlsim-341fc64818eb-p0-clip-0"><rect x="55.15" y="0" width="423.27" height="243"/></clipPath><path id="sbmlsim-341fc64818eb-p0-marker-0" d="M-3 0L3 3L3 -3Z" fill="#1f77b4" stroke="#000000" stroke-width="1"/><path id="sbmlsim-341fc64818eb-p0-marker-1" d="M3 0L-3 -3L-3 3Z" fill="#1f77b4" stroke="#000000" stroke-width="1"/></defs><g class="charton-background"><rect x="0" y="0" width="504" height="360" fill="#ffffff"/></g><g class="sbmlsim-figure-title"><text x="274.79" y="25" font-size="25" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1b1f24">Ripley2000 Tab3</text></g><svg class="sbmlsim-plot" data-plot="p0" x="8" y="58" width="488" height="294" overflow="visible"><g class="charton-plot" clip-path="url(#sbmlsim-341fc64818eb-p0-clip-0)"><g class="sbmlsim-element sbmlsim-curve" data-element="e0" data-legend="Sim (baseline)"><g class="charton-mark charton-mark-path"><path d="M74.39 231.95L74.39 231.95L74.39 231.95L74.39 231.95L74.39 231.95L74.39 231.95L74.39 231.95L74.41 231.95L74.55 231.95L75.97 231.95L90.21 231.95L232.54 231.95L459.18 231.95" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e1" data-legend="Sim (hctz)"><g class="charton-mark charton-mark-path"><path d="M74.39 231.95L76.18 231.91L76.77 231.83L77.33 231.7L77.89 231.5L78.43 231.23L78.96 230.88L79.5 230.44L80.58 229.29L81.71 227.7L82.88 225.68L84.05 223.31L85.04 221.08L86.03 218.65L88.27 212.59L90.75 205.32L97.23 185.37L100.47 175.72L104.12 165.51L107.57 156.62L109.4 152.19L111.54 147.29L113.68 142.66L115.82 138.29L117.96 134.18L120.41 129.75L122.55 126.11L125 122.19L127.45 118.51L130.2 114.63L132.49 111.59L135.25 108.16L138 104.93L140.75 101.9L143.51 99.05L146.72 95.93L149.47 93.42L152.69 90.66L156.14 87.89L159.59 85.3L163.04 82.88L167.19 80.16L170.64 78.05L174.78 75.67L179.61 73.1L184.14 70.87L188.32 68.94L193.56 66.68L198.79 64.59L204.03 62.63L210.31 60.44L216.59 58.41L222.87 56.5L230.2 54.42L236.48 52.74L244.33 50.76L252.18 48.89L260.03 47.12L267.89 45.43L277.31 43.5L286.73 41.67L297.72 39.63L307.15 37.96L318.14 36.1L329.13 34.33L340.12 32.64L351.12 31.02L363.68 29.27L375.48 27.71L387.3 26.23L399.12 24.84L410.94 23.51L422.76 22.27L434.57 21.09L446.39 19.99L459.18 18.87" fill="none" stroke="#1f77b4" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e2" data-legend="black ± SD (n=9)"><g class="charton-mark charton-mark-path"><path d="M420.7 119.8L420.7 11.05" fill="none" stroke="#1f77b4" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-341fc64818eb-p0-marker-0" x="420.7" y="65.42"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e3" data-legend="white ± SD (n=9)"><g class="charton-mark charton-mark-path"><path d="M420.7 75.62L420.7 14.44" fill="none" stroke="#1f77b4" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-341fc64818eb-p0-marker-1" x="420.7" y="45.03"/></g></g></g><g class="charton-axis charton-axis-x" data-axis="x"><g class="charton-axis-line"><path d="M55.15 243L478.42 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M74.39 243L74.39 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M170.59 243L170.59 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M266.79 243L266.79 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M362.99 243L362.99 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M459.18 243L459.18 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="74.39" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">0</text><text x="170.59" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">10</text><text x="266.79" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">20</text><text x="362.99" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">30</text><text x="459.18" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">40</text></g><g class="charton-axis-title"><text x="266.79" y="276" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="hanging">time [h]</text></g></g><g class="charton-axis charton-axis-y" data-axis="y"><g class="charton-axis-line"><path d="M55.15 0L55.15 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M55.15 231.95L50.15 231.95" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M55.15 191.48L50.15 191.48" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M55.15 151.01L50.15 151.01" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M55.15 110.54L50.15 110.54" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M55.15 70.07L50.15 70.07" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M55.15 29.6L50.15 29.6" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="47.15" y="231.95" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">0</text><text x="47.15" y="191.48" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">10</text><text x="47.15" y="151.01" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">20</text><text x="47.15" y="110.54" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">30</text><text x="47.15" y="70.07" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">40</text><text x="47.15" y="29.6" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">50</text></g><g class="charton-axis-title"><text x="9" y="121.5" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 9 121.5)">HCTZ urine [μmol]</text></g></g></svg><g class="sbmlsim-legend" data-plot="p0"><rect class="sbmlsim-legend-frame" x="358.1" y="141.5" width="122.33" height="76" rx="2" fill="#ffffff" fill-opacity="0.85" stroke="#e3e6ea" stroke-width="1"/><g class="sbmlsim-legend-entry" data-legend="Sim (baseline)"><g class="sbmlsim-legend-swatch" transform="translate(364.1 155.5)"><path d="M0 0L24 0" fill="none" stroke="#000000" stroke-width="2"/></g><text class="sbmlsim-legend-label" x="394.1" y="155.5" font-size="10" fill="#1b1f24" dominant-baseline="central">Sim (baseline)</text></g><g class="sbmlsim-legend-entry" data-legend="Sim (hctz)"><g class="sbmlsim-legend-swatch" transform="translate(364.1 171.5)"><path d="M0 0L24 0" fill="none" stroke="#1f77b4" stroke-width="2"/></g><text class="sbmlsim-legend-label" x="394.1" y="171.5" font-size="10" fill="#1b1f24" dominant-baseline="central">Sim (hctz)</text></g><g class="sbmlsim-legend-entry" data-legend="black ± SD (n=9)"><g class="sbmlsim-legend-swatch" transform="translate(364.1 187.5)"><path d="M12 -5.5L12 5.5" fill="none" stroke="#1f77b4" stroke-width="1"/><path d="M9 0L15 3L15 -3Z" fill="#1f77b4" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="394.1" y="187.5" font-size="10" fill="#1b1f24" dominant-baseline="central">black ± SD (n=9)</text></g><g class="sbmlsim-legend-entry" data-legend="white ± SD (n=9)"><g class="sbmlsim-legend-swatch" transform="translate(364.1 203.5)"><path d="M12 -5.5L12 5.5" fill="none" stroke="#1f77b4" stroke-width="1"/><path d="M15 0L9 -3L9 3Z" fill="#1f77b4" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="394.1" y="203.5" font-size="10" fill="#1b1f24" dominant-baseline="central">white ± SD (n=9)</text></g></g></svg>
+  <script type="application/json" data-figure-spec="Tab3">{
+  "contract": "figure/1",
+  "width": 504.0,
+  "height": 360.0,
+  "title": "Ripley2000 Tab3",
+  "fonts": {
+    "title": 25.0,
+    "label": 18.0,
+    "tick": 15.0,
+    "tick_y": 15.0,
+    "legend": 10.0,
+    "title_weight": "bold",
+    "label_weight": "bold"
+  },
+  "grid": {
+    "rows": 1,
+    "columns": 1,
+    "wspace": 0.3,
+    "hspace": 0.3
+  },
+  "legend": {
+    "scope": "plot",
+    "position": "inside"
+  },
+  "plots": [
+    {
+      "id": "p0",
+      "row": 0,
+      "column": 0,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time",
+        "unit": "h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "HCTZ urine",
+        "unit": "\u03bcmol",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e0",
+          "kind": "curve",
+          "label": "Sim (baseline)",
+          "legend": "Sim (baseline)",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            1.4796213979526984e-12,
+            1.4797693600924936e-08,
+            1.6275983339619478e-07,
+            1.6423812313488932e-06,
+            1.6438595210875878e-05,
+            0.00016440073500614572,
+            0.0016440221329588442,
+            0.01644023611248583,
+            0.16440237590775567,
+            1.6440237738604542,
+            16.440237753387436,
+            40.0
+          ],
+          "y": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "e1",
+          "kind": "curve",
+          "label": "Sim (hctz)",
+          "legend": "Sim (hctz)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            0.18545495777426407,
+            0.24755956288282038,
+            0.3055238609841393,
+            0.36349152052963185,
+            0.41940079162611393,
+            0.47531006272259607,
+            0.5312193338190782,
+            0.6430378760120413,
+            0.7610685594379468,
+            0.8824634431514088,
+            1.0039052595323408,
+            1.1066637195469757,
+            1.2094221795616105,
+            1.4429641341403259,
+            1.700150573083585,
+            2.37405863777604,
+            2.711100464054985,
+            3.090272518618798,
+            3.4483794590401766,
+            3.6391480490084853,
+            3.8617114039715124,
+            4.084274758934539,
+            4.306838113897567,
+            4.529401468860594,
+            4.783759588818339,
+            5.006322943781366,
+            5.260681063739111,
+            5.515077402114016,
+            5.801287614692218,
+            6.039796125174054,
+            6.326006337752258,
+            6.61221655033046,
+            6.898426762908663,
+            7.184636975486867,
+            7.518548890161437,
+            7.80475910273964,
+            8.13910148251149,
+            8.497940410977447,
+            8.856779339443404,
+            9.215618267909361,
+            9.64622498206851,
+            10.005063910534467,
+            10.435670624693616,
+            10.938045124545956,
+            11.408043352608663,
+            11.843326894843761,
+            12.387431322637635,
+            12.931535750431507,
+            13.475640178225381,
+            14.12856549157803,
+            14.781490804930678,
+            15.434416118283325,
+            16.19622305238047,
+            16.84920910091884,
+            17.66544166159181,
+            18.481674222264783,
+            19.297906782937755,
+            20.114139343610727,
+            21.093618416418295,
+            22.073097489225862,
+            23.215823074168025,
+            24.19530214697559,
+            25.33802773191775,
+            26.480753316859914,
+            27.623478901802073,
+            28.766204486744236,
+            30.07217658382099,
+            31.299047138199732,
+            32.52759883482466,
+            33.75615053144959,
+            34.98470222807452,
+            36.213253924699444,
+            37.44180562132438,
+            38.6703573179493,
+            40.0
+          ],
+          "y": [
+            0.0,
+            0.010200410010189844,
+            0.02956535730231311,
+            0.06210230153570077,
+            0.11204828046401898,
+            0.17915874118380878,
+            0.26656457914378917,
+            0.375334412328197,
+            0.6586844339463487,
+            1.0517262596877797,
+            1.5502729526609436,
+            2.1347825092930397,
+            2.687895493393958,
+            3.287121041024631,
+            4.784502125019671,
+            6.581399550041992,
+            11.51033400612106,
+            13.894963167926049,
+            16.417056466757035,
+            18.614555098198508,
+            19.709341169709916,
+            20.92102812538433,
+            22.064508109339048,
+            23.143076583472872,
+            24.16047335260504,
+            25.253331000825593,
+            26.152808779069403,
+            27.12092331164628,
+            28.03033911115112,
+            28.98913084398791,
+            29.740385744504064,
+            30.58944505257931,
+            31.38600176231651,
+            32.134507396070504,
+            32.83892079713574,
+            33.60970100806953,
+            34.23021477503273,
+            34.91208814636271,
+            35.596713946665886,
+            36.23678662811744,
+            36.83626793377352,
+            37.50705124624703,
+            38.02927220355343,
+            38.61608189570848,
+            39.251281010213106,
+            39.802585496986204,
+            40.28013447596343,
+            40.83730956390683,
+            41.3553528296109,
+            41.83899929737833,
+            42.37972784934921,
+            42.882925232043135,
+            43.353744670656596,
+            43.86791446295119,
+            44.2826319272834,
+            44.77206522412132,
+            45.2337752194325,
+            45.67164398515648,
+            46.08878210247833,
+            46.56544602314774,
+            47.019163036708996,
+            47.522851854995345,
+            47.93474781599371,
+            48.394089713905544,
+            48.83211741324679,
+            49.250002043868655,
+            49.64860874376466,
+            50.08139792917399,
+            50.46653208175001,
+            50.831962416175394,
+            51.17768355703647,
+            51.504232410216204,
+            51.81216737123744,
+            52.102079581385176,
+            52.37459714762051,
+            52.65070818716944
+          ]
+        },
+        {
+          "id": "e2",
+          "kind": "curve",
+          "label": "black \u00b1 SD (n=9)",
+          "legend": "black \u00b1 SD (n=9)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "triangle_left",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            36.0
+          ],
+          "y": [
+            41.14880752435337
+          ],
+          "yerr": [
+            13.436345314074572
+          ]
+        },
+        {
+          "id": "e3",
+          "kind": "curve",
+          "label": "white \u00b1 SD (n=9)",
+          "legend": "white \u00b1 SD (n=9)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "triangle_right",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            36.0
+          ],
+          "y": [
+            46.187437017131344
+          ],
+          "yerr": [
+            7.557944239166947
+          ]
+        }
+      ]
+    }
+  ]
+}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">Fig1_2</span>
       <span class="exp">
-<a href="Ripley2000_Fig1_2.svg">svg</a>      </span>
+<a href="Ripley2000_Fig1_2.svg">svg</a><a href="Ripley2000_Fig1_2.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Ripley2000_Fig1_2.svg" alt="Fig1_2">
-    </figure>
+    <figure data-figure="Fig1_2">
+<svg width="504" height="360" viewBox="0 0 504 360" class="sbmlsim-figure" role="img" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>Ripley2000 Fig1_2</title><defs><clipPath id="sbmlsim-9a5b8ce54b80-p0-clip-0"><rect x="64.62" y="0" width="413.81" height="243"/></clipPath><path id="sbmlsim-9a5b8ce54b80-p0-marker-0" d="M-3 0L3 3L3 -3Z" fill="#000000" stroke="#000000" stroke-width="1"/><path id="sbmlsim-9a5b8ce54b80-p0-marker-1" d="M3 0L-3 -3L-3 3Z" fill="#000000" stroke="#000000" stroke-width="1"/><path id="sbmlsim-9a5b8ce54b80-p0-marker-2" d="M-3 0L3 3L3 -3Z" fill="#1f77b4" stroke="#000000" stroke-width="1"/><path id="sbmlsim-9a5b8ce54b80-p0-marker-3" d="M3 0L-3 -3L-3 3Z" fill="#1f77b4" stroke="#000000" stroke-width="1"/></defs><g class="charton-background"><rect x="0" y="0" width="504" height="360" fill="#ffffff"/></g><g class="sbmlsim-figure-title"><text x="279.52" y="25" font-size="25" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1b1f24">Ripley2000 Fig1_2</text></g><svg class="sbmlsim-plot" data-plot="p0" x="8" y="58" width="488" height="294" overflow="visible"><g class="charton-plot" clip-path="url(#sbmlsim-9a5b8ce54b80-p0-clip-0)"><g class="sbmlsim-element sbmlsim-curve" data-element="e0" data-legend="Sim baseline"><g class="charton-mark charton-mark-path"><path d="M83.43 231.95L83.43 231.95L83.43 231.95L83.43 231.95L83.43 231.95L83.43 231.95L83.43 231.95L83.44 231.95L83.58 231.9L84.97 231.44L98.89 226.85L238.04 180.96L459.61 107.87" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e1" data-legend="baseline black ± SD (n=9)"><g class="charton-mark charton-mark-path"><path d="M309.14 194.11L309.14 136.83" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-9a5b8ce54b80-p0-marker-0" x="309.14" y="165.47"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e2" data-legend="baseline white ± SD (n=9)"><g class="charton-mark charton-mark-path"><path d="M309.14 179.79L309.14 124.55" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-9a5b8ce54b80-p0-marker-1" x="309.14" y="152.17"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e3" data-legend="Sim hctz"><g class="charton-mark charton-mark-path"><path d="M83.43 231.95L85.17 231.34L86.49 230.69L88.13 229.64L90.17 228.13L92.6 226.2L95.77 223.59L109.71 211.8L116.75 205.92L123.03 200.78L129.31 195.74L136.64 190.01L144.27 184.22L151.89 178.62L159.3 173.35L166.72 168.23L174.15 163.27L181.57 158.47L189.69 153.39L197.88 148.43L206.07 143.62L214.25 138.96L223.46 133.85L234.21 128.06L246.49 121.64L258.78 115.38L271.06 109.27L284.88 102.54L300.23 95.21L315.58 88.03L330.93 80.97L346.29 74.04L361.64 67.23L377.78 60.19L393.96 53.26L410.14 46.45L426.31 39.76L442.49 33.19L459.61 26.35" fill="none" stroke="#1f77b4" stroke-width="2" stroke-linejoin="round"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e4" data-legend="hctz black ± SD (n=9)"><g class="charton-mark charton-mark-path"><path d="M196.28 116.18L309.14 79.55L422 44.18" fill="none" stroke="#1f77b4" stroke-width="1" stroke-dasharray="3.7 1.6" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-path"><path d="M196.28 140.19L196.28 92.18M309.14 106.14L309.14 52.95M422 77.32L422 11.05" fill="none" stroke="#1f77b4" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-9a5b8ce54b80-p0-marker-2" x="196.28" y="116.18"/><use href="#sbmlsim-9a5b8ce54b80-p0-marker-2" x="309.14" y="79.55"/><use href="#sbmlsim-9a5b8ce54b80-p0-marker-2" x="422" y="44.18"/></g></g><g class="sbmlsim-element sbmlsim-curve" data-element="e5" data-legend="hctz white ± SD (n=9)"><g class="charton-mark charton-mark-path"><path d="M196.28 117.6L309.14 84.66L422 63.95" fill="none" stroke="#1f77b4" stroke-width="1" stroke-dasharray="3.7 1.6" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-path"><path d="M196.28 134.54L196.28 100.65M309.14 104.09L309.14 65.23M422 85.75L422 42.14" fill="none" stroke="#1f77b4" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-mark charton-mark-point"><use href="#sbmlsim-9a5b8ce54b80-p0-marker-3" x="196.28" y="117.6"/><use href="#sbmlsim-9a5b8ce54b80-p0-marker-3" x="309.14" y="84.66"/><use href="#sbmlsim-9a5b8ce54b80-p0-marker-3" x="422" y="63.95"/></g></g></g><g class="charton-axis charton-axis-x" data-axis="x"><g class="charton-axis-line"><path d="M64.62 243L478.42 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M83.43 243L83.43 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M177.47 243L177.47 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M271.52 243L271.52 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M365.57 243L365.57 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M459.61 243L459.61 248" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="83.43" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">0</text><text x="177.47" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">10</text><text x="271.52" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">20</text><text x="365.57" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">30</text><text x="459.61" y="251" font-size="15" fill="#3b424d" text-anchor="middle" dominant-baseline="hanging">40</text></g><g class="charton-axis-title"><text x="271.52" y="276" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="hanging">time [h]</text></g></g><g class="charton-axis charton-axis-y" data-axis="y"><g class="charton-axis-line"><path d="M64.62 0L64.62 243" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick"><path d="M64.62 231.95L59.62 231.95" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M64.62 175.95L59.62 175.95" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M64.62 119.95L59.62 119.95" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M64.62 63.95L59.62 63.95" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/><path d="M64.62 7.94L59.62 7.94" fill="none" stroke="#3b424d" stroke-width="1" stroke-linejoin="round"/></g><g class="charton-tick-label"><text x="56.62" y="231.95" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">0</text><text x="56.62" y="175.95" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">100</text><text x="56.62" y="119.95" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">200</text><text x="56.62" y="63.95" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">300</text><text x="56.62" y="7.94" font-size="15" fill="#3b424d" text-anchor="end" dominant-baseline="central">400</text></g><g class="charton-axis-title"><text x="9" y="121.5" font-size="18" font-weight="bold" fill="#1b1f24" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 9 121.5)">Urine Sodium [mmol]</text></g></g></svg><g class="sbmlsim-legend" data-plot="p0"><rect class="sbmlsim-legend-frame" x="78.62" y="64" width="164.57" height="108" rx="2" fill="#ffffff" fill-opacity="0.85" stroke="#e3e6ea" stroke-width="1"/><g class="sbmlsim-legend-entry" data-legend="Sim baseline"><g class="sbmlsim-legend-swatch" transform="translate(84.62 78)"><path d="M0 0L24 0" fill="none" stroke="#000000" stroke-width="2"/></g><text class="sbmlsim-legend-label" x="114.62" y="78" font-size="10" fill="#1b1f24" dominant-baseline="central">Sim baseline</text></g><g class="sbmlsim-legend-entry" data-legend="baseline black ± SD (n=9)"><g class="sbmlsim-legend-swatch" transform="translate(84.62 94)"><path d="M0 0L24 0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.7 1.6"/><path d="M12 -5.5L12 5.5" fill="none" stroke="#000000" stroke-width="1"/><path d="M9 0L15 3L15 -3Z" fill="#000000" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="114.62" y="94" font-size="10" fill="#1b1f24" dominant-baseline="central">baseline black ± SD (n=9)</text></g><g class="sbmlsim-legend-entry" data-legend="baseline white ± SD (n=9)"><g class="sbmlsim-legend-swatch" transform="translate(84.62 110)"><path d="M0 0L24 0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.7 1.6"/><path d="M12 -5.5L12 5.5" fill="none" stroke="#000000" stroke-width="1"/><path d="M15 0L9 -3L9 3Z" fill="#000000" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="114.62" y="110" font-size="10" fill="#1b1f24" dominant-baseline="central">baseline white ± SD (n=9)</text></g><g class="sbmlsim-legend-entry" data-legend="Sim hctz"><g class="sbmlsim-legend-swatch" transform="translate(84.62 126)"><path d="M0 0L24 0" fill="none" stroke="#1f77b4" stroke-width="2"/></g><text class="sbmlsim-legend-label" x="114.62" y="126" font-size="10" fill="#1b1f24" dominant-baseline="central">Sim hctz</text></g><g class="sbmlsim-legend-entry" data-legend="hctz black ± SD (n=9)"><g class="sbmlsim-legend-swatch" transform="translate(84.62 142)"><path d="M0 0L24 0" fill="none" stroke="#1f77b4" stroke-width="1" stroke-dasharray="3.7 1.6"/><path d="M12 -5.5L12 5.5" fill="none" stroke="#1f77b4" stroke-width="1"/><path d="M9 0L15 3L15 -3Z" fill="#1f77b4" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="114.62" y="142" font-size="10" fill="#1b1f24" dominant-baseline="central">hctz black ± SD (n=9)</text></g><g class="sbmlsim-legend-entry" data-legend="hctz white ± SD (n=9)"><g class="sbmlsim-legend-swatch" transform="translate(84.62 158)"><path d="M0 0L24 0" fill="none" stroke="#1f77b4" stroke-width="1" stroke-dasharray="3.7 1.6"/><path d="M12 -5.5L12 5.5" fill="none" stroke="#1f77b4" stroke-width="1"/><path d="M15 0L9 -3L9 3Z" fill="#1f77b4" stroke="#000000" stroke-width="1"/></g><text class="sbmlsim-legend-label" x="114.62" y="158" font-size="10" fill="#1b1f24" dominant-baseline="central">hctz white ± SD (n=9)</text></g></g></svg>
+  <script type="application/json" data-figure-spec="Fig1_2">{
+  "contract": "figure/1",
+  "width": 504.0,
+  "height": 360.0,
+  "title": "Ripley2000 Fig1_2",
+  "fonts": {
+    "title": 25.0,
+    "label": 18.0,
+    "tick": 15.0,
+    "tick_y": 15.0,
+    "legend": 10.0,
+    "title_weight": "bold",
+    "label_weight": "bold"
+  },
+  "grid": {
+    "rows": 1,
+    "columns": 1,
+    "wspace": 0.3,
+    "hspace": 0.3
+  },
+  "legend": {
+    "scope": "plot",
+    "position": "inside"
+  },
+  "plots": [
+    {
+      "id": "p0",
+      "row": 0,
+      "column": 0,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time",
+        "unit": "h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "Urine Sodium",
+        "unit": "mmol",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e0",
+          "kind": "curve",
+          "label": "Sim baseline",
+          "legend": "Sim baseline",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            1.4796213979526984e-12,
+            1.4797693600924936e-08,
+            1.6275983339619478e-07,
+            1.6423812313488932e-06,
+            1.6438595210875878e-05,
+            0.00016440073500614572,
+            0.0016440221329588442,
+            0.01644023611248583,
+            0.16440237590775567,
+            1.6440237738604542,
+            16.440237753387436,
+            40.0
+          ],
+          "y": [
+            0.0,
+            8.195780735821567e-12,
+            8.196600313895151e-08,
+            9.015440767211082e-07,
+            9.097324812542678e-06,
+            9.105513217075836e-05,
+            0.0009106332057529151,
+            0.009106413941574484,
+            0.09106422129979015,
+            0.910642294881947,
+            9.106423030703516,
+            91.06423038891919,
+            221.56426629573713
+          ]
+        },
+        {
+          "id": "e1",
+          "kind": "curve",
+          "label": "baseline black \u00b1 SD (n=9)",
+          "legend": "baseline black \u00b1 SD (n=9)",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "triangle_left",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            24.0
+          ],
+          "y": [
+            118.721461187214
+          ],
+          "yerr": [
+            51.141552511416
+          ]
+        },
+        {
+          "id": "e2",
+          "kind": "curve",
+          "label": "baseline white \u00b1 SD (n=9)",
+          "legend": "baseline white \u00b1 SD (n=9)",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "triangle_right",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            24.0
+          ],
+          "y": [
+            142.465753424657
+          ],
+          "yerr": [
+            49.315068493151
+          ]
+        },
+        {
+          "id": "e3",
+          "kind": "curve",
+          "label": "Sim hctz",
+          "legend": "Sim hctz",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            0.18545495777426407,
+            0.32622539602032463,
+            0.5001586276543659,
+            0.71758357080735,
+            0.975880224982895,
+            1.3121806395762452,
+            2.7953609206247214,
+            3.543763754024331,
+            4.211453818913411,
+            4.879143883802493,
+            5.658182508403117,
+            6.469111444041359,
+            7.280040379679601,
+            8.0673336968183,
+            8.856779339443404,
+            9.64622498206851,
+            10.435670624693616,
+            11.299222467049887,
+            12.169789551520086,
+            13.040356635990284,
+            13.910923720460481,
+            14.890311690489453,
+            16.03297654024588,
+            17.338948637322623,
+            18.644920734399378,
+            19.950892831476136,
+            21.420111440687485,
+            23.05257656203343,
+            24.685041683379374,
+            26.31750680472532,
+            27.949971926071264,
+            29.58243704741721,
+            31.299047138199732,
+            33.01901951347463,
+            34.73899188874953,
+            36.45896426402443,
+            38.17893663929933,
+            40.0
+          ],
+          "y": [
+            0.0,
+            1.1018381561903243,
+            2.2648036414392085,
+            4.127691903271026,
+            6.826477695068657,
+            10.277766800380151,
+            14.943372177708468,
+            35.984606617102905,
+            46.48031441939666,
+            55.670458207665654,
+            64.66550596305157,
+            74.8946260097699,
+            85.22891259920836,
+            95.24107565239694,
+            104.65496581004697,
+            113.79622252314002,
+            122.64684767379721,
+            131.21854523502196,
+            140.29319758935705,
+            149.1453205967028,
+            157.72587021720642,
+            166.06161688514132,
+            175.17939719861323,
+            185.51429296205927,
+            196.98686062121442,
+            208.15635377671867,
+            219.0717106750147,
+            231.09376310879858,
+            244.17592072707953,
+            257.00212803471385,
+            269.59529929172504,
+            281.96970327871844,
+            294.13417675289287,
+            306.7054751681523,
+            319.07982424225116,
+            331.2368391701504,
+            343.1813873682052,
+            354.91924245658134,
+            367.1294090067855
+          ]
+        },
+        {
+          "id": "e4",
+          "kind": "curve",
+          "label": "hctz black \u00b1 SD (n=9)",
+          "legend": "hctz black \u00b1 SD (n=9)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "triangle_left",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0,
+            24.0,
+            36.0
+          ],
+          "y": [
+            206.72268907563,
+            272.146118721461,
+            335.294117647058
+          ],
+          "yerr": [
+            42.857142857143,
+            47.488584474886,
+            59.16790004650166
+          ]
+        },
+        {
+          "id": "e5",
+          "kind": "curve",
+          "label": "hctz white \u00b1 SD (n=9)",
+          "legend": "hctz white \u00b1 SD (n=9)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "triangle_right",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0,
+            24.0,
+            36.0
+          ],
+          "y": [
+            204.201680672268,
+            263.013698630136,
+            299.999999999999
+          ],
+          "yerr": [
+            30.252100840337,
+            34.703196347033,
+            38.932383973009344
+          ]
+        }
+      ]
+    }
+  ]
+}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -611,8 +1306,8 @@ if __name__ == &#34;__main__&#34;:
 <footer>
 <a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/hctz/experiments/studies/ripley2000.py" title="../../../src/pkdb_models/models/hctz/experiments/studies/ripley2000.py">ripley2000.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -726,14 +1421,31 @@ if __name__ == &#34;__main__&#34;:
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

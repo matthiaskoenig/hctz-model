@@ -8,11 +8,21 @@ activities of OAT1 and MRP4 and the reference physiology of the library,
 with bounds of +-15 % around their value (a severity, 0 in the healthy
 individual, from 0 to 15 % of its scale). A model of the library has
 hundreds of parameters, most of them initial assignments of the covariates,
-which an analysis of all constant parameters would vary as well. The
-analyses are run as a script, the local analysis by default:
+which an analysis of all constant parameters would vary as well.
 
-    python -m pkdb_models.models.hctz.sensitivity.sensitivity_analysis
-    python -m pkdb_models.models.hctz.sensitivity.sensitivity_analysis local sampling
+The analyses are two, and both are global over the four groups: `sampling`,
+the Latin hypercube with the correlations of its points, and `chaos`, the
+indices of a polynomial chaos expansion fitted on such a hypercube, which
+gives the first order and total indices of the 22 parameters from 2048
+points instead of the 98304 simulations of the Saltelli design of a Sobol
+analysis. A local analysis of one parameter at a time says nothing about the
+interactions of the parameters of this model and the FAST and Sobol designs
+cost an order of magnitude more than the expansion for the same indices, so
+the model runs neither. Both analyses are the default; the model object
+declares the runner (`sensitivities`), which the command of pkpdsim runs:
+
+    run_sensitivity pkdb_models.models.hctz
+    run_sensitivity pkdb_models.models.hctz sampling --workers 8
 
 The analyses run on `sbmlsim.sensitivity.runner.SensitivityRunner`, which writes the
 table of the parameters into `results/sensitivity` of the model and the tables
@@ -44,17 +54,16 @@ from collections.abc import Callable, Mapping
 
 import numpy as np
 from pkpdsim.pbpk import Equilibration
-from pkpdsim.sensitivity import NonzeroLocalAnalysis, library_parameters, max_after_dose
+from pkpdsim.sensitivity import library_parameters, max_after_dose
 from pkpdutils import NCAOptions
 from sbmlsim import Q
 from sbmlsim.sensitivity.parameters import SensitivityParameter
 from sbmlsim.sensitivity.runner import (
-    FastAnalysis,
+    ChaosAnalysis,
     SamplingAnalysis,
     SensitivityGroup,
     SensitivityOutput,
     SensitivityRunner,
-    SobolAnalysis,
 )
 from sbmlsim.simulation import PK, Change, Custom, Formula, Simulation
 
@@ -275,7 +284,7 @@ def sensitivity_parameters() -> list[SensitivityParameter]:
     )
 
 
-#: the analyses of the script, with their groups and numbers of samples
+#: the analyses of the model, with their groups and numbers of samples
 SENSITIVITY = SensitivityRunner(
     project=MODEL,
     out=MODEL.results_dir / "sensitivity",
@@ -283,14 +292,8 @@ SENSITIVITY = SensitivityRunner(
     outputs=OUTPUTS,
     observables=OBSERVABLES,
     analyses={
-        "local": NonzeroLocalAnalysis(groups=SENSITIVITY_GROUPS[:1], delta=0.01),
         "sampling": SamplingAnalysis(groups=SENSITIVITY_GROUPS, n=1000),
-        "fast": FastAnalysis(groups=SENSITIVITY_GROUPS[:1], n=1000),
-        "sobol": SobolAnalysis(groups=SENSITIVITY_GROUPS[:1], n=4096),
+        "chaos": ChaosAnalysis(groups=SENSITIVITY_GROUPS, n=2048),
     },
-    default=("local",),
+    default=("sampling", "chaos"),
 )
-
-
-if __name__ == "__main__":
-    SENSITIVITY.main()

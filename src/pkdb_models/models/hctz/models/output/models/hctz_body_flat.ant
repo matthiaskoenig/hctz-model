@@ -334,15 +334,15 @@ model *hctz_body()
   GO__Cpl_hctz has mM;
   GO__Cti_hctz = 0;
   GO__Cti_hctz has mM;
-  FLUID__na = 139.941046660775;
+  FLUID__na = 139.941051142325;
   FLUID__na has mM;
-  FLUID__na_loop = 140.295139436904;
+  FLUID__na_loop = 140.295116972459;
   FLUID__na_loop has mM;
   FLUID__na_urine = 0;
   FLUID__na_urine has mmole;
-  FLUID__cl = 102.375558447522;
+  FLUID__cl = 102.376241960077;
   FLUID__cl has mM;
-  FLUID__cl_loop = 100.142772655399;
+  FLUID__cl_loop = 100.139429695792;
   FLUID__cl_loop has mM;
   FLUID__cl_urine = 0;
   FLUID__cl_urine has mmole;
@@ -562,7 +562,7 @@ model *hctz_body()
   Vgo has litre;
   f_vas_go = 0.0004 dimensionless*Vblood/Vgo;
   f_vas_go has dimensionless;
-  FLUID__f_ECF_start = 0.999840620430365;
+  FLUID__f_ECF_start = 0.999840632549689;
   FLUID__f_ECF_start has dimensionless;
   FLUID__ECF_ref has litre;
   FLUID__H2O_UPTAKE has l_per_min;
@@ -901,15 +901,15 @@ model *hctz_body()
   fu_hctz has dimensionless;
   f_reabsorbed_hctz = 0;
   f_reabsorbed_hctz has dimensionless;
-  Kp_hctz = 1.36015667679099;
+  Kp_hctz = 1.37477667260178;
   Kp_hctz has dimensionless;
-  ftissue_hctz = 0.0317692988614749;
+  ftissue_hctz = 0.0296173265675948;
   ftissue_hctz has l_per_min;
   Vti_total_ref_hctz = 35.5281724463884;
   Vti_total_ref_hctz has litre;
   k_bile = 0.01;
   k_bile has per_min;
-  ka_hctz = 0.307841020366845;
+  ka_hctz = 0.304820535650641;
   ka_hctz has per_hr;
   FED = 0;
   FED has dimensionless;
@@ -922,7 +922,7 @@ model *hctz_body()
   Kiv_hctz has per_min;
   PODOSE_hctz = 0;
   PODOSE_hctz has mg;
-  Ka_dis_hctz = 1.46649187054811;
+  Ka_dis_hctz = 1.52257558547455;
   Ka_dis_hctz has per_hr;
   SOLDOSE_hctz = 0;
   SOLDOSE_hctz has mg;
@@ -988,7 +988,7 @@ model *hctz_body()
   KI__f_tubular = 1;
   KI__f_tubular has dimensionless;
   Rurine_hctz has mmole_per_min;
-  KI__HCTZUP_k = 0.362349245398128;
+  KI__HCTZUP_k = 0.362307377332097;
   KI__HCTZUP_k has per_min;
   KI__HCTZSEC_k = 10;
   KI__HCTZSEC_k has l_per_min;
@@ -1060,7 +1060,7 @@ model *hctz_body()
   PA__PS_hctz = ftissue_hctz*Vpa*(1 dimensionless - f_vas_pa)/Vti_total_ref_hctz;
   PA__PS_hctz has l_per_min;
   PA__Cu_ti_hctz has mM;
-  MU__kps_hctz = 0.0215555200253895;
+  MU__kps_hctz = 0.021790232300119;
   MU__kps_hctz has per_min;
   MU__PS_hctz = MU__kps_hctz*Vmu;
   MU__PS_hctz has l_per_min;
@@ -1099,12 +1099,12 @@ model *hctz_body()
   FLUID__Mr_cl = 35.45;
   FLUID__Mr_cl has g_per_mole;
   FLUID__vin_na has mmole_per_min;
-  FLUID__k_na = 0.00065800648455606;
+  FLUID__k_na = 0.000658030345475343;
   FLUID__k_na has l_per_min;
   FLUID__na_ref = 140;
   FLUID__na_ref has mM;
   FLUID__vin_cl has mmole_per_min;
-  FLUID__k_cl = 0.00376049881572118;
+  FLUID__k_cl = 0.00376561783985886;
   FLUID__k_cl has l_per_min;
   FLUID__cl_ref = 102;
   FLUID__cl_ref has mM;
@@ -1116,11 +1116,11 @@ model *hctz_body()
   FLUID__counter_gamma has dimensionless;
   FLUID__f_h2o_max = 0.3;
   FLUID__f_h2o_max has dimensionless;
-  FLUID__E50_hctz_nacl = 7.47394627108756e-05;
+  FLUID__E50_hctz_nacl = 7.44909490761744e-05;
   FLUID__E50_hctz_nacl has mM;
-  FLUID__Emax_hctz_na = 1.82023051317122;
+  FLUID__Emax_hctz_na = 1.81903476964787;
   FLUID__Emax_hctz_na has dimensionless;
-  FLUID__Emax_hctz_cl = 0.511521048025687;
+  FLUID__Emax_hctz_cl = 0.510123336583211;
   FLUID__Emax_hctz_cl has dimensionless;
   FLUID__vout_na has mg_per_min;
   FLUID__vout_cl has mg_per_min;
@@ -1139,7 +1139,7 @@ model *hctz_body()
   var PA__Cu_ti_hctz, MU__Cu_ti_hctz, SK__Cu_ti_hctz, Cout_ad_hctz, AD__Cu_ti_hctz;
   var Cout_bo_hctz, BO__Cu_ti_hctz, Cout_go_hctz, GO__Cu_ti_hctz, FLUID__GFR_base;
   var FLUID__bp_systolic, FLUID__bp_diastolic, FLUID__bp_mean, FLUID__vin_na;
-  var FLUID__vin_cl, FLUID__k_h2o, FLUID__vout_na, FLUID__vout_cl, FLUID__hctz_urine_excretion;
+  var FLUID__vin_cl, FLUID__vout_na, FLUID__vout_cl, FLUID__hctz_urine_excretion;
   const Var_pl, Var, HCT, Var_bc, Var_pl_hctz, BP_hctz, Vve_pl, Vve, Vve_bc;
   const Vve_pl_hctz, Vpo_pl, Vpo, Vpo_bc, Vpo_pl_hctz, Vurine, Vfeces, Vbile;
   const LU__Vpl, Vlu, f_vas_lu, LU__Vti, LU__Vpl_hctz, HE__Vpl, Vhe, f_vas_he;
@@ -1191,8 +1191,8 @@ model *hctz_body()
   const MU__PS_hctz, SK__PS_hctz, AD__PS_hctz, BO__PS_hctz, GO__PS_hctz, FLUID__f_TBW;
   const FLUID__f_ECF, FLUID__Psys_ref, FLUID__Pdia_ref, FLUID__Mr_nacl, FLUID__Mr_na;
   const FLUID__Mr_cl, FLUID__k_na, FLUID__na_ref, FLUID__k_cl, FLUID__cl_ref;
-  const FLUID__vin_h2o, FLUID__counter_gamma, FLUID__f_h2o_max, FLUID__E50_hctz_nacl;
-  const FLUID__Emax_hctz_na, FLUID__Emax_hctz_cl;
+  const FLUID__vin_h2o, FLUID__k_h2o, FLUID__counter_gamma, FLUID__f_h2o_max;
+  const FLUID__E50_hctz_nacl, FLUID__Emax_hctz_na, FLUID__Emax_hctz_cl;
 
   // Unit definitions:
   unit cm = 0.01 metre;
@@ -1365,10 +1365,12 @@ model *hctz_body()
   FLUID__ECF is "extracellular fluid (ECF)";
   FLUID__f_ECF_start is "extracellular fluid at the start over its reference";
   FLUID__ECF_ref is "Reference extracellular fluid volume (ECF)";
+  FLUID__H2O_UPTAKE is "water uptake (counter-regulated)";
   FLUID__vout_h2o is "H2O loss without urine";
   FLUID__GFR is "glomerular filtration rate";
   FLUID__h2o_reabsorption is "H2O reabsorption from the renal tubule";
   FLUID__Vloop is "renal tubule";
+  FLUID__diuresis is "urine flow (diuresis)";
   FLUID__Vurine is "urine";
   FLUID__Vki is "kidney";
   Car_hctz is "hydrochlorothiazide (arterial plasma)";
@@ -1729,10 +1731,21 @@ model *hctz_body()
   FLUID__Mr_na is "Molecular weight sodium";
   FLUID__Mr_cl is "Molecular weight chloride";
   FLUID__vin_na is "Na uptake via food";
+  FLUID__k_na is "sodium excretion constant (urine)";
+  FLUID__na_ref is "reference sodium concentration";
   FLUID__vin_cl is "Cl uptake via food";
+  FLUID__k_cl is "chloride excretion constant (urine)";
+  FLUID__cl_ref is "reference chloride concentration";
   FLUID__vin_h2o is "H2O uptake via food";
+  FLUID__k_h2o is "baseline fractional excretion of water";
+  FLUID__counter_gamma is "exponent of the counter-regulation";
   FLUID__NA_EXCRETION is "Na excretion urine";
   FLUID__f_h2o_max is "maximal fractional excretion of water";
+  FLUID__E50_hctz_nacl is "EC50 of HCTZ on the sodium and chloride excretion";
+  FLUID__Emax_hctz_na is "Emax of HCTZ on the sodium excretion";
+  FLUID__Emax_hctz_cl is "Emax of HCTZ on the chloride excretion";
+  FLUID__vout_na is "sodium excretion rate (mass)";
+  FLUID__vout_cl is "chloride excretion rate (mass)";
   FLUID__CL_EXCRETION is "Cl excretion urine";
   FLUID__hctz_urine_excretion is "HCTZ concentration in excreted urine";
   LU__J_in_ve_pl_hctz is "inflow hctz from venous pool";
@@ -1941,9 +1954,12 @@ model *hctz_body()
   FLUID__ECF.sboTerm = 290
   FLUID__f_ECF_start.sboTerm = 2
   FLUID__ECF_ref.sboTerm = 2
+  FLUID__H2O_UPTAKE.sboTerm = 2
   FLUID__vout_h2o.sboTerm = 2
+  FLUID__GFR.sboTerm = 2
   FLUID__h2o_reabsorption.sboTerm = 2
   FLUID__Vloop.sboTerm = 290
+  FLUID__diuresis.sboTerm = 2
   FLUID__Vurine.sboTerm = 290
   FLUID__Vki.sboTerm = 290
   Car_hctz.sboTerm = 247
@@ -2305,14 +2321,22 @@ model *hctz_body()
   FLUID__Mr_cl.sboTerm = 647
   FLUID__vin_na.sboTerm = 2
   FLUID__k_na.sboTerm = 9
+  FLUID__na_ref.sboTerm = 472
   FLUID__vin_cl.sboTerm = 2
   FLUID__k_cl.sboTerm = 9
+  FLUID__cl_ref.sboTerm = 472
   FLUID__vin_h2o.sboTerm = 2
+  FLUID__k_h2o.sboTerm = 2
+  FLUID__counter_gamma.sboTerm = 2
   FLUID__NA_EXCRETION.sboTerm = 655
+  FLUID__f_h2o_max.sboTerm = 2
   FLUID__E50_hctz_nacl.sboTerm = 287
   FLUID__Emax_hctz_na.sboTerm = 2
   FLUID__Emax_hctz_cl.sboTerm = 2
+  FLUID__vout_na.sboTerm = 2
+  FLUID__vout_cl.sboTerm = 2
   FLUID__CL_EXCRETION.sboTerm = 655
+  FLUID__hctz_urine_excretion.sboTerm = 472
   LU__J_in_ve_pl_hctz.sboTerm = 655
   LU__J_out_pl_hctz.sboTerm = 655
   LU__J_ti_hctz.sboTerm = 655
@@ -3036,418 +3060,418 @@ model *hctz_body()
                     "https://identifiers.org/pubchem.compound:3639",
                     "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                     "https://identifiers.org/snomedct:387525002",
-                    "COB_0000013"
+                    "https://bioregistry.io/COB:0000013"
   Cve_hctz identity "https://bioregistry.io/PBPKO:00549",
                     "https://identifiers.org/ncit:C29098",
                     "https://identifiers.org/CHEBI:5778",
                     "https://identifiers.org/pubchem.compound:3639",
                     "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                     "https://identifiers.org/snomedct:387525002",
-                    "COB_0000013"
+                    "https://bioregistry.io/COB:0000013"
   Cpo_hctz identity "https://bioregistry.io/PBPKO:00549",
                     "https://identifiers.org/ncit:C29098",
                     "https://identifiers.org/CHEBI:5778",
                     "https://identifiers.org/pubchem.compound:3639",
                     "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                     "https://identifiers.org/snomedct:387525002",
-                    "COB_0000013"
+                    "https://bioregistry.io/COB:0000013"
   Aurine_hctz identity "https://bioregistry.io/PBPKO:00274",
                        "https://identifiers.org/ncit:C29098",
                        "https://identifiers.org/CHEBI:5778",
                        "https://identifiers.org/pubchem.compound:3639",
                        "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                        "https://identifiers.org/snomedct:387525002",
-                       "COB_0000013"
+                       "https://bioregistry.io/COB:0000013"
   Afeces_hctz identity "https://bioregistry.io/PBPKO:00275",
                        "https://identifiers.org/ncit:C29098",
                        "https://identifiers.org/CHEBI:5778",
                        "https://identifiers.org/pubchem.compound:3639",
                        "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                        "https://identifiers.org/snomedct:387525002",
-                       "COB_0000013"
+                       "https://bioregistry.io/COB:0000013"
   Cbile_hctz identity "https://bioregistry.io/PBPKO:06048",
                       "https://identifiers.org/ncit:C29098",
                       "https://identifiers.org/CHEBI:5778",
                       "https://identifiers.org/pubchem.compound:3639",
                       "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                       "https://identifiers.org/snomedct:387525002",
-                      "COB_0000013"
+                      "https://bioregistry.io/COB:0000013"
   LU__Cpl_hctz identity "https://bioregistry.io/PBPKO:00549",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   LU__Cti_hctz identity "https://bioregistry.io/PBPKO:00543",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   HE__Cpl_hctz identity "https://bioregistry.io/PBPKO:00549",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   HE__Cti_hctz identity "https://bioregistry.io/PBPKO:00616",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   BR__Cpl_hctz identity "https://bioregistry.io/PBPKO:00549",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   BR__Cti_hctz identity "https://bioregistry.io/PBPKO:00540",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   LI__Cpl_hctz identity "https://bioregistry.io/PBPKO:00549",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   LI__Cti_hctz identity "https://bioregistry.io/PBPKO:00539",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   KI__Cpl_hctz identity "https://bioregistry.io/PBPKO:00549",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   KI__Cis_hctz identity "https://bioregistry.io/PBPKO:00541",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   KI__Cic_hctz identity "https://bioregistry.io/PBPKO:00541",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   ST__Cpl_hctz identity "https://bioregistry.io/PBPKO:00549",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   ST__Cti_hctz identity "https://bioregistry.io/PBPKO:06041",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   GU__Cpl_hctz identity "https://bioregistry.io/PBPKO:00549",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   GU__Cti_hctz identity "https://bioregistry.io/PBPKO:06042",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   GU__Clumen_st_hctz identity "https://bioregistry.io/PBPKO:06047",
                               "https://identifiers.org/ncit:C29098",
                               "https://identifiers.org/CHEBI:5778",
                               "https://identifiers.org/pubchem.compound:3639",
                               "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                               "https://identifiers.org/snomedct:387525002",
-                              "COB_0000013"
+                              "https://bioregistry.io/COB:0000013"
   GU__Clumen_du_hctz identity "https://bioregistry.io/PBPKO:06047",
                               "https://identifiers.org/ncit:C29098",
                               "https://identifiers.org/CHEBI:5778",
                               "https://identifiers.org/pubchem.compound:3639",
                               "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                               "https://identifiers.org/snomedct:387525002",
-                              "COB_0000013"
+                              "https://bioregistry.io/COB:0000013"
   GU__Clumen_jej1_hctz identity "https://bioregistry.io/PBPKO:06047",
                                 "https://identifiers.org/ncit:C29098",
                                 "https://identifiers.org/CHEBI:5778",
                                 "https://identifiers.org/pubchem.compound:3639",
                                 "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                                 "https://identifiers.org/snomedct:387525002",
-                                "COB_0000013"
+                                "https://bioregistry.io/COB:0000013"
   GU__Clumen_jej2_hctz identity "https://bioregistry.io/PBPKO:06047",
                                 "https://identifiers.org/ncit:C29098",
                                 "https://identifiers.org/CHEBI:5778",
                                 "https://identifiers.org/pubchem.compound:3639",
                                 "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                                 "https://identifiers.org/snomedct:387525002",
-                                "COB_0000013"
+                                "https://bioregistry.io/COB:0000013"
   GU__Clumen_ile1_hctz identity "https://bioregistry.io/PBPKO:06047",
                                 "https://identifiers.org/ncit:C29098",
                                 "https://identifiers.org/CHEBI:5778",
                                 "https://identifiers.org/pubchem.compound:3639",
                                 "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                                 "https://identifiers.org/snomedct:387525002",
-                                "COB_0000013"
+                                "https://bioregistry.io/COB:0000013"
   GU__Clumen_ile2_hctz identity "https://bioregistry.io/PBPKO:06047",
                                 "https://identifiers.org/ncit:C29098",
                                 "https://identifiers.org/CHEBI:5778",
                                 "https://identifiers.org/pubchem.compound:3639",
                                 "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                                 "https://identifiers.org/snomedct:387525002",
-                                "COB_0000013"
+                                "https://bioregistry.io/COB:0000013"
   GU__Clumen_cae_hctz identity "https://bioregistry.io/PBPKO:06047",
                                "https://identifiers.org/ncit:C29098",
                                "https://identifiers.org/CHEBI:5778",
                                "https://identifiers.org/pubchem.compound:3639",
                                "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                                "https://identifiers.org/snomedct:387525002",
-                               "COB_0000013"
+                               "https://bioregistry.io/COB:0000013"
   GU__Clumen_asc_hctz identity "https://bioregistry.io/PBPKO:06047",
                                "https://identifiers.org/ncit:C29098",
                                "https://identifiers.org/CHEBI:5778",
                                "https://identifiers.org/pubchem.compound:3639",
                                "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                                "https://identifiers.org/snomedct:387525002",
-                               "COB_0000013"
+                               "https://bioregistry.io/COB:0000013"
   GU__Clumen_tra_hctz identity "https://bioregistry.io/PBPKO:06047",
                                "https://identifiers.org/ncit:C29098",
                                "https://identifiers.org/CHEBI:5778",
                                "https://identifiers.org/pubchem.compound:3639",
                                "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                                "https://identifiers.org/snomedct:387525002",
-                               "COB_0000013"
+                               "https://bioregistry.io/COB:0000013"
   GU__Clumen_des_hctz identity "https://bioregistry.io/PBPKO:06047",
                                "https://identifiers.org/ncit:C29098",
                                "https://identifiers.org/CHEBI:5778",
                                "https://identifiers.org/pubchem.compound:3639",
                                "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                                "https://identifiers.org/snomedct:387525002",
-                               "COB_0000013"
+                               "https://bioregistry.io/COB:0000013"
   GU__Clumen_sig_hctz identity "https://bioregistry.io/PBPKO:06047",
                                "https://identifiers.org/ncit:C29098",
                                "https://identifiers.org/CHEBI:5778",
                                "https://identifiers.org/pubchem.compound:3639",
                                "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                                "https://identifiers.org/snomedct:387525002",
-                               "COB_0000013"
+                               "https://bioregistry.io/COB:0000013"
   GU__Clumen_rec_hctz identity "https://bioregistry.io/PBPKO:06047",
                                "https://identifiers.org/ncit:C29098",
                                "https://identifiers.org/CHEBI:5778",
                                "https://identifiers.org/pubchem.compound:3639",
                                "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                                "https://identifiers.org/snomedct:387525002",
-                               "COB_0000013"
+                               "https://bioregistry.io/COB:0000013"
   GU__Asolid_du_hctz identity "https://bioregistry.io/PBPKO:06009",
                               "https://identifiers.org/ncit:C29098",
                               "https://identifiers.org/CHEBI:5778",
                               "https://identifiers.org/pubchem.compound:3639",
                               "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                               "https://identifiers.org/snomedct:387525002",
-                              "COB_0000013"
+                              "https://bioregistry.io/COB:0000013"
   GU__Asolid_jej1_hctz identity "https://bioregistry.io/PBPKO:06009",
                                 "https://identifiers.org/ncit:C29098",
                                 "https://identifiers.org/CHEBI:5778",
                                 "https://identifiers.org/pubchem.compound:3639",
                                 "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                                 "https://identifiers.org/snomedct:387525002",
-                                "COB_0000013"
+                                "https://bioregistry.io/COB:0000013"
   GU__Asolid_jej2_hctz identity "https://bioregistry.io/PBPKO:06009",
                                 "https://identifiers.org/ncit:C29098",
                                 "https://identifiers.org/CHEBI:5778",
                                 "https://identifiers.org/pubchem.compound:3639",
                                 "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                                 "https://identifiers.org/snomedct:387525002",
-                                "COB_0000013"
+                                "https://bioregistry.io/COB:0000013"
   GU__Asolid_ile1_hctz identity "https://bioregistry.io/PBPKO:06009",
                                 "https://identifiers.org/ncit:C29098",
                                 "https://identifiers.org/CHEBI:5778",
                                 "https://identifiers.org/pubchem.compound:3639",
                                 "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                                 "https://identifiers.org/snomedct:387525002",
-                                "COB_0000013"
+                                "https://bioregistry.io/COB:0000013"
   GU__Asolid_ile2_hctz identity "https://bioregistry.io/PBPKO:06009",
                                 "https://identifiers.org/ncit:C29098",
                                 "https://identifiers.org/CHEBI:5778",
                                 "https://identifiers.org/pubchem.compound:3639",
                                 "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                                 "https://identifiers.org/snomedct:387525002",
-                                "COB_0000013"
+                                "https://bioregistry.io/COB:0000013"
   GU__Asolid_cae_hctz identity "https://bioregistry.io/PBPKO:06009",
                                "https://identifiers.org/ncit:C29098",
                                "https://identifiers.org/CHEBI:5778",
                                "https://identifiers.org/pubchem.compound:3639",
                                "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                                "https://identifiers.org/snomedct:387525002",
-                               "COB_0000013"
+                               "https://bioregistry.io/COB:0000013"
   GU__Asolid_asc_hctz identity "https://bioregistry.io/PBPKO:06009",
                                "https://identifiers.org/ncit:C29098",
                                "https://identifiers.org/CHEBI:5778",
                                "https://identifiers.org/pubchem.compound:3639",
                                "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                                "https://identifiers.org/snomedct:387525002",
-                               "COB_0000013"
+                               "https://bioregistry.io/COB:0000013"
   GU__Asolid_tra_hctz identity "https://bioregistry.io/PBPKO:06009",
                                "https://identifiers.org/ncit:C29098",
                                "https://identifiers.org/CHEBI:5778",
                                "https://identifiers.org/pubchem.compound:3639",
                                "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                                "https://identifiers.org/snomedct:387525002",
-                               "COB_0000013"
+                               "https://bioregistry.io/COB:0000013"
   GU__Asolid_des_hctz identity "https://bioregistry.io/PBPKO:06009",
                                "https://identifiers.org/ncit:C29098",
                                "https://identifiers.org/CHEBI:5778",
                                "https://identifiers.org/pubchem.compound:3639",
                                "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                                "https://identifiers.org/snomedct:387525002",
-                               "COB_0000013"
+                               "https://bioregistry.io/COB:0000013"
   GU__Asolid_sig_hctz identity "https://bioregistry.io/PBPKO:06009",
                                "https://identifiers.org/ncit:C29098",
                                "https://identifiers.org/CHEBI:5778",
                                "https://identifiers.org/pubchem.compound:3639",
                                "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                                "https://identifiers.org/snomedct:387525002",
-                               "COB_0000013"
+                               "https://bioregistry.io/COB:0000013"
   GU__Asolid_rec_hctz identity "https://bioregistry.io/PBPKO:06009",
                                "https://identifiers.org/ncit:C29098",
                                "https://identifiers.org/CHEBI:5778",
                                "https://identifiers.org/pubchem.compound:3639",
                                "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                                "https://identifiers.org/snomedct:387525002",
-                               "COB_0000013"
+                               "https://bioregistry.io/COB:0000013"
   SP__Cpl_hctz identity "https://bioregistry.io/PBPKO:00549",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   SP__Cti_hctz identity "https://bioregistry.io/PBPKO:06049",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   PA__Cpl_hctz identity "https://bioregistry.io/PBPKO:00549",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   PA__Cti_hctz identity "https://bioregistry.io/PBPKO:00616",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   MU__Cpl_hctz identity "https://bioregistry.io/PBPKO:00549",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   MU__Cti_hctz identity "https://bioregistry.io/PBPKO:00616",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   SK__Cpl_hctz identity "https://bioregistry.io/PBPKO:00549",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   SK__Cti_hctz identity "https://bioregistry.io/PBPKO:00546",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   AD__Cpl_hctz identity "https://bioregistry.io/PBPKO:00549",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   AD__Cti_hctz identity "https://bioregistry.io/PBPKO:00544",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   BO__Cpl_hctz identity "https://bioregistry.io/PBPKO:00549",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   BO__Cti_hctz identity "https://bioregistry.io/PBPKO:00616",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   GO__Cpl_hctz identity "https://bioregistry.io/PBPKO:00549",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   GO__Cti_hctz identity "https://bioregistry.io/PBPKO:00616",
                         "https://identifiers.org/ncit:C29098",
                         "https://identifiers.org/CHEBI:5778",
                         "https://identifiers.org/pubchem.compound:3639",
                         "https://identifiers.org/inchikey:JZUFKLXOESDKRF-UHFFFAOYSA-N",
                         "https://identifiers.org/snomedct:387525002",
-                        "COB_0000013"
+                        "https://bioregistry.io/COB:0000013"
   FLUID__na identity "https://identifiers.org/CHEBI:29101",
-                     "COB_0000013"
+                     "https://bioregistry.io/COB:0000013"
   FLUID__na_loop identity "https://identifiers.org/CHEBI:29101",
-                          "COB_0000013"
+                          "https://bioregistry.io/COB:0000013"
   FLUID__na_urine identity "https://identifiers.org/CHEBI:29101",
-                           "COB_0000013"
+                           "https://bioregistry.io/COB:0000013"
   FLUID__cl identity "https://identifiers.org/CHEBI:17996",
-                     "COB_0000013"
+                     "https://bioregistry.io/COB:0000013"
   FLUID__cl_loop identity "https://identifiers.org/CHEBI:17996",
-                          "COB_0000013"
+                          "https://bioregistry.io/COB:0000013"
   FLUID__cl_urine identity "https://identifiers.org/CHEBI:17996",
-                           "COB_0000013"
+                           "https://bioregistry.io/COB:0000013"
   BW identity "https://bioregistry.io/PBPKO:00008"
   HEIGHT identity "https://bioregistry.io/PBPKO:00009"
   f_renal_function identity "https://bioregistry.io/PBPKO:00006"
@@ -4992,8 +5016,8 @@ model *hctz_body()
   model hasTaxon "https://identifiers.org/taxonomy:9606"
   model hasProperty "https://identifiers.org/mamo:MAMO_0000046",
                     "https://identifiers.org/ncit:C15299"
-  model created "2026-11-20T09:39:56Z"
-  model modified "2026-11-20T09:39:56Z"
+  model created "2026-11-29T11:08:04Z"
+  model modified "2026-11-29T11:08:04Z"
   model creator1.givenName "Amanda"
   model creator1.familyName "Schwaiger"
   model creator1.organization "Charité - Universitätsmedizin Berlin, Charitéplatz 1, 10117 Berlin, Germany"
@@ -8695,71 +8719,503 @@ Basolateral influx between the cell and the interstitium on the unbound concentr
   FLUID__CL_UPTAKE notes "Cl uptake increased when concentrations too low."
 
   // Uncertainty parameters:
-  Kp_hctz.confidenceInterval = {0.56006063334211, 1.87517935496605}
+  Var_pl.range = {0, inf}
+  Var.range = {0, inf}
+  HCT.range = {0, 1}
+  Var_bc.range = {0, inf}
+  Var_pl_hctz.range = {0, inf}
+  BP_hctz.range = {0, inf}
+  Vve_pl.range = {0, inf}
+  Vve.range = {0, inf}
+  Vve_bc.range = {0, inf}
+  Vve_pl_hctz.range = {0, inf}
+  Vpo_pl.range = {0, inf}
+  Vpo.range = {0, inf}
+  Vpo_bc.range = {0, inf}
+  Vpo_pl_hctz.range = {0, inf}
+  Vurine.range = {0, inf}
+  Vfeces.range = {0, inf}
+  Vbile.range = {0, inf}
+  LU__Vpl.range = {0, inf}
+  Vlu.range = {0, inf}
+  f_vas_lu.range = {0, 1}
+  LU__Vti.range = {0, inf}
+  LU__Vpl_hctz.range = {0, inf}
+  HE__Vpl.range = {0, inf}
+  Vhe.range = {0, inf}
+  f_vas_he.range = {0, 1}
+  HE__Vti.range = {0, inf}
+  HE__Vpl_hctz.range = {0, inf}
+  BR__Vpl.range = {0, inf}
+  Vbr.range = {0, inf}
+  f_vas_br.range = {0, 1}
+  BR__Vti.range = {0, inf}
+  BR__Vpl_hctz.range = {0, inf}
+  LI__Vpl.range = {0, inf}
+  Vli.range = {0, inf}
+  f_vas_li.range = {0, 1}
+  LI__Vti.range = {0, inf}
+  f_functional.range = {0, inf}
+  LI__Vpl_hctz.range = {0, inf}
+  KI__Vpl.range = {0, inf}
+  Vki.range = {0, inf}
+  f_vas_ki.range = {0, 1}
+  KI__Vis.range = {0, inf}
+  f_int_ki.range = {0, 1}
+  KI__Vic.range = {0, inf}
+  KI__Vpl_hctz.range = {0, inf}
+  ST__Vpl.range = {0, inf}
+  Vst.range = {0, inf}
+  f_vas_st.range = {0, 1}
+  ST__Vti.range = {0, inf}
+  ST__Vpl_hctz.range = {0, inf}
+  GU__Vpl.range = {0, inf}
+  GU__Vgu.range = {0, inf}
+  GU__f_vas_gu.range = {0, 1}
+  GU__Vti.range = {0, inf}
+  GU__Vlumen_st.range = {0, inf}
+  GU__Vlumen_du.range = {0, inf}
+  GU__Vlumen_jej1.range = {0, inf}
+  GU__Vlumen_jej2.range = {0, inf}
+  GU__Vlumen_ile1.range = {0, inf}
+  GU__Vlumen_ile2.range = {0, inf}
+  GU__Vlumen_cae.range = {0, inf}
+  GU__Vlumen_asc.range = {0, inf}
+  GU__Vlumen_tra.range = {0, inf}
+  GU__Vlumen_des.range = {0, inf}
+  GU__Vlumen_sig.range = {0, inf}
+  GU__Vlumen_rec.range = {0, inf}
+  GU__Vpl_hctz.range = {0, inf}
+  SP__Vpl.range = {0, inf}
+  Vsp.range = {0, inf}
+  f_vas_sp.range = {0, 1}
+  SP__Vti.range = {0, inf}
+  SP__Vpl_hctz.range = {0, inf}
+  PA__Vpl.range = {0, inf}
+  Vpa.range = {0, inf}
+  f_vas_pa.range = {0, 1}
+  PA__Vti.range = {0, inf}
+  PA__Vpl_hctz.range = {0, inf}
+  MU__Vpl.range = {0, inf}
+  Vmu.range = {0, inf}
+  f_vas_mu.range = {0, 1}
+  MU__Vti.range = {0, inf}
+  MU__Vpl_hctz.range = {0, inf}
+  SK__Vpl.range = {0, inf}
+  Vsk.range = {0, inf}
+  f_vas_sk.range = {0, 1}
+  SK__Vti.range = {0, inf}
+  SK__Vpl_hctz.range = {0, inf}
+  AD__Vpl.range = {0, inf}
+  Vad.range = {0, inf}
+  f_vas_ad.range = {0, 1}
+  AD__Vti.range = {0, inf}
+  AD__Vpl_hctz.range = {0, inf}
+  BO__Vpl.range = {0, inf}
+  Vbo.range = {0, inf}
+  f_vas_bo.range = {0, 1}
+  BO__Vti.range = {0, inf}
+  BO__Vpl_hctz.range = {0, inf}
+  GO__Vpl.range = {0, inf}
+  Vgo.range = {0, inf}
+  f_vas_go.range = {0, 1}
+  GO__Vti.range = {0, inf}
+  GO__Vpl_hctz.range = {0, inf}
+  Car_hctz.range = {0, inf}
+  Cve_hctz.range = {0, inf}
+  Cpo_hctz.range = {0, inf}
+  Aurine_hctz.range = {0, inf}
+  Afeces_hctz.range = {0, inf}
+  Cbile_hctz.range = {0, inf}
+  LU__Cpl_hctz.range = {0, inf}
+  LU__Cti_hctz.range = {0, inf}
+  HE__Cpl_hctz.range = {0, inf}
+  HE__Cti_hctz.range = {0, inf}
+  BR__Cpl_hctz.range = {0, inf}
+  BR__Cti_hctz.range = {0, inf}
+  LI__Cpl_hctz.range = {0, inf}
+  LI__Cti_hctz.range = {0, inf}
+  KI__Cpl_hctz.range = {0, inf}
+  KI__Cis_hctz.range = {0, inf}
+  KI__Cic_hctz.range = {0, inf}
+  ST__Cpl_hctz.range = {0, inf}
+  ST__Cti_hctz.range = {0, inf}
+  GU__Cpl_hctz.range = {0, inf}
+  GU__Cti_hctz.range = {0, inf}
+  GU__Clumen_st_hctz.range = {0, inf}
+  GU__Clumen_du_hctz.range = {0, inf}
+  GU__Clumen_jej1_hctz.range = {0, inf}
+  GU__Clumen_jej2_hctz.range = {0, inf}
+  GU__Clumen_ile1_hctz.range = {0, inf}
+  GU__Clumen_ile2_hctz.range = {0, inf}
+  GU__Clumen_cae_hctz.range = {0, inf}
+  GU__Clumen_asc_hctz.range = {0, inf}
+  GU__Clumen_tra_hctz.range = {0, inf}
+  GU__Clumen_des_hctz.range = {0, inf}
+  GU__Clumen_sig_hctz.range = {0, inf}
+  GU__Clumen_rec_hctz.range = {0, inf}
+  GU__Asolid_du_hctz.range = {0, inf}
+  GU__Asolid_jej1_hctz.range = {0, inf}
+  GU__Asolid_jej2_hctz.range = {0, inf}
+  GU__Asolid_ile1_hctz.range = {0, inf}
+  GU__Asolid_ile2_hctz.range = {0, inf}
+  GU__Asolid_cae_hctz.range = {0, inf}
+  GU__Asolid_asc_hctz.range = {0, inf}
+  GU__Asolid_tra_hctz.range = {0, inf}
+  GU__Asolid_des_hctz.range = {0, inf}
+  GU__Asolid_sig_hctz.range = {0, inf}
+  GU__Asolid_rec_hctz.range = {0, inf}
+  SP__Cpl_hctz.range = {0, inf}
+  SP__Cti_hctz.range = {0, inf}
+  PA__Cpl_hctz.range = {0, inf}
+  PA__Cti_hctz.range = {0, inf}
+  MU__Cpl_hctz.range = {0, inf}
+  MU__Cti_hctz.range = {0, inf}
+  SK__Cpl_hctz.range = {0, inf}
+  SK__Cti_hctz.range = {0, inf}
+  AD__Cpl_hctz.range = {0, inf}
+  AD__Cti_hctz.range = {0, inf}
+  BO__Cpl_hctz.range = {0, inf}
+  BO__Cti_hctz.range = {0, inf}
+  GO__Cpl_hctz.range = {0, inf}
+  GO__Cti_hctz.range = {0, inf}
+  BW.range = {0, inf}
+  HEIGHT.range = {0, inf}
+  f_renal_function.range = {0, inf}
+  f_cardiac_function.range = {0, inf}
+  f_shunt.range = {0, 1}
+  fcp_shunt.range = {0, inf}
+  fcp_functional_liver.range = {0, inf}
+  BW_ref.range = {0, inf}
+  HEIGHT_ref.range = {0, inf}
+  BSA_ref.range = {0, inf}
+  fage_FFM.range = {0, inf}
+  FFM_ref.range = {0, inf}
+  CO_ref.range = {0, inf}
+  GFR_ref.range = {0, inf}
+  Vblood_ref.range = {0, inf}
+  fage_HCT.range = {0, inf}
+  HCT_ref.range = {0, 1}
+  fimp_HCT.range = {0, inf}
+  Mlu_ref.range = {0, inf}
+  Mhe_ref.range = {0, inf}
+  Mbr_ref.range = {0, inf}
+  Mli_ref.range = {0, inf}
+  Mki_ref.range = {0, inf}
+  Mst_ref.range = {0, inf}
+  Msi_ref.range = {0, inf}
+  Mla_ref.range = {0, inf}
+  Msp_ref.range = {0, inf}
+  Mpa_ref.range = {0, inf}
+  Mmu_ref.range = {0, inf}
+  Msk_ref.range = {0, inf}
+  Mbo_ref.range = {0, inf}
+  Mgo_ref.range = {0, inf}
+  fage_Qbr.range = {0, inf}
+  fage_Qli.range = {0, inf}
+  fage_Qki.range = {0, inf}
+  fage_Qrest.range = {0, inf}
+  fage_Qother.range = {0, inf}
+  fQhe.range = {0, 1}
+  fQbr.range = {0, 1}
+  fQli.range = {0, 1}
+  fQki.range = {0, 1}
+  fQst.range = {0, 1}
+  fQsi.range = {0, 1}
+  fQla.range = {0, 1}
+  fQsp.range = {0, 1}
+  fQpa.range = {0, 1}
+  fQmu.range = {0, 1}
+  fQsk.range = {0, 1}
+  fQad.range = {0, 1}
+  fQbo.range = {0, 1}
+  fQgo.range = {0, 1}
+  fVar.range = {0, 1}
+  fVve.range = {0, 1}
+  fVpo.range = {0, 1}
+  BMI.range = {0, inf}
+  BSA.range = {0, inf}
+  FFM.range = {0, inf}
+  SV_tis.range = {0, inf}
+  Mbr.range = {0, inf}
+  Msk.range = {0, inf}
+  Vblood.range = {0, inf}
+  Mlu.range = {0, inf}
+  Mhe.range = {0, inf}
+  Mli.range = {0, inf}
+  Mki.range = {0, inf}
+  fimp_Mki.range = {0, inf}
+  Mst.range = {0, inf}
+  Msi.range = {0, inf}
+  Mla.range = {0, inf}
+  Msp.range = {0, inf}
+  Mpa.range = {0, inf}
+  Mmu.range = {0, inf}
+  Mbo.range = {0, inf}
+  Mgo.range = {0, inf}
+  Mlean.range = {0, inf}
+  Mad.range = {0, inf}
+  Vsi.range = {0, inf}
+  Vla.range = {0, inf}
+  f_int_lu.range = {0, 1}
+  f_int_he.range = {0, 1}
+  f_int_br.range = {0, 1}
+  f_int_li.range = {0, 1}
+  f_int_st.range = {0, 1}
+  f_vas_si.range = {0, 1}
+  f_int_si.range = {0, 1}
+  f_vas_la.range = {0, 1}
+  f_int_la.range = {0, 1}
+  f_int_sp.range = {0, 1}
+  f_int_pa.range = {0, 1}
+  f_int_mu.range = {0, 1}
+  f_int_sk.range = {0, 1}
+  f_int_ad.range = {0, 1}
+  f_int_bo.range = {0, 1}
+  f_int_go.range = {0, 1}
+  CO_base.range = {0, inf}
+  CO.range = {0, inf}
+  fimp_CO.range = {0, inf}
+  Qlu.range = {0, inf}
+  Qhe.range = {0, inf}
+  fimp_Qhe.range = {0, inf}
+  Qbr.range = {0, inf}
+  fimp_Qbr.range = {0, inf}
+  Qli.range = {0, inf}
+  fimp_Qli.range = {0, inf}
+  Qki.range = {0, inf}
+  fimp_Qki.range = {0, inf}
+  Qst.range = {0, inf}
+  fimp_Qst.range = {0, inf}
+  Qsi.range = {0, inf}
+  fimp_Qsi.range = {0, inf}
+  Qla.range = {0, inf}
+  fimp_Qla.range = {0, inf}
+  Qsp.range = {0, inf}
+  fimp_Qsp.range = {0, inf}
+  Qpa.range = {0, inf}
+  fimp_Qpa.range = {0, inf}
+  Qmu.range = {0, inf}
+  fimp_Qmu.range = {0, inf}
+  Qsk.range = {0, inf}
+  fimp_Qsk.range = {0, inf}
+  Qad.range = {0, inf}
+  fimp_Qad.range = {0, inf}
+  Qbo.range = {0, inf}
+  fimp_Qbo.range = {0, inf}
+  Qgo.range = {0, inf}
+  fimp_Qgo.range = {0, inf}
+  Qha.range = {0, inf}
+  Qpo.range = {0, inf}
+  Qh.range = {0, inf}
+  fage_GFR.range = {0, inf}
+  GFR_base.range = {0, inf}
+  fimp_GFR.range = {0, inf}
+  GFR.range = {0, inf}
+  CP_severity.range = {0, 3}
+  HF_severity.range = {0, 4}
+  CKD_hepatic.range = {0, 1}
+  CKD_hepatic.externalParameter = 1
+  CKD_hepatic.externalParameter is "http://www.w3.org/2001/XMLSchema#boolean"
+  fcp_hepatic_artery_flow.range = {0, inf}
+  fcp_kidney_flow.range = {0, inf}
+  fcp_cardiac_index.range = {0, inf}
+  fcp_gfr.range = {0, inf}
+  fcp_albumin.range = {0, inf}
+  fcp_agp.range = {0, inf}
+  fcp_hematocrit.range = {0, inf}
+  fcp_rest_flow.range = {0, inf}
+  eGFR.range = {0, inf}
+  fckd_plasma_protein.range = {0, inf}
+  fckd_hematocrit.range = {0, inf}
+  fckd_kidney_volume.range = {0, inf}
+  fckd_kidney_flow.range = {0, inf}
+  fckd_gastric_emptying_time.range = {0, inf}
+  fckd_si_transit_time.range = {0, inf}
+  fhf_liver_flow.range = {0, inf}
+  fhf_kidney_flow.range = {0, inf}
+  fhf_peripheral_flow.range = {0, inf}
+  fimp_albumin.range = {0, inf}
+  fimp_agp.range = {0, inf}
+  fimp_plasma_protein.range = {0, inf}
+  fimp_t_stomach.range = {0, inf}
+  fimp_t_si.range = {0, inf}
+  fimp_ki_slc22a6.range = {0, inf}
+  Mr_ren.range = {0, inf}
+  Mr_hctz.range = {0, inf}
+  fu_ref_hctz.range = {0, 1}
+  fu_hctz.range = {0, 1}
+  f_reabsorbed_hctz.range = {0, 1}
+  Kp_hctz.confidenceInterval = {0.560513164183185, 1.87833137804398}
   Kp_hctz.confidenceInterval is "95 % confidence interval (profile likelihood)"
-  Kp_hctz.standardError = 0.137802511419487
+  Kp_hctz.standardError = 0.131950995825739
   Kp_hctz.standardError is "standard error (Fisher information)"
-  Kp_hctz.distribution = lognormal(0.307599896635329, 0.308274679445714, 0.25, 10)
+  Kp_hctz.distribution = lognormal(0.318291298001014, 0.308497089139712, 0.25, 10)
   Kp_hctz.distribution is "distribution of the draws"
-  ftissue_hctz.confidenceInterval = {0.0024, 1.31833158949448}
+  ftissue_hctz.confidenceInterval = {0.0024, 1.3238221591843}
   ftissue_hctz.confidenceInterval is "95 % confidence interval (profile likelihood)"
-  ftissue_hctz.standardError = 0.0149577638936634
+  ftissue_hctz.standardError = 0.0139618784901153
   ftissue_hctz.standardError is "standard error (Fisher information)"
-  ftissue_hctz.distribution = lognormal(-3.44925490014553, 1.9008624236584, 0.0024, 24)
+  ftissue_hctz.distribution = lognormal(-3.51939573189338, 1.93876973735325, 0.0024, 24)
   ftissue_hctz.distribution is "distribution of the draws"
-  ka_hctz.confidenceInterval = {0.258512871019453, 0.377693022741421}
+  Vti_total_ref_hctz.range = {0, inf}
+  k_bile.range = {0, inf}
+  ka_hctz.confidenceInterval = {0.258501082756374, 0.377680601372172}
   ka_hctz.confidenceInterval is "95 % confidence interval (profile likelihood)"
-  ka_hctz.standardError = 0.0133216910775664
+  ka_hctz.standardError = 0.0128280689000342
   ka_hctz.standardError is "standard error (Fisher information)"
-  ka_hctz.distribution = lognormal(-1.17817179690905, 0.0967202141555911, 0.006, 600)
+  ka_hctz.distribution = lognormal(-1.18803208325729, 0.0967234574090901, 0.006, 600)
   ka_hctz.distribution is "distribution of the draws"
-  Ka_dis_hctz.confidenceInterval = {0.765865108754121, 4.37074501090211}
+  FED.range = {0, 1}
+  IVDOSE_hctz.range = {0, inf}
+  Ri_hctz.range = {0, inf}
+  ti_hctz.range = {0, inf}
+  Kiv_hctz.range = {0, inf}
+  PODOSE_hctz.range = {0, inf}
+  Ka_dis_hctz.confidenceInterval = {0.767058689544612, 4.34764713967029}
   Ka_dis_hctz.confidenceInterval is "95 % confidence interval (profile likelihood)"
-  Ka_dis_hctz.standardError = 0.256489664578208
+  Ka_dis_hctz.standardError = 0.267102315147896
   Ka_dis_hctz.standardError is "standard error (Fisher information)"
-  Ka_dis_hctz.distribution = lognormal(0.382873065981958, 0.444314975769945, 0.0001, 10)
+  Ka_dis_hctz.distribution = lognormal(0.420403365001502, 0.442565982653598, 0.0001, 10)
   Ka_dis_hctz.distribution is "distribution of the draws"
-  KI__HCTZUP_k.confidenceInterval = {0.289990080021357, 0.445265209315259}
+  SOLDOSE_hctz.range = {0, inf}
+  Ka_sol_hctz.range = {0, inf}
+  w_arm_sk.range = {0, 1}
+  w_arm_mu.range = {0, 1}
+  Car_free_hctz.range = {0, inf}
+  Car_blood_hctz.range = {0, inf}
+  Cve_free_hctz.range = {0, inf}
+  Cve_blood_hctz.range = {0, inf}
+  Cpo_free_hctz.range = {0, inf}
+  Cpo_blood_hctz.range = {0, inf}
+  Chv_hctz.range = {0, inf}
+  Cout_li_hctz.range = {0, inf}
+  Chv_free_hctz.range = {0, inf}
+  Chv_blood_hctz.range = {0, inf}
+  Carm_hctz.range = {0, inf}
+  Cout_sk_hctz.range = {0, inf}
+  Cout_mu_hctz.range = {0, inf}
+  Carm_free_hctz.range = {0, inf}
+  Carm_blood_hctz.range = {0, inf}
+  Cout_lu_hctz.range = {0, inf}
+  LU__PS_hctz.range = {0, inf}
+  LU__Cu_ti_hctz.range = {0, inf}
+  Cout_he_hctz.range = {0, inf}
+  HE__PS_hctz.range = {0, inf}
+  HE__Cu_ti_hctz.range = {0, inf}
+  Cout_br_hctz.range = {0, inf}
+  BR__PS_hctz.range = {0, inf}
+  BR__Cu_ti_hctz.range = {0, inf}
+  LI__PS_hctz.range = {0, inf}
+  LI__Cu_ti_hctz.range = {0, inf}
+  Cout_ki_hctz.range = {0, inf}
+  KI__f_water_int.range = {0, 1}
+  KI__f_water_pls.range = {0, 1}
+  KI__r_protein_int_pls.range = {0, inf}
+  KI__K_int_pls_hctz.range = {0, inf}
+  KI__K_cell_pls_hctz.range = {0, inf}
+  KI__k_vas.range = {0, inf}
+  KI__PS_vas.range = {0, inf}
+  KI__PS_hctz.range = {0, inf}
+  KI__Cu_is_hctz.range = {0, inf}
+  KI__Cu_ic_hctz.range = {0, inf}
+  KI__f_slc22a6.range = {0, inf}
+  KI__f_abcc4.range = {0, inf}
+  KI__f_tubular.range = {0, 1}
+  Rurine_hctz.range = {0, inf}
+  KI__HCTZUP_k.confidenceInterval = {0.289290115726942, 0.445255101831599}
   KI__HCTZUP_k.confidenceInterval is "95 % confidence interval (profile likelihood)"
-  KI__HCTZUP_k.standardError = 0.017987310586689
+  KI__HCTZUP_k.standardError = 0.0179729983099848
   KI__HCTZUP_k.standardError is "standard error (Fisher information)"
-  KI__HCTZUP_k.distribution = lognormal(-1.01514676595108, 0.109395725748632, 0.0211459, 2.11459)
+  KI__HCTZUP_k.distribution = lognormal(-1.01526231879298, 0.110006443646465, 0.0211459, 2.11459)
   KI__HCTZUP_k.distribution is "distribution of the draws"
-  MU__kps_hctz.confidenceInterval = {0.0125353046873439, 0.0486327780323525}
+  KI__HCTZSEC_k.range = {0, inf}
+  Cout_st_hctz.range = {0, inf}
+  ST__PS_hctz.range = {0, inf}
+  ST__Cu_ti_hctz.range = {0, inf}
+  GU__T_st.range = {0, inf}
+  GU__T_du.range = {0, inf}
+  GU__f_area_du.range = {0, inf}
+  GU__T_jej1.range = {0, inf}
+  GU__f_area_jej1.range = {0, inf}
+  GU__T_jej2.range = {0, inf}
+  GU__f_area_jej2.range = {0, inf}
+  GU__T_ile1.range = {0, inf}
+  GU__f_area_ile1.range = {0, inf}
+  GU__T_ile2.range = {0, inf}
+  GU__f_area_ile2.range = {0, inf}
+  GU__T_cae.range = {0, inf}
+  GU__f_area_cae.range = {0, inf}
+  GU__T_asc.range = {0, inf}
+  GU__f_area_asc.range = {0, inf}
+  GU__T_tra.range = {0, inf}
+  GU__f_area_tra.range = {0, inf}
+  GU__T_des.range = {0, inf}
+  GU__f_area_des.range = {0, inf}
+  GU__T_sig.range = {0, inf}
+  GU__f_area_sig.range = {0, inf}
+  GU__T_rec.range = {0, inf}
+  GU__f_area_rec.range = {0, inf}
+  GU__T_st_fed.range = {0, inf}
+  Cout_si_hctz.range = {0, inf}
+  GU__Qgu.range = {0, inf}
+  GU__PS_hctz.range = {0, inf}
+  GU__Cu_ti_hctz.range = {0, inf}
+  T_st_eff.range = {0, inf}
+  Cout_sp_hctz.range = {0, inf}
+  SP__PS_hctz.range = {0, inf}
+  SP__Cu_ti_hctz.range = {0, inf}
+  Cout_pa_hctz.range = {0, inf}
+  PA__PS_hctz.range = {0, inf}
+  PA__Cu_ti_hctz.range = {0, inf}
+  MU__kps_hctz.confidenceInterval = {0.0123424901852518, 0.0484779482398496}
   MU__kps_hctz.confidenceInterval is "95 % confidence interval (profile likelihood)"
-  MU__kps_hctz.standardError = 0.00324160506536693
+  MU__kps_hctz.standardError = 0.00323448247823509
   MU__kps_hctz.standardError is "standard error (Fisher information)"
-  MU__kps_hctz.distribution = lognormal(-3.83712334556306, 0.345860618136788, 3.362249e-6, 0.336224867)
+  MU__kps_hctz.distribution = lognormal(-3.82629346922337, 0.349001622968606, 3.362249e-6, 0.336224867)
   MU__kps_hctz.distribution is "distribution of the draws"
-  FLUID__k_na.confidenceInterval = {0.000559654798060713, 0.000758922500874171}
+  MU__PS_hctz.range = {0, inf}
+  MU__Cu_ti_hctz.range = {0, inf}
+  SK__PS_hctz.range = {0, inf}
+  SK__Cu_ti_hctz.range = {0, inf}
+  Cout_ad_hctz.range = {0, inf}
+  AD__PS_hctz.range = {0, inf}
+  AD__Cu_ti_hctz.range = {0, inf}
+  Cout_bo_hctz.range = {0, inf}
+  BO__PS_hctz.range = {0, inf}
+  BO__Cu_ti_hctz.range = {0, inf}
+  Cout_go_hctz.range = {0, inf}
+  GO__PS_hctz.range = {0, inf}
+  GO__Cu_ti_hctz.range = {0, inf}
+  FLUID__k_na.confidenceInterval = {0.000559641242678364, 0.000758969718596892}
   FLUID__k_na.confidenceInterval is "95 % confidence interval (profile likelihood)"
-  FLUID__k_na.standardError = 4.42495202168911e-05
+  FLUID__k_na.standardError = 4.42102881643463e-05
   FLUID__k_na.standardError is "standard error (Fisher information)"
-  FLUID__k_na.distribution = lognormal(-7.3262957717391, 0.0777002807391584, 0.00025, 0.0015)
+  FLUID__k_na.distribution = lognormal(-7.32625950995866, 0.0777223311748429, 0.00025, 0.0015)
   FLUID__k_na.distribution is "distribution of the draws"
-  FLUID__k_cl.confidenceInterval = {0.00248117466007433, 0.00506898854282302}
+  FLUID__k_cl.confidenceInterval = {0.00248315905421398, 0.00507205330999159}
   FLUID__k_cl.confidenceInterval is "95 % confidence interval (profile likelihood)"
-  FLUID__k_cl.standardError = 0.000551783799708935
+  FLUID__k_cl.standardError = 0.000551378795507923
   FLUID__k_cl.standardError is "standard error (Fisher information)"
-  FLUID__k_cl.distribution = lognormal(-5.58320366662376, 0.18225059327223, 0.00034, 0.007)
+  FLUID__k_cl.distribution = lognormal(-5.58184333030123, 0.182200839303384, 0.00034, 0.007)
   FLUID__k_cl.distribution is "distribution of the draws"
-  FLUID__E50_hctz_nacl.confidenceInterval = {2.70463138905747e-05, 0.000180372801809258}
+  FLUID__E50_hctz_nacl.confidenceInterval = {2.70274420429498e-05, 0.000179250650481904}
   FLUID__E50_hctz_nacl.confidenceInterval is "95 % confidence interval (profile likelihood)"
-  FLUID__E50_hctz_nacl.standardError = 3.09781294475422e-05
+  FLUID__E50_hctz_nacl.standardError = 3.08579482636244e-05
   FLUID__E50_hctz_nacl.standardError is "standard error (Fisher information)"
-  FLUID__E50_hctz_nacl.distribution = lognormal(-9.50150232270886, 0.48405866623503, 1e-6, 0.01)
+  FLUID__E50_hctz_nacl.distribution = lognormal(-9.50483292886955, 0.482644681610509, 1e-6, 0.01)
   FLUID__E50_hctz_nacl.distribution is "distribution of the draws"
-  FLUID__Emax_hctz_na.confidenceInterval = {1.37308872936211, 2.44379940773607}
+  FLUID__Emax_hctz_na.confidenceInterval = {1.37294938861535, 2.43896735464201}
   FLUID__Emax_hctz_na.confidenceInterval is "95 % confidence interval (profile likelihood)"
-  FLUID__Emax_hctz_na.standardError = 0.220669810004094
+  FLUID__Emax_hctz_na.standardError = 0.219878574387989
   FLUID__Emax_hctz_na.standardError is "standard error (Fisher information)"
-  FLUID__Emax_hctz_na.distribution = lognormal(0.598963148657146, 0.147066787438886, 0.1, 5)
+  FLUID__Emax_hctz_na.distribution = lognormal(0.598306014058014, 0.146587762514183, 0.1, 5)
   FLUID__Emax_hctz_na.distribution is "distribution of the draws"
-  FLUID__Emax_hctz_cl.confidenceInterval = {0.354438706366214, 0.785891129509}
+  FLUID__Emax_hctz_cl.confidenceInterval = {0.353913747520003, 0.783822374200712}
   FLUID__Emax_hctz_cl.confidenceInterval is "95 % confidence interval (profile likelihood)"
-  FLUID__Emax_hctz_cl.standardError = 0.0871824554855593
+  FLUID__Emax_hctz_cl.standardError = 0.0867234416870825
   FLUID__Emax_hctz_cl.standardError is "standard error (Fisher information)"
-  FLUID__Emax_hctz_cl.distribution = lognormal(-0.670366544826741, 0.203137110596229, 0.1, 5)
+  FLUID__Emax_hctz_cl.distribution = lognormal(-0.673102746063815, 0.202842808607914, 0.1, 5)
   FLUID__Emax_hctz_cl.distribution is "distribution of the draws"
 end
 

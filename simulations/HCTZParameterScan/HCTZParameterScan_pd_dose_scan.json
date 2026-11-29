@@ -1,0 +1,512 @@
+{
+  "contract": "figure/1",
+  "width": 2160.0,
+  "height": 360.0,
+  "fonts": {
+    "title": 20.0,
+    "title_weight": "bold",
+    "label": 20.0,
+    "label_weight": "bold",
+    "tick": 17.0,
+    "legend": 13.0
+  },
+  "grid": {
+    "rows": 1,
+    "columns": 5,
+    "wspace": 0.3,
+    "hspace": 0.3
+  },
+  "legend": {
+    "scope": "plot",
+    "position": "inside"
+  },
+  "plots": [
+    {
+      "id": "p0",
+      "row": 0,
+      "column": 0,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "HCTZ dose [mg]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "max Sodium excretion\n [mmole/hr]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e0",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 25.0
+        },
+        {
+          "id": "e1",
+          "kind": "curve",
+          "label": "hctz",
+          "legend": "hctz",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 9.0,
+              "fill": "#ffffff",
+              "edge": "#000000",
+              "edge_width": 2.0
+            }
+          },
+          "x": [
+            1.0,
+            2.5,
+            5.0,
+            12.5,
+            25.0,
+            30.0,
+            40.0,
+            50.0,
+            75.0,
+            100.0,
+            200.0
+          ],
+          "y": [
+            7.474076190362486,
+            9.302977204953933,
+            11.034296157549425,
+            13.128942872598245,
+            14.233786278887957,
+            14.450015450850318,
+            14.73593335019474,
+            14.916502701357265,
+            15.168670589949404,
+            15.299976012320021,
+            15.504016722414985
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1",
+      "row": 0,
+      "column": 1,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "HCTZ dose [mg]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "max Chloride excretion\n [mmole/hr]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e2",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 25.0
+        },
+        {
+          "id": "e3",
+          "kind": "curve",
+          "label": "hctz",
+          "legend": "hctz",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 9.0,
+              "fill": "#ffffff",
+              "edge": "#000000",
+              "edge_width": 2.0
+            }
+          },
+          "x": [
+            1.0,
+            2.5,
+            5.0,
+            12.5,
+            25.0,
+            30.0,
+            40.0,
+            50.0,
+            75.0,
+            100.0,
+            200.0
+          ],
+          "y": [
+            24.81989441458713,
+            26.885727907628368,
+            28.832846558404064,
+            31.175810227392454,
+            32.4046066228566,
+            32.644427474877986,
+            32.96124400722224,
+            33.161207827737755,
+            33.44061842092865,
+            33.58654142170868,
+            33.81595664433891
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "row": 0,
+      "column": 2,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "HCTZ dose [mg]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "max diuresis [ml/hr]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e4",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 25.0
+        },
+        {
+          "id": "e5",
+          "kind": "curve",
+          "label": "hctz",
+          "legend": "hctz",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 9.0,
+              "fill": "#ffffff",
+              "edge": "#000000",
+              "edge_width": 2.0
+            }
+          },
+          "x": [
+            1.0,
+            2.5,
+            5.0,
+            12.5,
+            25.0,
+            30.0,
+            40.0,
+            50.0,
+            75.0,
+            100.0,
+            200.0
+          ],
+          "y": [
+            78.0990061455884,
+            96.3383921524739,
+            113.2588109112667,
+            133.32521554855407,
+            143.90395953662826,
+            146.01944525000008,
+            148.87949416309831,
+            150.74705085422465,
+            153.50099887086185,
+            155.053671298856,
+            157.82200401702775
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "row": 0,
+      "column": 3,
+      "row_span": 1,
+      "column_span": 1,
+      "title": "change against placebo",
+      "x": {
+        "label": "HCTZ dose [mg]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "min blood pressure systolic\n [mmHg]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e6",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 25.0
+        },
+        {
+          "id": "e7",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#a9a9a9",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "horizontal",
+          "value": 0.0
+        },
+        {
+          "id": "e8",
+          "kind": "curve",
+          "label": "hctz",
+          "legend": "hctz",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 9.0,
+              "fill": "#ffffff",
+              "edge": "#000000",
+              "edge_width": 2.0
+            }
+          },
+          "x": [
+            1.0,
+            2.5,
+            5.0,
+            12.5,
+            25.0,
+            30.0,
+            40.0,
+            50.0,
+            75.0,
+            100.0,
+            200.0
+          ],
+          "y": [
+            -0.7198279360226703,
+            -1.4880692529535067,
+            -2.341642528100356,
+            -3.7002700153743673,
+            -4.759886723157377,
+            -5.030471786427773,
+            -5.446116045980839,
+            -5.757408170697094,
+            -6.294289860307275,
+            -6.649180967114767,
+            -7.392510562730551
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "row": 0,
+      "column": 4,
+      "row_span": 1,
+      "column_span": 1,
+      "title": "change against placebo",
+      "x": {
+        "label": "HCTZ dose [mg]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "min blood pressure diastolic\n [mmHg]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e9",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 25.0
+        },
+        {
+          "id": "e10",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#a9a9a9",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "horizontal",
+          "value": 0.0
+        },
+        {
+          "id": "e11",
+          "kind": "curve",
+          "label": "hctz",
+          "legend": "hctz",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 9.0,
+              "fill": "#ffffff",
+              "edge": "#000000",
+              "edge_width": 2.0
+            }
+          },
+          "x": [
+            1.0,
+            2.5,
+            5.0,
+            12.5,
+            25.0,
+            30.0,
+            40.0,
+            50.0,
+            75.0,
+            100.0,
+            200.0
+          ],
+          "y": [
+            -0.47988529068177543,
+            -0.9920461686356521,
+            -1.5610950187335564,
+            -2.4668466769162496,
+            -3.1732578154382423,
+            -3.3536478576185154,
+            -3.6307440306538923,
+            -3.8382721137980527,
+            -4.196193240204854,
+            -4.43278731140984,
+            -4.928340375153705
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,656 @@
+{
+  "contract": "figure/1",
+  "width": 2160.0,
+  "height": 360.0,
+  "fonts": {
+    "title": 20.0,
+    "title_weight": "bold",
+    "label": 20.0,
+    "label_weight": "bold",
+    "tick": 17.0,
+    "legend": 13.0
+  },
+  "grid": {
+    "rows": 1,
+    "columns": 5,
+    "wspace": 0.3,
+    "hspace": 0.3
+  },
+  "legend": {
+    "scope": "plot",
+    "position": "inside"
+  },
+  "plots": [
+    {
+      "id": "p0",
+      "row": 0,
+      "column": 0,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "renal function [-]",
+        "scale": "log",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "max Sodium excretion\n [mmole/hr]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e0",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 1.0
+        },
+        {
+          "id": "e1",
+          "kind": "curve",
+          "label": "placebo",
+          "legend": "placebo",
+          "axis": "y",
+          "style": {
+            "color": "#a9a9a9",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 9.0,
+              "fill": "#ffffff",
+              "edge": "#000000",
+              "edge_width": 2.0
+            }
+          },
+          "x": [
+            0.1,
+            0.13949507939624212,
+            0.19458877175763892,
+            0.2714417616594907,
+            0.3786479009414648,
+            0.5281951900505005,
+            0.7368062997280774,
+            1.0,
+            1.0278085328021955,
+            1.4337423288737734,
+            2.0
+          ],
+          "y": [
+            5.359227996758758,
+            5.420499223843288,
+            5.4637025292378665,
+            5.49350292716381,
+            5.513538951124593,
+            5.5265798848361465,
+            5.534692489253602,
+            5.5391066573934316,
+            5.5393939456457675,
+            5.541781824295495,
+            5.542639365572156
+          ]
+        },
+        {
+          "id": "e2",
+          "kind": "curve",
+          "label": "hctz",
+          "legend": "hctz",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 9.0,
+              "fill": "#ffffff",
+              "edge": "#000000",
+              "edge_width": 2.0
+            }
+          },
+          "x": [
+            0.1,
+            0.13949507939624212,
+            0.19458877175763892,
+            0.2714417616594907,
+            0.3786479009414648,
+            0.5281951900505005,
+            0.7368062997280774,
+            1.0,
+            1.0278085328021955,
+            1.4337423288737734,
+            2.0
+          ],
+          "y": [
+            6.21807345000246,
+            6.643307923668325,
+            7.192361952514465,
+            7.9165290903907035,
+            8.88206359441432,
+            10.207751802216466,
+            12.019395280101223,
+            14.233786278887957,
+            14.463267698712144,
+            17.726682676213244,
+            22.017511778014075
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1",
+      "row": 0,
+      "column": 1,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "renal function [-]",
+        "scale": "log",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "max Chloride excretion\n [mmole/hr]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e3",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 1.0
+        },
+        {
+          "id": "e4",
+          "kind": "curve",
+          "label": "placebo",
+          "legend": "placebo",
+          "axis": "y",
+          "style": {
+            "color": "#a9a9a9",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 9.0,
+              "fill": "#ffffff",
+              "edge": "#000000",
+              "edge_width": 2.0
+            }
+          },
+          "x": [
+            0.1,
+            0.13949507939624212,
+            0.19458877175763892,
+            0.2714417616594907,
+            0.3786479009414648,
+            0.5281951900505005,
+            0.7368062997280774,
+            1.0,
+            1.0278085328021955,
+            1.4337423288737734,
+            2.0
+          ],
+          "y": [
+            18.682848921652262,
+            19.770495663015303,
+            20.634919581670687,
+            21.30198503443785,
+            21.804487798092815,
+            22.175658054477456,
+            22.445410337598116,
+            22.62520937614589,
+            22.63876816632421,
+            22.775662600642917,
+            22.871437647843393
+          ]
+        },
+        {
+          "id": "e5",
+          "kind": "curve",
+          "label": "hctz",
+          "legend": "hctz",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 9.0,
+              "fill": "#ffffff",
+              "edge": "#000000",
+              "edge_width": 2.0
+            }
+          },
+          "x": [
+            0.1,
+            0.13949507939624212,
+            0.19458877175763892,
+            0.2714417616594907,
+            0.3786479009414648,
+            0.5281951900505005,
+            0.7368062997280774,
+            1.0,
+            1.0278085328021955,
+            1.4337423288737734,
+            2.0
+          ],
+          "y": [
+            19.396498283417458,
+            20.863798967617402,
+            22.290230679551627,
+            23.752960468270526,
+            25.357118400080836,
+            27.2595391122834,
+            29.63767731596809,
+            32.4046066228566,
+            32.686547580694516,
+            36.64123310873487,
+            41.75388107783274
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "row": 0,
+      "column": 2,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "renal function [-]",
+        "scale": "log",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "max diuresis [ml/hr]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e6",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 1.0
+        },
+        {
+          "id": "e7",
+          "kind": "curve",
+          "label": "placebo",
+          "legend": "placebo",
+          "axis": "y",
+          "style": {
+            "color": "#a9a9a9",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 9.0,
+              "fill": "#ffffff",
+              "edge": "#000000",
+              "edge_width": 2.0
+            }
+          },
+          "x": [
+            0.1,
+            0.13949507939624212,
+            0.19458877175763892,
+            0.2714417616594907,
+            0.3786479009414648,
+            0.5281951900505005,
+            0.7368062997280774,
+            1.0,
+            1.0278085328021955,
+            1.4337423288737734,
+            2.0
+          ],
+          "y": [
+            11.142748070032054,
+            14.660917065767414,
+            19.02328811037427,
+            24.37396803476054,
+            30.878422425853962,
+            38.72915187666575,
+            48.152224874454234,
+            58.40973342645699,
+            59.414622557824906,
+            72.83250355462982,
+            88.78061026508385
+          ]
+        },
+        {
+          "id": "e8",
+          "kind": "curve",
+          "label": "hctz",
+          "legend": "hctz",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 9.0,
+              "fill": "#ffffff",
+              "edge": "#000000",
+              "edge_width": 2.0
+            }
+          },
+          "x": [
+            0.1,
+            0.13949507939624212,
+            0.19458877175763892,
+            0.2714417616594907,
+            0.3786479009414648,
+            0.5281951900505005,
+            0.7368062997280774,
+            1.0,
+            1.0278085328021955,
+            1.4337423288737734,
+            2.0
+          ],
+          "y": [
+            12.910587255833455,
+            17.920826211943538,
+            24.92475338157757,
+            34.8652682508418,
+            49.20659052316746,
+            70.29693288679552,
+            101.69040994091874,
+            143.90395953662826,
+            148.50264442166002,
+            217.9337660740165,
+            319.2582147717063
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "row": 0,
+      "column": 3,
+      "row_span": 1,
+      "column_span": 1,
+      "title": "change against placebo",
+      "x": {
+        "label": "renal function [-]",
+        "scale": "log",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "min blood pressure systolic\n [mmHg]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e9",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 1.0
+        },
+        {
+          "id": "e10",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#a9a9a9",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "horizontal",
+          "value": 0.0
+        },
+        {
+          "id": "e11",
+          "kind": "curve",
+          "label": "hctz",
+          "legend": "hctz",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 9.0,
+              "fill": "#ffffff",
+              "edge": "#000000",
+              "edge_width": 2.0
+            }
+          },
+          "x": [
+            0.1,
+            0.13949507939624212,
+            0.19458877175763892,
+            0.2714417616594907,
+            0.3786479009414648,
+            0.5281951900505005,
+            0.7368062997280774,
+            1.0,
+            1.0278085328021955,
+            1.4337423288737734,
+            2.0
+          ],
+          "y": [
+            -0.48374424258585524,
+            -0.7443962181109185,
+            -1.1033330412356317,
+            -1.5677898958725593,
+            -2.14086227048582,
+            -2.86538909395112,
+            -3.760313448618946,
+            -4.759886723157377,
+            -4.859151445030027,
+            -6.2024771243701915,
+            -7.815658505926197
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "row": 0,
+      "column": 4,
+      "row_span": 1,
+      "column_span": 1,
+      "title": "change against placebo",
+      "x": {
+        "label": "renal function [-]",
+        "scale": "log",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "min blood pressure diastolic\n [mmHg]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e12",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 1.0
+        },
+        {
+          "id": "e13",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#a9a9a9",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "horizontal",
+          "value": 0.0
+        },
+        {
+          "id": "e14",
+          "kind": "curve",
+          "label": "hctz",
+          "legend": "hctz",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 9.0,
+              "fill": "#ffffff",
+              "edge": "#000000",
+              "edge_width": 2.0
+            }
+          },
+          "x": [
+            0.1,
+            0.13949507939624212,
+            0.19458877175763892,
+            0.2714417616594907,
+            0.3786479009414648,
+            0.5281951900505005,
+            0.7368062997280774,
+            1.0,
+            1.0278085328021955,
+            1.4337423288737734,
+            2.0
+          ],
+          "y": [
+            -0.322496161723894,
+            -0.496264145407279,
+            -0.7355553608237593,
+            -1.0451932639150396,
+            -1.4272415136572416,
+            -1.9102593959674183,
+            -2.5068756324126165,
+            -3.1732578154382423,
+            -3.239434296686694,
+            -4.134984749580147,
+            -5.210439003950812
+          ]
+        }
+      ]
+    }
+  ]
+}

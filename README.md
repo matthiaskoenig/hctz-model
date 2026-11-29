@@ -31,6 +31,12 @@ uv sync
 uv run python -m sbmlsim.run simulate specs/simulate.json --out results/simulate
 ```
 
+All analyses of the release in one workflow of [simrun](https://github.com/matthiaskoenig/simrun) on this machine (Linux), see [Running the model](https://matthiaskoenig.github.io/hctz-model/running.html#simrun):
+
+```bash
+uv run --group simrun simrun submit specs/analysis.yaml --source model=. --local
+```
+
 ## How to cite
 
 > Schwaiger, A. & König, M. (2026). *Physiologically based pharmacokinetic/pharmacodynamic (PBPK/PD) model of hydrochlorothiazide*. Zenodo. https://doi.org/10.5281/zenodo.15427418

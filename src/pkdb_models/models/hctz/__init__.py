@@ -121,13 +121,17 @@ MODEL = PKPDModel(
     fit_definitions=".fitting.fitting:FIT_DEFINITIONS",
     # the contexts of use of the model and their evidence
     credibility=".credibility:CREDIBILITY",
+    # the sensitivity analyses (`run_sensitivity`) and the complete analysis of
+    # the model (`run_pipeline`)
+    sensitivities={"sensitivity": ".sensitivity.sensitivity_analysis:SENSITIVITY"},
+    pipeline=".pipeline:PIPELINE",
     simulator=SimulatorSettings(absolute_tolerance=1e-10, relative_tolerance=1e-10),
     figures=FigureSettings(formats=("svg",), fig_dpi=300, legend_fontsize=10),
     app=APP,
     fit_identifiability=True,
     # the adopted fits in `models/output/fits`, whose values and uncertainty the
     # factory takes (`models/fits.py`)
-    fits=("PK_20261110_080555__bb639", "PD_20261110_084942__d8038"),
+    fits=("PK_20261125_173251__e3e47", "PD_20261125_184142__0bd7f"),
     # the studies left out of the experiments and of the adopted fits
     checks=CheckSettings(
         not_registered={

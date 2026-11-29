@@ -37,12 +37,11 @@ measured under (`PanelData.at`); the scenarios of the page
 (`STUDY_CONDITIONS`) set the knobs to the condition of every series. The panel
 at the state of a series peaks within 2 % of the simulation of the series in
 its own experiment, the plasma within 0.1 % and the urine, which the experiment
-collects over 180 hr and the panel over 96 hr, within 1.8 %, which
+collects over 180 hr and the panel over 96 hr, within 1.9 %, which
 `tests/models/test_panels.py` checks.
 """
 
 import json
-import logging
 from collections.abc import Mapping
 from pathlib import Path
 
@@ -57,7 +56,7 @@ from sbmlsim.panel import (
     PanelUncertainty,
     Scenario,
 )
-from sbmlsim.panel_figure import panels_from_figure, restrict_to_model
+from sbmlsim.panel_figure import panels_from_figure
 
 #: the id of the panel of the plasma concentration over the renal function
 IMPAIRMENT = "impairment"
@@ -324,7 +323,6 @@ EXCRETION_PANEL = Panel(
     simulation=SIMULATION,
 )
 
-#: the panels of the model, by their ids
 #: the substance as the sidecar of the figure labels the readouts of a place,
 #: the prefix of every one of them
 SUBSTANCE = "hydrochlorothiazide"
@@ -337,33 +335,6 @@ SUBSTANCE = "hydrochlorothiazide"
 FIGURE_DIR = Path(__file__).parent / "models" / "output" / "models"
 FIGURE_SVG = FIGURE_DIR / "hctz_body_body.svg"
 FIGURE_READOUTS = FIGURE_DIR / "hctz_body_body.readouts.json"
-
-#: the panels of the figure and the figure of the app: one panel per place of
-#: the drawing and per unit, which a click on an organ, a sample site or a
-#: process opens (`sbmlsim.panel_figure.panels_from_figure`). They run the
-#: simulation of the page, so the dose, the body weight and the renal function
-#: of the reader are the ones of the curve, and they carry the band of the
-#: fits. The ids are the ones of the sidecar, which pkpdsim writes without
-#: compiling the model; `tests/models/test_panels.py` checks every one of them
-#: against the compiled model, so that nothing the service would refuse is
-#: declared
-#: the readouts of the drawing which this build does not carry. The sidecar is
-#: written from the definition of the library, which names the places of every
-#: PBPK build, and hydrochlorothiazide is given as a tablet and leaves the body
-#: through the kidney: the model has no tissue of the large intestine and no
-#: faecal route, so the places `la`, `lumen` and `feces` of the drawing select
-#: nothing. The ids are declared here because the panels are declared before a
-#: model is compiled, and `tests/models/test_panels.py` recomputes them against
-#: the compiled model, so a build which gains one of them fails the test
-ABSENT_READOUTS: frozenset[str] = frozenset(
-    {
-        "[LA__Cpl_hctz]",
-        "[LA__Cti_hctz]",
-        "LA__Cu_ti_hctz",
-        "Alumen_hctz",
-        "Rfeces_hctz",
-    }
-)
 
 #: the label of every place of the drawing by its key path, which the sidecar
 #: carries beside the readouts of the place
@@ -399,7 +370,19 @@ def _curve_of(key: str, readout: Mapping[str, str]) -> tuple[str, str]:
     return "", label.removeprefix(f"{place} ") if place else label
 
 
-_proposed, _figure = panels_from_figure(
+#: the panels of the figure and the figure of the app: one panel per place of
+#: the drawing and per unit, which a click on an organ, a sample site or a
+#: process opens (`sbmlsim.panel_figure.panels_from_figure`). They run the
+#: simulation of the page, so the dose, the body weight and the renal function
+#: of the reader are the ones of the curve, and they carry the band of the
+#: fits. The ids are the ones of the sidecar, which the factory writes with the
+#: readouts of the builds only (`pkpdsim.pbpk.create_archive`): a place of the
+#: drawing which this build does not carry (the large intestine, which the gut
+#: `GU` replaces) has no readouts and selects nothing, and the faeces place
+#: reports its amount, not the faecal rate, which the build does not request.
+#: `tests/models/test_panels.py` checks every id against the compiled model, so
+#: that nothing the service would refuse is declared
+FIGURE_PANELS, FIGURE = panels_from_figure(
     FIGURE_SVG,
     FIGURE_READOUTS,
     simulation=SIMULATION,
@@ -407,19 +390,8 @@ _proposed, _figure = panels_from_figure(
     title="Whole-body model",
     group=_curve_of,
 )
-# the drop is the declaration of `ABSENT_READOUTS` above, so the report of the
-# library would repeat what the package states; the logger of the module is
-# quiet for the one call
-_figure_logger = logging.getLogger("sbmlsim.panel_figure")
-_level = _figure_logger.level
-_figure_logger.setLevel(logging.ERROR)
-try:
-    FIGURE_PANELS, FIGURE, DROPPED_READOUTS = restrict_to_model(
-        _proposed, _figure, lambda sid: sid not in ABSENT_READOUTS
-    )
-finally:
-    _figure_logger.setLevel(_level)
 
+#: the panels of the model, by their ids
 PANELS: dict[str, Panel] = {
     **{panel.id: panel for panel in (IMPAIRMENT_PANEL, EXCRETION_PANEL)},
     **FIGURE_PANELS,
