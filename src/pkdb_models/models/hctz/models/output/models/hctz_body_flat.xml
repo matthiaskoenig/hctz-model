@@ -59,10 +59,10 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             </rdf:Bag>
           </dcterms:creator>
           <dcterms:created rdf:parseType="Resource">
-            <dcterms:W3CDTF>2026-11-30T21:19:22Z</dcterms:W3CDTF>
+            <dcterms:W3CDTF>2026-11-30T23:55:11Z</dcterms:W3CDTF>
           </dcterms:created>
           <dcterms:modified rdf:parseType="Resource">
-            <dcterms:W3CDTF>2026-11-30T21:19:22Z</dcterms:W3CDTF>
+            <dcterms:W3CDTF>2026-11-30T23:55:11Z</dcterms:W3CDTF>
           </dcterms:modified>
           <bqbiol:is>
             <rdf:Bag>
@@ -106,7 +106,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="Carm_hctz" label="plasma" unit="µM" scale="linear"/>
+          <curve id="Carm_hctz" label="plasma" unit="μM" scale="linear"/>
           <data id="barbhaiya1982_fasted" label="Barbhaiya 1982" curve="Carm_hctz" dataset="Barbhaiya1982_Fig1" x="time" y="mean" yerr="mean_sd" conversion="1/(297.7 g/mole)">
             <select column="label" value="hctz50_fast250"/>
             <at knob="impairment" value="125.0"/>
@@ -139,7 +139,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="Aurine_hctz" label="urinary amount" unit="µmol" scale="linear"/>
+          <curve id="Aurine_hctz" label="urinary amount" unit="μmol" scale="linear"/>
           <data id="beermann1976_I" label="Beermann 1976, I" curve="Aurine_hctz" dataset="Beermann1976_Tab1" x="time" y="value" conversion="1/(297.7 g/mole)">
             <select column="label" value="amount_urine_hctz50po_I"/>
             <at knob="impairment" value="125.0"/>
@@ -177,9 +177,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[LU__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[LU__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="LU__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[LU__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[LU__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="LU__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="lu_hctz" title="hydrochlorothiazide, lung" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -202,9 +202,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[LU__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[LU__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="LU__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[LU__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[LU__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="LU__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="he" title="heart" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -227,9 +227,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[HE__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[HE__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="HE__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[HE__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[HE__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="HE__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="he_hctz" title="hydrochlorothiazide, heart" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -252,9 +252,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[HE__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[HE__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="HE__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[HE__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[HE__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="HE__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="br" title="brain" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -277,9 +277,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[BR__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[BR__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="BR__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[BR__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[BR__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="BR__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="br_hctz" title="hydrochlorothiazide, brain" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -302,9 +302,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[BR__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[BR__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="BR__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[BR__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[BR__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="BR__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="li" title="liver" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -327,9 +327,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[LI__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[LI__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="LI__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[LI__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[LI__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="LI__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="li_hctz" title="hydrochlorothiazide, liver" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -352,9 +352,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[LI__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[LI__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="LI__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[LI__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[LI__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="LI__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="ki" title="kidney" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -377,11 +377,11 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[KI__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[KI__Cis_hctz]" label="interstitium" unit="mmole/liter" scale="linear"/>
-          <curve id="[KI__Cic_hctz]" label="cells" unit="mmole/liter" scale="linear"/>
-          <curve id="KI__Cu_is_hctz" label="interstitium unbound" unit="mmole/liter" scale="linear"/>
-          <curve id="KI__Cu_ic_hctz" label="cells unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[KI__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[KI__Cis_hctz]" label="interstitium" unit="uM" scale="linear"/>
+          <curve id="[KI__Cic_hctz]" label="cells" unit="uM" scale="linear"/>
+          <curve id="KI__Cu_is_hctz" label="interstitium unbound" unit="uM" scale="linear"/>
+          <curve id="KI__Cu_ic_hctz" label="cells unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="ki_hctz" title="hydrochlorothiazide, kidney" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -404,11 +404,11 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[KI__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[KI__Cis_hctz]" label="interstitium" unit="mmole/liter" scale="linear"/>
-          <curve id="[KI__Cic_hctz]" label="cells" unit="mmole/liter" scale="linear"/>
-          <curve id="KI__Cu_is_hctz" label="interstitium unbound" unit="mmole/liter" scale="linear"/>
-          <curve id="KI__Cu_ic_hctz" label="cells unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[KI__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[KI__Cis_hctz]" label="interstitium" unit="uM" scale="linear"/>
+          <curve id="[KI__Cic_hctz]" label="cells" unit="uM" scale="linear"/>
+          <curve id="KI__Cu_is_hctz" label="interstitium unbound" unit="uM" scale="linear"/>
+          <curve id="KI__Cu_ic_hctz" label="cells unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="ki_txt_TRA__HCTZUP__hctz_blood____cell_by_SLC22A6__first_order_" title="HCTZUP, kidney" xLabel="time" yLabel="flux">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -431,7 +431,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="KI__HCTZUP" label="flux" unit="mmole/min" scale="linear"/>
+          <curve id="KI__HCTZUP" label="flux" unit="umol/hr" scale="linear"/>
         </panel>
         <panel id="ki_txt_TRA__HCTZSEC__hctz_cell____urine_by_ABCC4__first_order_" title="HCTZSEC, kidney" xLabel="time" yLabel="flux">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -454,7 +454,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="KI__HCTZSEC" label="flux" unit="mmole/min" scale="linear"/>
+          <curve id="KI__HCTZSEC" label="flux" unit="umol/hr" scale="linear"/>
         </panel>
         <panel id="st" title="stomach" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -477,9 +477,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[ST__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[ST__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="ST__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[ST__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[ST__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="ST__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="st_hctz" title="hydrochlorothiazide, stomach" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -502,9 +502,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[ST__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[ST__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="ST__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[ST__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[ST__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="ST__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="si" title="small intestine" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -527,9 +527,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[GU__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[GU__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="GU__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[GU__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[GU__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="GU__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="si_hctz" title="hydrochlorothiazide, small intestine" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -552,9 +552,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[GU__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[GU__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="GU__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[GU__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[GU__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="GU__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="sp" title="spleen" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -577,9 +577,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[SP__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[SP__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="SP__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[SP__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[SP__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="SP__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="sp_hctz" title="hydrochlorothiazide, spleen" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -602,9 +602,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[SP__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[SP__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="SP__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[SP__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[SP__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="SP__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="pa" title="pancreas" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -627,9 +627,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[PA__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[PA__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="PA__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[PA__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[PA__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="PA__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="pa_hctz" title="hydrochlorothiazide, pancreas" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -652,9 +652,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[PA__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[PA__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="PA__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[PA__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[PA__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="PA__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="mu" title="muscle" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -677,9 +677,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[MU__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[MU__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="MU__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[MU__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[MU__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="MU__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="mu_hctz" title="hydrochlorothiazide, muscle" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -702,9 +702,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[MU__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[MU__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="MU__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[MU__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[MU__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="MU__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="sk" title="skin" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -727,9 +727,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[SK__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[SK__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="SK__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[SK__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[SK__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="SK__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="sk_hctz" title="hydrochlorothiazide, skin" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -752,9 +752,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[SK__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[SK__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="SK__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[SK__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[SK__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="SK__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="ad" title="adipose tissue" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -777,9 +777,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[AD__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[AD__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="AD__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[AD__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[AD__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="AD__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="ad_hctz" title="hydrochlorothiazide, adipose tissue" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -802,9 +802,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[AD__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[AD__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="AD__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[AD__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[AD__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="AD__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="bo" title="bone" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -827,9 +827,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[BO__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[BO__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="BO__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[BO__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[BO__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="BO__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="bo_hctz" title="hydrochlorothiazide, bone" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -852,9 +852,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[BO__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[BO__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="BO__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[BO__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[BO__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="BO__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="go" title="gonads" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -877,9 +877,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[GO__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[GO__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="GO__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[GO__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[GO__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="GO__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="go_hctz" title="hydrochlorothiazide, gonads" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -902,9 +902,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="[GO__Cpl_hctz]" label="plasma" unit="mmole/liter" scale="linear"/>
-          <curve id="[GO__Cti_hctz]" label="tissue" unit="mmole/liter" scale="linear"/>
-          <curve id="GO__Cu_ti_hctz" label="tissue unbound" unit="mmole/liter" scale="linear"/>
+          <curve id="[GO__Cpl_hctz]" label="plasma" unit="uM" scale="linear"/>
+          <curve id="[GO__Cti_hctz]" label="tissue" unit="uM" scale="linear"/>
+          <curve id="GO__Cu_ti_hctz" label="tissue unbound" unit="uM" scale="linear"/>
         </panel>
         <panel id="blood" title="blood sample" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -927,9 +927,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="Carm_hctz" label="plasma (sample)" unit="mmole/liter" scale="linear"/>
-          <curve id="Carm_free_hctz" label="unbound (sample)" unit="mmole/liter" scale="linear"/>
-          <curve id="Carm_blood_hctz" label="blood (sample)" unit="mmole/liter" scale="linear"/>
+          <curve id="Carm_hctz" label="plasma (sample)" unit="uM" scale="linear"/>
+          <curve id="Carm_free_hctz" label="unbound (sample)" unit="uM" scale="linear"/>
+          <curve id="Carm_blood_hctz" label="blood (sample)" unit="uM" scale="linear"/>
         </panel>
         <panel id="blood_hctz" title="hydrochlorothiazide, blood sample" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -952,9 +952,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="Carm_hctz" label="plasma (sample)" unit="mmole/liter" scale="linear"/>
-          <curve id="Carm_free_hctz" label="unbound (sample)" unit="mmole/liter" scale="linear"/>
-          <curve id="Carm_blood_hctz" label="blood (sample)" unit="mmole/liter" scale="linear"/>
+          <curve id="Carm_hctz" label="plasma (sample)" unit="uM" scale="linear"/>
+          <curve id="Carm_free_hctz" label="unbound (sample)" unit="uM" scale="linear"/>
+          <curve id="Carm_blood_hctz" label="blood (sample)" unit="uM" scale="linear"/>
         </panel>
         <panel id="blood_txt_OBS__arm_vein__the_observer_Carm_of_every_substance" title="blood sample" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -977,9 +977,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="Carm_hctz" label="plasma (sample)" unit="mmole/liter" scale="linear"/>
-          <curve id="Carm_free_hctz" label="unbound (sample)" unit="mmole/liter" scale="linear"/>
-          <curve id="Carm_blood_hctz" label="blood (sample)" unit="mmole/liter" scale="linear"/>
+          <curve id="Carm_hctz" label="plasma (sample)" unit="uM" scale="linear"/>
+          <curve id="Carm_free_hctz" label="unbound (sample)" unit="uM" scale="linear"/>
+          <curve id="Carm_blood_hctz" label="blood (sample)" unit="uM" scale="linear"/>
         </panel>
         <panel id="sample" title="blood sample" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -1002,9 +1002,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="Carm_hctz" label="plasma (sample)" unit="mmole/liter" scale="linear"/>
-          <curve id="Carm_free_hctz" label="unbound (sample)" unit="mmole/liter" scale="linear"/>
-          <curve id="Carm_blood_hctz" label="blood (sample)" unit="mmole/liter" scale="linear"/>
+          <curve id="Carm_hctz" label="plasma (sample)" unit="uM" scale="linear"/>
+          <curve id="Carm_free_hctz" label="unbound (sample)" unit="uM" scale="linear"/>
+          <curve id="Carm_blood_hctz" label="blood (sample)" unit="uM" scale="linear"/>
         </panel>
         <panel id="hctz" title="hydrochlorothiazide" xLabel="time" yLabel="concentration">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -1027,9 +1027,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="Carm_hctz" label="plasma (sample)" unit="mmole/liter" scale="linear"/>
-          <curve id="Carm_free_hctz" label="unbound (sample)" unit="mmole/liter" scale="linear"/>
-          <curve id="Carm_blood_hctz" label="blood (sample)" unit="mmole/liter" scale="linear"/>
+          <curve id="Carm_hctz" label="plasma (sample)" unit="uM" scale="linear"/>
+          <curve id="Carm_free_hctz" label="unbound (sample)" unit="uM" scale="linear"/>
+          <curve id="Carm_blood_hctz" label="blood (sample)" unit="uM" scale="linear"/>
         </panel>
         <panel id="lumen" title="intestinal lumen" xLabel="time" yLabel="amount">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -1052,18 +1052,18 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="GU__Clumen_st_hctz" label="stomach amount" unit="mmole" scale="linear"/>
-          <curve id="GU__Clumen_du_hctz" label="duodenum amount" unit="mmole" scale="linear"/>
-          <curve id="GU__Clumen_jej1_hctz" label="upper jejunum amount" unit="mmole" scale="linear"/>
-          <curve id="GU__Clumen_jej2_hctz" label="lower jejunum amount" unit="mmole" scale="linear"/>
-          <curve id="GU__Clumen_ile1_hctz" label="upper ileum amount" unit="mmole" scale="linear"/>
-          <curve id="GU__Clumen_ile2_hctz" label="lower ileum amount" unit="mmole" scale="linear"/>
-          <curve id="GU__Clumen_cae_hctz" label="caecum amount" unit="mmole" scale="linear"/>
-          <curve id="GU__Clumen_asc_hctz" label="ascending colon amount" unit="mmole" scale="linear"/>
-          <curve id="GU__Clumen_tra_hctz" label="transverse colon amount" unit="mmole" scale="linear"/>
-          <curve id="GU__Clumen_des_hctz" label="descending colon amount" unit="mmole" scale="linear"/>
-          <curve id="GU__Clumen_sig_hctz" label="sigmoid colon amount" unit="mmole" scale="linear"/>
-          <curve id="GU__Clumen_rec_hctz" label="rectum amount" unit="mmole" scale="linear"/>
+          <curve id="GU__Clumen_st_hctz" label="stomach amount" unit="umol" scale="linear"/>
+          <curve id="GU__Clumen_du_hctz" label="duodenum amount" unit="umol" scale="linear"/>
+          <curve id="GU__Clumen_jej1_hctz" label="upper jejunum amount" unit="umol" scale="linear"/>
+          <curve id="GU__Clumen_jej2_hctz" label="lower jejunum amount" unit="umol" scale="linear"/>
+          <curve id="GU__Clumen_ile1_hctz" label="upper ileum amount" unit="umol" scale="linear"/>
+          <curve id="GU__Clumen_ile2_hctz" label="lower ileum amount" unit="umol" scale="linear"/>
+          <curve id="GU__Clumen_cae_hctz" label="caecum amount" unit="umol" scale="linear"/>
+          <curve id="GU__Clumen_asc_hctz" label="ascending colon amount" unit="umol" scale="linear"/>
+          <curve id="GU__Clumen_tra_hctz" label="transverse colon amount" unit="umol" scale="linear"/>
+          <curve id="GU__Clumen_des_hctz" label="descending colon amount" unit="umol" scale="linear"/>
+          <curve id="GU__Clumen_sig_hctz" label="sigmoid colon amount" unit="umol" scale="linear"/>
+          <curve id="GU__Clumen_rec_hctz" label="rectum amount" unit="umol" scale="linear"/>
         </panel>
         <panel id="lumen_hctz" title="hydrochlorothiazide, intestinal lumen" xLabel="time" yLabel="amount">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -1086,18 +1086,18 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="GU__Clumen_st_hctz" label="stomach amount" unit="mmole" scale="linear"/>
-          <curve id="GU__Clumen_du_hctz" label="duodenum amount" unit="mmole" scale="linear"/>
-          <curve id="GU__Clumen_jej1_hctz" label="upper jejunum amount" unit="mmole" scale="linear"/>
-          <curve id="GU__Clumen_jej2_hctz" label="lower jejunum amount" unit="mmole" scale="linear"/>
-          <curve id="GU__Clumen_ile1_hctz" label="upper ileum amount" unit="mmole" scale="linear"/>
-          <curve id="GU__Clumen_ile2_hctz" label="lower ileum amount" unit="mmole" scale="linear"/>
-          <curve id="GU__Clumen_cae_hctz" label="caecum amount" unit="mmole" scale="linear"/>
-          <curve id="GU__Clumen_asc_hctz" label="ascending colon amount" unit="mmole" scale="linear"/>
-          <curve id="GU__Clumen_tra_hctz" label="transverse colon amount" unit="mmole" scale="linear"/>
-          <curve id="GU__Clumen_des_hctz" label="descending colon amount" unit="mmole" scale="linear"/>
-          <curve id="GU__Clumen_sig_hctz" label="sigmoid colon amount" unit="mmole" scale="linear"/>
-          <curve id="GU__Clumen_rec_hctz" label="rectum amount" unit="mmole" scale="linear"/>
+          <curve id="GU__Clumen_st_hctz" label="stomach amount" unit="umol" scale="linear"/>
+          <curve id="GU__Clumen_du_hctz" label="duodenum amount" unit="umol" scale="linear"/>
+          <curve id="GU__Clumen_jej1_hctz" label="upper jejunum amount" unit="umol" scale="linear"/>
+          <curve id="GU__Clumen_jej2_hctz" label="lower jejunum amount" unit="umol" scale="linear"/>
+          <curve id="GU__Clumen_ile1_hctz" label="upper ileum amount" unit="umol" scale="linear"/>
+          <curve id="GU__Clumen_ile2_hctz" label="lower ileum amount" unit="umol" scale="linear"/>
+          <curve id="GU__Clumen_cae_hctz" label="caecum amount" unit="umol" scale="linear"/>
+          <curve id="GU__Clumen_asc_hctz" label="ascending colon amount" unit="umol" scale="linear"/>
+          <curve id="GU__Clumen_tra_hctz" label="transverse colon amount" unit="umol" scale="linear"/>
+          <curve id="GU__Clumen_des_hctz" label="descending colon amount" unit="umol" scale="linear"/>
+          <curve id="GU__Clumen_sig_hctz" label="sigmoid colon amount" unit="umol" scale="linear"/>
+          <curve id="GU__Clumen_rec_hctz" label="rectum amount" unit="umol" scale="linear"/>
         </panel>
         <panel id="urine_amount" title="urine" xLabel="time" yLabel="amount">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -1120,7 +1120,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="Aurine_hctz" label="amount" unit="mmole" scale="linear"/>
+          <curve id="Aurine_hctz" label="amount" unit="umol" scale="linear"/>
         </panel>
         <panel id="urine_rate" title="urine" xLabel="time" yLabel="rate">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -1143,7 +1143,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="Rurine_hctz" label="rate" unit="mmole/min" scale="linear"/>
+          <curve id="Rurine_hctz" label="rate" unit="umol/hr" scale="linear"/>
         </panel>
         <panel id="urine_hctz_amount" title="hydrochlorothiazide, urine" xLabel="time" yLabel="amount">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -1166,7 +1166,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="Aurine_hctz" label="amount" unit="mmole" scale="linear"/>
+          <curve id="Aurine_hctz" label="amount" unit="umol" scale="linear"/>
         </panel>
         <panel id="urine_hctz_rate" title="hydrochlorothiazide, urine" xLabel="time" yLabel="rate">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -1189,7 +1189,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="Rurine_hctz" label="rate" unit="mmole/min" scale="linear"/>
+          <curve id="Rurine_hctz" label="rate" unit="umol/hr" scale="linear"/>
         </panel>
         <panel id="feces" title="feces" xLabel="time" yLabel="amount">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -1212,7 +1212,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="Afeces_hctz" label="amount" unit="mmole" scale="linear"/>
+          <curve id="Afeces_hctz" label="amount" unit="umol" scale="linear"/>
         </panel>
         <panel id="feces_hctz" title="hydrochlorothiazide, feces" xLabel="time" yLabel="amount">
           <simulation end="5760.0" points="576" xUnit="hr">
@@ -1235,7 +1235,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="severe, 19.5 ml/min" value="19.5"/>
             <option label="Niemeyer 1983 W, 10 ml/min" value="10.0"/>
           </knob>
-          <curve id="Afeces_hctz" label="amount" unit="mmole" scale="linear"/>
+          <curve id="Afeces_hctz" label="amount" unit="umol" scale="linear"/>
         </panel>
       </panels>
     </annotation>

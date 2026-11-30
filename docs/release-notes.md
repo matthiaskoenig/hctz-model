@@ -1,5 +1,63 @@
 # Release notes
 
+## Release notes for hctz-model 0.14.2
+
+Made from pkdb_models 10b3e18d87 with pkpdsim 0.49.4.
+
+App: <https://matthiaskoenig.github.io/hctz-model/hctz_app.html>
+
+The changes since 0.14.1.
+
+### Core libraries
+
+pkpdsim 0.49.3 → 0.49.4:
+
+- **The panels of a body figure are drawn in the house units** ([matthiaskoenig/sbmlsim#767](https://github.com/matthiaskoenig/sbmlsim/issues/767)).
+- `sbmlsim>=0.59.5`: `panels_from_figure` takes the unit a readout is drawn in, a panel names a unit in the short form of pint as the static figures do (`time [h]`, `μM`), and the web app of a model ships sbmlsim-web 0.7.9, whose whole-body page keeps its settings card still on a pick, draws the plots of the figure as every other plot of the app and names no versions in its footer.
+
+sbmlsim 0.59.4 → 0.59.5:
+
+- A result of the service of the panels names a unit in the short form of pint, the form the axes of the static figures of sbmlsim name it in: `hr` is `h`, `uM` and `µM` are `μM`, `mmole/liter` is `mmol/l`, a unit id of a model is its expression ([#767](https://github.com/matthiaskoenig/sbmlsim/issues/767), [#768](https://github.com/matthiaskoenig/sbmlsim/pull/768)).
+- `sbmlsim.panel_figure.panels_from_figure(..., unit=)` takes the unit the curve of a readout is drawn in, given the readout of the sidecar, so a model package draws the panels of its figure in its house units (µM, µmol) instead of the mmole/liter of the model ([#767](https://github.com/matthiaskoenig/sbmlsim/issues/767), [#768](https://github.com/matthiaskoenig/sbmlsim/pull/768)).
+- sbmlsim-web 0.7.9 in the web app of a model and the service of the panels ([#769](https://github.com/matthiaskoenig/sbmlsim/pull/769)).
+
+### Libraries
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `pkpdsim` | 0.49.3 | 0.49.4 |
+| `sbmlsim` | 0.59.4 | 0.59.5 |
+
+<details>
+<summary>All changed packages</summary>
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `pkpdsim` | 0.49.3 | 0.49.4 |
+| `sbmlsim` | 0.59.4 | 0.59.5 |
+
+</details>
+
+### Data
+
+No changes.
+
+### Analysis
+
+#### Models
+
+- `hctz_body.xml`: changed, with the same species, reactions and parameter values
+- `hctz_body_flat.xml`: changed, with the same species, reactions and parameter values
+- `hctz_fluid.xml`: changed, with the same species, reactions and parameter values
+
+#### Experiments
+
+No changes.
+
+#### Fits
+
+No changes.
+
 ## Release notes for hctz-model 0.14.1
 
 Made from pkdb_models 3d4e35f106 with pkpdsim 0.49.3.

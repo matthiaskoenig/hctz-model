@@ -47,6 +47,7 @@ import json
 from collections.abc import Mapping
 from pathlib import Path
 
+from pkpdsim.webapp import readout_unit
 from sbmlsim.panel import (
     AppPage,
     Choice,
@@ -205,15 +206,15 @@ DOSE = Knob(
 
 #: the concentration of hydrochlorothiazide in the plasma of an arm vein, the
 #: observable of the plasma data of the fits
-PLASMA = PanelCurve(id="Carm_hctz", label="plasma", unit="µM", scale="linear")
+PLASMA = PanelCurve(id="Carm_hctz", label="plasma", unit="μM", scale="linear")
 
 #: the cumulative amount of hydrochlorothiazide in the urine, the observable of
 #: the urinary excretion of the fits: the renal clearance integrated over the
 #: time, which is what the renal function changes
-URINE = PanelCurve(id="Aurine_hctz", label="urinary amount", unit="µmol")
+URINE = PanelCurve(id="Aurine_hctz", label="urinary amount", unit="μmol")
 
 #: the plasma concentrations of the 50 mg tablet in `ng/ml` in the data and in
-#: `µM` as the curve: the mean and the standard deviation of eight healthy
+#: `μM` as the curve: the mean and the standard deviation of eight healthy
 #: subjects who fasted (Barbhaiya1982, Fig1), and the patient W of Niemeyer1983
 #: (Fig1), a creatinine clearance of 10 ml/min; both are training data of the PK
 #: fit. The patients C and S of Niemeyer1983 are left out: each has a sample
@@ -246,7 +247,7 @@ PLASMA_DATA: tuple[PanelData, ...] = (
 )
 
 #: the cumulative urinary excretion of the 50 mg capsule of three patients of
-#: Beermann1976 (Tab1), in `mg` in the data and in `µmol` as the curve: the
+#: Beermann1976 (Tab1), in `mg` in the data and in `μmol` as the curve: the
 #: patients I and III have a normal renal function, the patient II a serum
 #: creatinine of 1.6 mg/dl; the patient III is training data of the PK fit, the
 #: patients I and II are validation data
@@ -383,6 +384,7 @@ FIGURE_PANELS, FIGURE = panels_from_figure(
     knobs=(DOSE, BODYWEIGHT_KNOB, RENAL_FUNCTION),
     title="Whole-body model",
     group=_curve_of,
+    unit=readout_unit,
 )
 
 #: the panels of the model, by their ids
