@@ -44,7 +44,7 @@ class U(templates.U):
     per_hr = UnitDefinition("per_hr", "1/hr")
     mg_per_min = UnitDefinition("mg_per_min", "mg/min")
     l_per_kg = UnitDefinition("l_per_kg", "l/kg")
-    mmHg = UnitDefinition("mmHg", "133.32239 N/m^2")
+    mmHg = UnitDefinition("mmHg", "133.322387415 pascal")
     ml_per_min = UnitDefinition("ml_per_min", "ml/min")
     ml_per_l = UnitDefinition("ml_per_l", "ml/l")
     mmole_per_l_ml = UnitDefinition("mmole_per_l_ml", "mmole/l/ml")

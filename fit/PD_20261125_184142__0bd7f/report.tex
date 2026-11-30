@@ -30,7 +30,7 @@ A data point is weighted with the inverse of its coefficient of variation, $w^{p
 
 The optimizer searched the parameters in log10 space within their bounds; bounds, values and intervals are given in the units of the fit parameters, the units of the table of the parameters.
 
-The objective was minimized in 48 runs with the trust region reflective method \cite{Branch1999} of the least squares optimizer of SciPy \cite{Virtanen2020}, with a Jacobian of finite forward differences with the default relative step of SciPy.
+The objective was minimized in 48 runs with the trust region reflective method \cite{Branch1999} of sbmlsim-core, the algorithm of the least squares optimizer of SciPy \cite{Virtanen2020}, with a Jacobian of finite forward differences with the default relative step of SciPy.
 
 The start values of the runs were drawn by latin hypercube sampling \cite{McKay1979} log-uniformly, i.e. uniformly in the logarithm of the parameters, within their bounds, with the seed 1234.
 
@@ -74,7 +74,7 @@ The identifiability of the parameters was analysed with the profile likelihood \
 \mathrm{PL}(p_j) = \min_{p_{l \neq j}} F(\vec{p})
 \end{equation}
 
-At every point of a scan the other parameters were re-optimized from the previous point with the least squares optimizer of SciPy with the relative step 0.001. A scan ran from the optimum in both directions in the space of the optimizer, with steps in decades of the parameter, starting at 0.1. A step which raised the objective by more than 0.2 of the distance between the objective at the optimum and the threshold was reduced by the factor 2 and repeated, down to 0.01, and the step after one which raised it by less than that divided by the factor was enlarged by the factor, up to 1. A scan stopped at the threshold, at the bound of the parameter, at a point which failed or after 50 points.
+At every point of a scan the other parameters were re-optimized from the previous point with the least squares optimizer of SciPy, which sbmlsim-core runs with the relative step 0.001. A scan ran from the optimum in both directions in the space of the optimizer, with steps in decades of the parameter, starting at the scale of its parameter, $\sqrt{2 \Delta F_{\max}}\, \mathrm{SE}_j$ with the standard error of the Fisher information at the optimum and the largest rise of a step $\Delta F_{\max}$, or at 0.1 without a standard error. A step which raised the objective by more than 0.2 of the distance between the objective at the optimum and the threshold, $\Delta F_{\max}$, was reduced by the curvature its rise $\Delta F$ gives, to $h \sqrt{\Delta F_{\max} / (2 \Delta F)}$, and repeated, down to 0.01, and the step after one which raised it by less than that divided by the factor 2 was enlarged by the factor, up to 1. A scan stopped at the threshold, at the bound of the parameter, at a point which failed or after 50 points.
 
 The confidence intervals are the values at which the profile crosses the threshold of the likelihood ratio test
 

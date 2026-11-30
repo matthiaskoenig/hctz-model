@@ -1,5 +1,131 @@
 # Release notes
 
+## Release notes for hctz-model 0.13.0
+
+Made from pkdb_models bff57d2667 with pkpdsim 0.49.1.
+
+App: <https://matthiaskoenig.github.io/hctz-model/hctz_app.html>
+
+The changes since 0.12.0.
+
+### Core libraries
+
+pkpdsim 0.48.0 → 0.49.1:
+
+- **The unit of a temperature in degree Celsius is `delta_degC`** (#296): `OrganUnits.degC` (`PU.degC`) was the unit definition `degC` with the definition kelvin, a kelvin step whose number is the temperature in degree Celsius.
+- **The kidney outflow check reads its individuals on the model of the engine core** (#295): the validity of the kidney outflow read the start values of every individual with the references of sbmlsim on `loaded_model`, a roadrunner compile of the flat model at O0.
+- **`run_fit` imports `SamplingType` from `sbmlsim.fit.options`**, where sbmlsim 0.59.0 keeps it (`sbmlsim.fit.sampling` is gone).
+- **The browser examples** (cardiovascular, lobes) are exported again with the runtime of sbmlsim-core 0.49.0, their provenance names sbmlsim 0.59.0 and sbmlsim-core 0.49.0.
+- The optima of a fit agree with those of scipy within the tolerance of the optimizer, not bitwise, and a differential evolution draws other populations than before (see the release notes of sbmlsim 0.59.0).
+
+sbmlsim 0.58.0 → 0.59.1 (latest 5 of 42):
+
+- **A unit of pint which a model defines again is no unit of the host.**
+- **Two units are the same unit within a relative tolerance.**
+- **Normalized residuals of data of a negative mean.**
+- **A fit whose start values do not integrate.**
+- **A dimensionless unit with a factor.**
+
+### Libraries
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `pkpdsim` | 0.48.0 | 0.49.1 |
+| `sbmlsim` | 0.58.0 | 0.59.1 |
+| `sbmlsim-core` | 0.46.0 | 0.49.1 |
+
+59 other packages changed.
+
+<details>
+<summary>All changed packages</summary>
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `aiofile` | 3.12.3 | - |
+| `aiohappyeyeballs` | 2.7.1 | - |
+| `aiohttp` | 3.14.5 | - |
+| `aiohttp-retry` | 2.9.1 | - |
+| `aiosignal` | 1.4.0 | - |
+| `annotated-doc` | 0.0.7 | - |
+| `beartype` | 0.23.1 | - |
+| `cachetools` | 8.0.2 | - |
+| `caio` | 0.12.10 | - |
+| `cffi` | 2.1.1 | - |
+| `cryptography` | 50.0.2 | - |
+| `cyclopts` | 5.5.3 | - |
+| `dnspython` | 2.9.2 | - |
+| `docstring-parser` | 0.18.0 | - |
+| `durationpy` | 0.12 | - |
+| `email-validator` | 2.4.0 | - |
+| `exceptiongroup` | 1.3.2 | - |
+| `fastapi` | 0.165.0 | - |
+| `fastmcp` | 4.2.6 | - |
+| `fastmcp-slim` | 4.2.6 | - |
+| `frozenlist` | 1.8.0 | - |
+| `griffelib` | 2.4.1 | - |
+| `hera` | 7.2.0 | - |
+| `httpcore` | 1.0.9 | - |
+| `httpx` | 0.29.0 | - |
+| `joserfc` | 1.8.0 | - |
+| `jsonref` | 1.1.0 | - |
+| `jsonschema-path` | 0.5.0 | - |
+| `kubernetes` | 37.0.3 | - |
+| `mcp` | 2.3.0 | - |
+| `mcp-types` | 2.3.0 | - |
+| `multidict` | 7.2.1 | - |
+| `oauthlib` | 4.0.1 | - |
+| `openapi-pydantic` | 0.6.0 | - |
+| `opentelemetry-api` | 1.45.2 | - |
+| `pathable` | 0.6.0 | - |
+| `pkpdsim` | 0.48.0 | 0.49.1 |
+| `propcache` | 0.5.4 | - |
+| `py-key-value-aio` | 0.5.0 | - |
+| `pycparser` | 3.12 | - |
+| `pydantic-settings` | 2.16.3 | - |
+| `pyjwt` | 2.15.1 | - |
+| `pyperclip` | 1.11.0 | - |
+| `python-dotenv` | 1.2.4 | - |
+| `python-multipart` | 0.0.34 | - |
+| `pywin32` | 312 | - |
+| `requests-oauthlib` | 2.0.0 | - |
+| `rich-rst` | 2.2.0 | - |
+| `sbmlsim` | 0.58.0 | 0.59.1 |
+| `sbmlsim-core` | 0.46.0 | 0.49.1 |
+| `shellingham` | 1.5.4 | - |
+| `simrun` | 0.3.2 | 0.7.0 |
+| `sse-starlette` | 3.7.1 | - |
+| `starlette` | 1.10.0 | - |
+| `tomlkit` | 0.15.3 | - |
+| `typer` | 0.29.3 | - |
+| `uncalled-for` | 0.6.2 | - |
+| `uvicorn` | 0.54.0 | - |
+| `watchfiles` | 1.3.0 | - |
+| `websocket-client` | 1.9.2 | - |
+| `websockets` | 17.4 | - |
+| `yarl` | 1.25.1 | - |
+
+</details>
+
+### Data
+
+No changes.
+
+### Analysis
+
+#### Models
+
+- `hctz_body.xml`: changed, with the same species, reactions and parameter values
+- `hctz_body_flat.xml`: changed, with the same species, reactions and parameter values
+- `hctz_fluid.xml`: changed, with the same species, reactions and parameter values
+
+#### Experiments
+
+No changes.
+
+#### Fits
+
+No changes.
+
 ## Release notes for hctz-model 0.12.0
 
 Made from pkdb_models 84ebd85869 with pkpdsim 0.48.0.

@@ -7,14 +7,14 @@
       "PD_20261125_184142__0bd7f"
     ],
     "versions": {
-      "sbmlsim": "0.58.0",
+      "sbmlsim": "0.59.1",
       "sbmlutils": "0.19.1",
       "libroadrunner": "2.12.0.dev724",
-      "pkpdsim": "0.48.0"
+      "pkpdsim": "0.49.1"
     },
-    "commit": "84ebd85869706830fcb79c620f77b75126b21f3d",
+    "commit": "bff57d2667115791cd920b9f85917e44309471ea",
     "dirty": null,
-    "date": "2026-11-29T11:26:24+01:00",
+    "date": "2026-11-30T12:46:46+01:00",
     "lock": null
   },
   "contexts": [
@@ -1781,7 +1781,7 @@
       "limitation_subtracted": 0,
       "metrics": {
         "GMFE": 1.7451836707058113,
-        "AFE": 0.6788047241559473,
+        "AFE": 0.6788047241559472,
         "within_1.25fold": 38.50931677018634,
         "within_1.5fold": 63.975155279503106,
         "within_2fold": 88.81987577639751,

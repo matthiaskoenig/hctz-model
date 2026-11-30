@@ -1,6 +1,6 @@
 # Hydrochlorothiazide (HCTZ) body model
 
-Model `hctz_body`, SBML Level 3 Version 2, read from hctz\_body\_flat.xml, written by sbmlsim-core 0.46.0.
+Model `hctz_body`, SBML Level 3 Version 2, read from hctz\_body\_flat.xml, written by sbmlsim-core 0.49.1.
 
 Hydrochlorothiazide (HCTZ) body model
 
@@ -492,11 +492,11 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{FLUID}_{\mathrm{\_f\_TBW}}$ | `FLUID__f_TBW` | Total body water (TBW) fraction of bodyweight | $0.55$ | l/kg | ✓ |
 | $\mathrm{FLUID}_{\mathrm{\_f\_ECF}}$ | `FLUID__f_ECF` | ECF fraction of TBW | $0.33$ | \- | ✓ |
 | $\mathrm{FLUID}_{\mathrm{\_ECF\_ref}}$ | `FLUID__ECF_ref` | Reference extracellular fluid volume (ECF) |  | l |  |
-| $\mathrm{FLUID}_{\mathrm{\_Psys\_ref}}$ | `FLUID__Psys_ref` | Reference systolic blood pressure | $120$ | (133.32239 N)/m<sup>2</sup> | ✓ |
-| $\mathrm{FLUID}_{\mathrm{\_Pdia\_ref}}$ | `FLUID__Pdia_ref` | Reference diastolic blood pressure | $80$ | (133.32239 N)/m<sup>2</sup> | ✓ |
-| $\mathrm{FLUID}_{\mathrm{\_bp\_systolic}}$ | `FLUID__bp_systolic` | Systolic blood pressure |  | (133.32239 N)/m<sup>2</sup> |  |
-| $\mathrm{FLUID}_{\mathrm{\_bp\_diastolic}}$ | `FLUID__bp_diastolic` | Diastolic blood pressure |  | (133.32239 N)/m<sup>2</sup> |  |
-| $\mathrm{FLUID}_{\mathrm{\_bp\_mean}}$ | `FLUID__bp_mean` | Mean arterial pressure |  | (133.32239 N)/m<sup>2</sup> |  |
+| $\mathrm{FLUID}_{\mathrm{\_Psys\_ref}}$ | `FLUID__Psys_ref` | Reference systolic blood pressure | $120$ | 133\.322387415 Pa | ✓ |
+| $\mathrm{FLUID}_{\mathrm{\_Pdia\_ref}}$ | `FLUID__Pdia_ref` | Reference diastolic blood pressure | $80$ | 133\.322387415 Pa | ✓ |
+| $\mathrm{FLUID}_{\mathrm{\_bp\_systolic}}$ | `FLUID__bp_systolic` | Systolic blood pressure |  | 133\.322387415 Pa |  |
+| $\mathrm{FLUID}_{\mathrm{\_bp\_diastolic}}$ | `FLUID__bp_diastolic` | Diastolic blood pressure |  | 133\.322387415 Pa |  |
+| $\mathrm{FLUID}_{\mathrm{\_bp\_mean}}$ | `FLUID__bp_mean` | Mean arterial pressure |  | 133\.322387415 Pa |  |
 | $\mathrm{FLUID}_{\mathrm{\_Mr\_nacl}}$ | `FLUID__Mr_nacl` | Molecular weight sodium chloride | $58.44$ | g/mol | ✓ |
 | $\mathrm{FLUID}_{\mathrm{\_Mr\_na}}$ | `FLUID__Mr_na` | Molecular weight sodium | $22.99$ | g/mol | ✓ |
 | $\mathrm{FLUID}_{\mathrm{\_Mr\_cl}}$ | `FLUID__Mr_cl` | Molecular weight chloride | $35.45$ | g/mol | ✓ |

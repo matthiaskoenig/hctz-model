@@ -21,10 +21,12 @@ the creatinine clearances of two patients of the study data. Every choice is
 labelled by its class or its patient and the GFR the model runs at, `GFR_base`
 of the model times its fraction, e.g. `mild, 69.5 ml/min`;
 `tests/models/test_panels.py` recomputes every value. The panels have no
-pre-initialization, so they run the reference individual of the model, 73 kg
-and a GFR of 125 ml/min, which their subtitles name. A number and its unit in a
-label or a subtitle are joined by a no-break space, so a line never breaks
-between them.
+pre-initialization, so they start at the reference individual of the model:
+73 kg and a GFR of 125 ml/min. Their subtitles name no value of a knob. The
+dose, the body weight and the renal function are the knobs, which show the
+value they are at and follow a reader, where a subtitle would keep naming the
+reference individual after the knobs left it. A number and its unit in a label
+are joined by a no-break space, so a line never breaks between them.
 
 The study data is the data the fits of the model use, delivered in the unit of
 the curve it is drawn under: the plasma concentrations of Barbhaiya1982 (50 mg,
@@ -63,8 +65,8 @@ IMPAIRMENT = "impairment"
 #: the id of the panel of the urinary excretion over the renal function
 EXCRETION = "excretion"
 
-#: the no-break space which joins a number and its unit in a label or a
-#: subtitle, so that a line never breaks between them
+#: the no-break space which joins a number and its unit in a label, so that a
+#: line never breaks between them
 NBSP = "\u00a0"
 
 #: the healthy GFR of the reference individual of the model [ml/min],
@@ -285,19 +287,11 @@ SIMULATION = PanelSimulation(
     uncertainty=UNCERTAINTY,
 )
 
-#: the reference individual the panels run, which their subtitles name
-REFERENCE_INDIVIDUAL = (
-    f"the reference individual, {BODYWEIGHT:g}{NBSP}kg and GFR {GFR:g}{NBSP}ml/min"
-)
-
 #: the plasma concentration over the renal function and the dose
 IMPAIRMENT_PANEL = Panel(
     id=IMPAIRMENT,
     title="Plasma concentration in renal impairment",
-    subtitle=(
-        "hydrochlorothiazide in an arm vein after a single oral tablet to "
-        f"{REFERENCE_INDIVIDUAL}"
-    ),
+    subtitle="hydrochlorothiazide in an arm vein after a single oral tablet",
     y_label="plasma conc.",
     x_max=PLASMA_X_MAX,
     knobs=(DOSE, BODYWEIGHT_KNOB, RENAL_FUNCTION),
@@ -314,7 +308,7 @@ EXCRETION_PANEL = Panel(
     title="Urinary excretion in renal impairment",
     subtitle=(
         "the cumulative amount of hydrochlorothiazide in the urine after a "
-        f"single oral tablet to {REFERENCE_INDIVIDUAL}"
+        "single oral tablet"
     ),
     y_label="urinary amount",
     knobs=(DOSE, BODYWEIGHT_KNOB, RENAL_FUNCTION),

@@ -1221,7 +1221,7 @@ model *hctz_body()
   unit FLUID__ml = 0.001 litre;
   unit FLUID__ml_per_l = 0.001 litre / litre;
   unit FLUID__ml_per_min = 0.001 litre / 60 second;
-  unit FLUID__mmHg = 133.322 newton / metre^2;
+  unit FLUID__mmHg = 133.322 pascal;
   unit FLUID__mmole_per_l_ml = 0.001 mole / (litre * 0.001 litre);
   unit FLUID__mmole_per_min_l = 0.001 mole / (60 second * litre);
   unit FLUID__per_min_l = 1 / (60 second * litre);
@@ -1256,7 +1256,7 @@ model *hctz_body()
   FLUID__ml is "ml";
   FLUID__ml_per_l is "ml/l";
   FLUID__ml_per_min is "ml/min";
-  FLUID__mmHg is "133.32239 N/m^2";
+  FLUID__mmHg is "133.322387415 pascal";
   FLUID__mmole_per_l_ml is "mmole/l/ml";
   FLUID__mmole_per_min_l is "mmole/min/liter";
   FLUID__per_min_l is "1/min/liter";
@@ -5016,8 +5016,8 @@ model *hctz_body()
   model hasTaxon "https://identifiers.org/taxonomy:9606"
   model hasProperty "https://identifiers.org/mamo:MAMO_0000046",
                     "https://identifiers.org/ncit:C15299"
-  model created "2026-11-29T11:08:04Z"
-  model modified "2026-11-29T11:08:04Z"
+  model created "2026-11-30T12:08:18Z"
+  model modified "2026-11-30T12:08:18Z"
   model creator1.givenName "Amanda"
   model creator1.familyName "Schwaiger"
   model creator1.organization "Charité - Universitätsmedizin Berlin, Charitéplatz 1, 10117 Berlin, Germany"

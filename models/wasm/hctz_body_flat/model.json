@@ -1,6 +1,6 @@
 {
  "contract": "model/2",
- "compiler": "sbmlsim-compiler 0.46.0",
+ "compiler": "sbmlsim-compiler 0.49.1",
  "id": "hctz_body",
  "states": [
   {
@@ -7813,7 +7813,7 @@
   "w_arm_sk": "dimensionless"
  },
  "unit_definitions": {
-  "FLUID__mmHg": "(133.32239*newton)/m^2"
+  "FLUID__mmHg": "(133.322387415*pascal)"
  },
  "time_unit": "min",
  "initial_assignments": [
