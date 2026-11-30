@@ -53,6 +53,42 @@
       "elements": [
         {
           "id": "e0",
+          "kind": "band",
+          "label": "Sim baseline (5-95 %)",
+          "legend": "Sim baseline (5-95 %)",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "fill": {
+              "opacity": 0.2
+            }
+          },
+          "z": -0.5,
+          "x": [
+            0.0,
+            40.0
+          ],
+          "low": [
+            0.0,
+            195.75499039927138
+          ],
+          "high": [
+            0.0,
+            251.44699386634485
+          ],
+          "median": [
+            0.0,
+            221.6412150403639
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e1",
           "kind": "curve",
           "label": "baseline black \u00b1 SD (n=9)",
           "legend": "baseline black \u00b1 SD (n=9)",
@@ -83,7 +119,7 @@
           ]
         },
         {
-          "id": "e1",
+          "id": "e2",
           "kind": "curve",
           "label": "baseline white \u00b1 SD (n=9)",
           "legend": "baseline white \u00b1 SD (n=9)",
@@ -114,115 +150,7 @@
           ]
         },
         {
-          "id": "e2",
-          "kind": "curve",
-          "label": "hctz black \u00b1 SD (n=9)",
-          "legend": "hctz black \u00b1 SD (n=9)",
-          "axis": "y",
-          "style": {
-            "color": "#1f77b4",
-            "opacity": 1.0,
-            "line": {
-              "type": "dashed",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "triangle_left",
-              "size": 6.0,
-              "fill": "#1f77b4",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            12.0,
-            24.0,
-            36.0
-          ],
-          "y": [
-            206.72268907563,
-            272.146118721461,
-            335.294117647058
-          ],
-          "yerr": [
-            42.857142857143,
-            47.488584474886,
-            59.16790004650166
-          ]
-        },
-        {
           "id": "e3",
-          "kind": "curve",
-          "label": "hctz white \u00b1 SD (n=9)",
-          "legend": "hctz white \u00b1 SD (n=9)",
-          "axis": "y",
-          "style": {
-            "color": "#1f77b4",
-            "opacity": 1.0,
-            "line": {
-              "type": "dashed",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "triangle_right",
-              "size": 6.0,
-              "fill": "#1f77b4",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            12.0,
-            24.0,
-            36.0
-          ],
-          "y": [
-            204.201680672268,
-            263.013698630136,
-            299.999999999999
-          ],
-          "yerr": [
-            30.252100840337,
-            34.703196347033,
-            38.932383973009344
-          ]
-        },
-        {
-          "id": "e4",
-          "kind": "band",
-          "label": "Sim baseline (5-95 %)",
-          "legend": "Sim baseline (5-95 %)",
-          "axis": "y",
-          "style": {
-            "color": "#000000",
-            "opacity": 1.0,
-            "line": {
-              "type": "solid",
-              "width": 2.0
-            },
-            "fill": {
-              "opacity": 0.3
-            }
-          },
-          "x": [
-            0.0,
-            40.0
-          ],
-          "low": [
-            0.0,
-            195.75499039927138
-          ],
-          "high": [
-            0.0,
-            251.44699386634485
-          ],
-          "median": [
-            0.0,
-            221.6412150403639
-          ]
-        },
-        {
-          "id": "e5",
           "kind": "band",
           "label": "Sim hctz (5-95 %)",
           "legend": "Sim hctz (5-95 %)",
@@ -235,9 +163,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             0.0,
             0.19726672748036014,
@@ -509,6 +438,81 @@
             362.69555250482216,
             364.84994958771034,
             371.11631306170625
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e4",
+          "kind": "curve",
+          "label": "hctz black \u00b1 SD (n=9)",
+          "legend": "hctz black \u00b1 SD (n=9)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "triangle_left",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0,
+            24.0,
+            36.0
+          ],
+          "y": [
+            206.72268907563,
+            272.146118721461,
+            335.294117647058
+          ],
+          "yerr": [
+            42.857142857143,
+            47.488584474886,
+            59.16790004650166
+          ]
+        },
+        {
+          "id": "e5",
+          "kind": "curve",
+          "label": "hctz white \u00b1 SD (n=9)",
+          "legend": "hctz white \u00b1 SD (n=9)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "triangle_right",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0,
+            24.0,
+            36.0
+          ],
+          "y": [
+            204.201680672268,
+            263.013698630136,
+            299.999999999999
+          ],
+          "yerr": [
+            30.252100840337,
+            34.703196347033,
+            38.932383973009344
           ]
         }
       ]

@@ -54,6 +54,58 @@
         {
           "id": "e0",
           "kind": "curve",
+          "label": "Placebo",
+          "legend": "Placebo",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            2.6645352591003757e-12,
+            2.6648017126262857e-08,
+            2.9310154303630043e-07,
+            2.957636802136676e-06,
+            2.9602989393140433e-05,
+            0.000296056515303178,
+            0.0029605917744035537,
+            0.02960594436540731,
+            0.2960594702754449,
+            2.9605947293758206,
+            29.605947320379578,
+            120.0
+          ],
+          "y": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "e1",
+          "kind": "curve",
           "label": "HCTZ 100 mg",
           "legend": "HCTZ 100 mg",
           "axis": "y",
@@ -164,7 +216,7 @@
           ]
         },
         {
-          "id": "e1",
+          "id": "e2",
           "kind": "curve",
           "label": "HCTZ 50 mg",
           "legend": "HCTZ 50 mg",
@@ -262,7 +314,7 @@
           ]
         },
         {
-          "id": "e2",
+          "id": "e3",
           "kind": "curve",
           "label": "HCTZ 25 mg",
           "legend": "HCTZ 25 mg",
@@ -342,7 +394,7 @@
           ]
         },
         {
-          "id": "e3",
+          "id": "e4",
           "kind": "curve",
           "label": "HCTZ 12.5 mg",
           "legend": "HCTZ 12.5 mg",
@@ -412,9 +464,39 @@
             0.0030027035441263284,
             0.00023148646622805224
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "p1",
+      "row": 0,
+      "column": 1,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time",
+        "unit": "h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "Extracellular fluid",
+        "unit": "l",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
         {
-          "id": "e4",
+          "id": "e5",
           "kind": "curve",
           "label": "Placebo",
           "legend": "Placebo",
@@ -450,53 +532,23 @@
             120.0
           ],
           "y": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
+            13.247388460967105,
+            13.247388460967105,
+            13.247388460967105,
+            13.247388460967105,
+            13.247388460967105,
+            13.247388460967105,
+            13.247388460967105,
+            13.247388460967105,
+            13.247388460967105,
+            13.247388460967105,
+            13.247388460967105,
+            13.247388460967105,
+            13.247388460967105
           ]
-        }
-      ]
-    },
-    {
-      "id": "p1",
-      "row": 0,
-      "column": 1,
-      "row_span": 1,
-      "column_span": 1,
-      "x": {
-        "label": "time",
-        "unit": "h",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "y": {
-        "label": "Extracellular fluid",
-        "unit": "l",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "legend": true,
-      "elements": [
+        },
         {
-          "id": "e5",
+          "id": "e6",
           "kind": "curve",
           "label": "HCTZ 100 mg",
           "legend": "HCTZ 100 mg",
@@ -726,7 +778,7 @@
           ]
         },
         {
-          "id": "e6",
+          "id": "e7",
           "kind": "curve",
           "label": "HCTZ 50 mg",
           "legend": "HCTZ 50 mg",
@@ -968,7 +1020,7 @@
           ]
         },
         {
-          "id": "e7",
+          "id": "e8",
           "kind": "curve",
           "label": "HCTZ 25 mg",
           "legend": "HCTZ 25 mg",
@@ -1206,7 +1258,7 @@
           ]
         },
         {
-          "id": "e8",
+          "id": "e9",
           "kind": "curve",
           "label": "HCTZ 12.5 mg",
           "legend": "HCTZ 12.5 mg",
@@ -1420,9 +1472,39 @@
             13.251387596131538,
             13.251987641143431
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "row": 0,
+      "column": 2,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time",
+        "unit": "h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "Sodium ECF",
+        "unit": "mmol/l",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
         {
-          "id": "e9",
+          "id": "e10",
           "kind": "curve",
           "label": "Placebo",
           "legend": "Placebo",
@@ -1458,53 +1540,23 @@
             120.0
           ],
           "y": [
-            13.247388460967105,
-            13.247388460967105,
-            13.247388460967105,
-            13.247388460967105,
-            13.247388460967105,
-            13.247388460967105,
-            13.247388460967105,
-            13.247388460967105,
-            13.247388460967105,
-            13.247388460967105,
-            13.247388460967105,
-            13.247388460967105,
-            13.247388460967105
+            139.941051142325,
+            139.941051142325,
+            139.941051142325,
+            139.941051142325,
+            139.941051142325,
+            139.941051142325,
+            139.941051142325,
+            139.941051142325,
+            139.941051142325,
+            139.941051142325,
+            139.941051142325,
+            139.941051142325,
+            139.941051142325
           ]
-        }
-      ]
-    },
-    {
-      "id": "p2",
-      "row": 0,
-      "column": 2,
-      "row_span": 1,
-      "column_span": 1,
-      "x": {
-        "label": "time",
-        "unit": "h",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "y": {
-        "label": "Sodium ECF",
-        "unit": "mmol/l",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "legend": true,
-      "elements": [
+        },
         {
-          "id": "e10",
+          "id": "e11",
           "kind": "curve",
           "label": "HCTZ 100 mg",
           "legend": "HCTZ 100 mg",
@@ -1748,7 +1800,7 @@
           ]
         },
         {
-          "id": "e11",
+          "id": "e12",
           "kind": "curve",
           "label": "HCTZ 50 mg",
           "legend": "HCTZ 50 mg",
@@ -1980,7 +2032,7 @@
           ]
         },
         {
-          "id": "e12",
+          "id": "e13",
           "kind": "curve",
           "label": "HCTZ 25 mg",
           "legend": "HCTZ 25 mg",
@@ -2202,7 +2254,7 @@
           ]
         },
         {
-          "id": "e13",
+          "id": "e14",
           "kind": "curve",
           "label": "HCTZ 12.5 mg",
           "legend": "HCTZ 12.5 mg",
@@ -2398,9 +2450,39 @@
             138.14604680897955,
             138.2410874981511
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "row": 0,
+      "column": 3,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time",
+        "unit": "h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "Chloride ECF",
+        "unit": "mmol/l",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
         {
-          "id": "e14",
+          "id": "e15",
           "kind": "curve",
           "label": "Placebo",
           "legend": "Placebo",
@@ -2436,53 +2518,23 @@
             120.0
           ],
           "y": [
-            139.941051142325,
-            139.941051142325,
-            139.941051142325,
-            139.941051142325,
-            139.941051142325,
-            139.941051142325,
-            139.941051142325,
-            139.941051142325,
-            139.941051142325,
-            139.941051142325,
-            139.941051142325,
-            139.941051142325,
-            139.941051142325
+            102.37624196007653,
+            102.37624196007653,
+            102.37624196007653,
+            102.37624196007653,
+            102.37624196007653,
+            102.37624196007653,
+            102.37624196007653,
+            102.37624196007653,
+            102.37624196007653,
+            102.37624196007653,
+            102.37624196007653,
+            102.37624196007653,
+            102.37624196007653
           ]
-        }
-      ]
-    },
-    {
-      "id": "p3",
-      "row": 0,
-      "column": 3,
-      "row_span": 1,
-      "column_span": 1,
-      "x": {
-        "label": "time",
-        "unit": "h",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "y": {
-        "label": "Chloride ECF",
-        "unit": "mmol/l",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "legend": true,
-      "elements": [
+        },
         {
-          "id": "e15",
+          "id": "e16",
           "kind": "curve",
           "label": "HCTZ 100 mg",
           "legend": "HCTZ 100 mg",
@@ -2720,7 +2772,7 @@
           ]
         },
         {
-          "id": "e16",
+          "id": "e17",
           "kind": "curve",
           "label": "HCTZ 50 mg",
           "legend": "HCTZ 50 mg",
@@ -2962,7 +3014,7 @@
           ]
         },
         {
-          "id": "e17",
+          "id": "e18",
           "kind": "curve",
           "label": "HCTZ 25 mg",
           "legend": "HCTZ 25 mg",
@@ -3194,7 +3246,7 @@
           ]
         },
         {
-          "id": "e18",
+          "id": "e19",
           "kind": "curve",
           "label": "HCTZ 12.5 mg",
           "legend": "HCTZ 12.5 mg",
@@ -3410,9 +3462,39 @@
             102.29990883224238,
             102.31531019444871
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "row": 1,
+      "column": 0,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time",
+        "unit": "h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "HCTZ urine",
+        "unit": "\u03bcmol",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
         {
-          "id": "e19",
+          "id": "e20",
           "kind": "curve",
           "label": "Placebo",
           "legend": "Placebo",
@@ -3448,53 +3530,23 @@
             120.0
           ],
           "y": [
-            102.37624196007653,
-            102.37624196007653,
-            102.37624196007653,
-            102.37624196007653,
-            102.37624196007653,
-            102.37624196007653,
-            102.37624196007653,
-            102.37624196007653,
-            102.37624196007653,
-            102.37624196007653,
-            102.37624196007653,
-            102.37624196007653,
-            102.37624196007653
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
           ]
-        }
-      ]
-    },
-    {
-      "id": "p4",
-      "row": 1,
-      "column": 0,
-      "row_span": 1,
-      "column_span": 1,
-      "x": {
-        "label": "time",
-        "unit": "h",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "y": {
-        "label": "HCTZ urine",
-        "unit": "\u03bcmol",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "legend": true,
-      "elements": [
+        },
         {
-          "id": "e20",
+          "id": "e21",
           "kind": "curve",
           "label": "HCTZ 100 mg",
           "legend": "HCTZ 100 mg",
@@ -3648,7 +3700,7 @@
           ]
         },
         {
-          "id": "e21",
+          "id": "e22",
           "kind": "curve",
           "label": "HCTZ 50 mg",
           "legend": "HCTZ 50 mg",
@@ -3778,7 +3830,7 @@
           ]
         },
         {
-          "id": "e22",
+          "id": "e23",
           "kind": "curve",
           "label": "HCTZ 25 mg",
           "legend": "HCTZ 25 mg",
@@ -3898,7 +3950,7 @@
           ]
         },
         {
-          "id": "e23",
+          "id": "e24",
           "kind": "curve",
           "label": "HCTZ 12.5 mg",
           "legend": "HCTZ 12.5 mg",
@@ -4000,9 +4052,39 @@
             41.73394447066924,
             41.87754371232596
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "row": 1,
+      "column": 1,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time",
+        "unit": "h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "diuresis",
+        "unit": "ml/h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
         {
-          "id": "e24",
+          "id": "e25",
           "kind": "curve",
           "label": "Placebo",
           "legend": "Placebo",
@@ -4038,53 +4120,23 @@
             120.0
           ],
           "y": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
+            58.40973342645699,
+            58.40973342645699,
+            58.40973342645699,
+            58.40973342645699,
+            58.40973342645699,
+            58.40973342645699,
+            58.40973342645699,
+            58.40973342645699,
+            58.40973342645699,
+            58.40973342645699,
+            58.40973342645699,
+            58.40973342645699,
+            58.40973342645699
           ]
-        }
-      ]
-    },
-    {
-      "id": "p5",
-      "row": 1,
-      "column": 1,
-      "row_span": 1,
-      "column_span": 1,
-      "x": {
-        "label": "time",
-        "unit": "h",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "y": {
-        "label": "diuresis",
-        "unit": "ml/h",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "legend": true,
-      "elements": [
+        },
         {
-          "id": "e25",
+          "id": "e26",
           "kind": "curve",
           "label": "HCTZ 100 mg",
           "legend": "HCTZ 100 mg",
@@ -4252,7 +4304,7 @@
           ]
         },
         {
-          "id": "e26",
+          "id": "e27",
           "kind": "curve",
           "label": "HCTZ 50 mg",
           "legend": "HCTZ 50 mg",
@@ -4404,7 +4456,7 @@
           ]
         },
         {
-          "id": "e27",
+          "id": "e28",
           "kind": "curve",
           "label": "HCTZ 25 mg",
           "legend": "HCTZ 25 mg",
@@ -4552,7 +4604,7 @@
           ]
         },
         {
-          "id": "e28",
+          "id": "e29",
           "kind": "curve",
           "label": "HCTZ 12.5 mg",
           "legend": "HCTZ 12.5 mg",
@@ -4690,9 +4742,39 @@
             57.90582268288523,
             58.09263303377173
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "row": 1,
+      "column": 2,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time",
+        "unit": "h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "Sodium excretion",
+        "unit": "mmol/h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
         {
-          "id": "e29",
+          "id": "e30",
           "kind": "curve",
           "label": "Placebo",
           "legend": "Placebo",
@@ -4728,53 +4810,23 @@
             120.0
           ],
           "y": [
-            58.40973342645699,
-            58.40973342645699,
-            58.40973342645699,
-            58.40973342645699,
-            58.40973342645699,
-            58.40973342645699,
-            58.40973342645699,
-            58.40973342645699,
-            58.40973342645699,
-            58.40973342645699,
-            58.40973342645699,
-            58.40973342645699,
-            58.40973342645699
+            5.5391066573934316,
+            5.5391066573934316,
+            5.5391066573934316,
+            5.5391066573934316,
+            5.5391066573934316,
+            5.5391066573934316,
+            5.5391066573934316,
+            5.5391066573934316,
+            5.5391066573934316,
+            5.5391066573934316,
+            5.5391066573934316,
+            5.5391066573934316,
+            5.5391066573934316
           ]
-        }
-      ]
-    },
-    {
-      "id": "p6",
-      "row": 1,
-      "column": 2,
-      "row_span": 1,
-      "column_span": 1,
-      "x": {
-        "label": "time",
-        "unit": "h",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "y": {
-        "label": "Sodium excretion",
-        "unit": "mmol/h",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "legend": true,
-      "elements": [
+        },
         {
-          "id": "e30",
+          "id": "e31",
           "kind": "curve",
           "label": "HCTZ 100 mg",
           "legend": "HCTZ 100 mg",
@@ -4978,7 +5030,7 @@
           ]
         },
         {
-          "id": "e31",
+          "id": "e32",
           "kind": "curve",
           "label": "HCTZ 50 mg",
           "legend": "HCTZ 50 mg",
@@ -5170,7 +5222,7 @@
           ]
         },
         {
-          "id": "e32",
+          "id": "e33",
           "kind": "curve",
           "label": "HCTZ 25 mg",
           "legend": "HCTZ 25 mg",
@@ -5350,7 +5402,7 @@
           ]
         },
         {
-          "id": "e33",
+          "id": "e34",
           "kind": "curve",
           "label": "HCTZ 12.5 mg",
           "legend": "HCTZ 12.5 mg",
@@ -5510,9 +5562,39 @@
             5.4987238423058304,
             5.499482338736941
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "row": 1,
+      "column": 3,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time",
+        "unit": "h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "Chloride excretion",
+        "unit": "mmol/h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
         {
-          "id": "e34",
+          "id": "e35",
           "kind": "curve",
           "label": "Placebo",
           "legend": "Placebo",
@@ -5548,53 +5630,23 @@
             120.0
           ],
           "y": [
-            5.5391066573934316,
-            5.5391066573934316,
-            5.5391066573934316,
-            5.5391066573934316,
-            5.5391066573934316,
-            5.5391066573934316,
-            5.5391066573934316,
-            5.5391066573934316,
-            5.5391066573934316,
-            5.5391066573934316,
-            5.5391066573934316,
-            5.5391066573934316,
-            5.5391066573934316
+            22.62520937614589,
+            22.62520937614589,
+            22.62520937614589,
+            22.62520937614589,
+            22.62520937614589,
+            22.62520937614589,
+            22.62520937614589,
+            22.62520937614589,
+            22.62520937614589,
+            22.62520937614589,
+            22.62520937614589,
+            22.62520937614589,
+            22.62520937614589
           ]
-        }
-      ]
-    },
-    {
-      "id": "p7",
-      "row": 1,
-      "column": 3,
-      "row_span": 1,
-      "column_span": 1,
-      "x": {
-        "label": "time",
-        "unit": "h",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "y": {
-        "label": "Chloride excretion",
-        "unit": "mmol/h",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "legend": true,
-      "elements": [
+        },
         {
-          "id": "e35",
+          "id": "e36",
           "kind": "curve",
           "label": "HCTZ 100 mg",
           "legend": "HCTZ 100 mg",
@@ -5786,7 +5838,7 @@
           ]
         },
         {
-          "id": "e36",
+          "id": "e37",
           "kind": "curve",
           "label": "HCTZ 50 mg",
           "legend": "HCTZ 50 mg",
@@ -5960,7 +6012,7 @@
           ]
         },
         {
-          "id": "e37",
+          "id": "e38",
           "kind": "curve",
           "label": "HCTZ 25 mg",
           "legend": "HCTZ 25 mg",
@@ -6122,7 +6174,7 @@
           ]
         },
         {
-          "id": "e38",
+          "id": "e39",
           "kind": "curve",
           "label": "HCTZ 12.5 mg",
           "legend": "HCTZ 12.5 mg",
@@ -6266,9 +6318,39 @@
             22.650969678493414,
             22.642403082984803
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "row": 2,
+      "column": 0,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time",
+        "unit": "h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "HCTZ feces",
+        "unit": "\u03bcmol",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
         {
-          "id": "e39",
+          "id": "e40",
           "kind": "curve",
           "label": "Placebo",
           "legend": "Placebo",
@@ -6304,53 +6386,23 @@
             120.0
           ],
           "y": [
-            22.62520937614589,
-            22.62520937614589,
-            22.62520937614589,
-            22.62520937614589,
-            22.62520937614589,
-            22.62520937614589,
-            22.62520937614589,
-            22.62520937614589,
-            22.62520937614589,
-            22.62520937614589,
-            22.62520937614589,
-            22.62520937614589,
-            22.62520937614589
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
           ]
-        }
-      ]
-    },
-    {
-      "id": "p8",
-      "row": 2,
-      "column": 0,
-      "row_span": 1,
-      "column_span": 1,
-      "x": {
-        "label": "time",
-        "unit": "h",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "y": {
-        "label": "HCTZ feces",
-        "unit": "\u03bcmol",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "legend": true,
-      "elements": [
+        },
         {
-          "id": "e40",
+          "id": "e41",
           "kind": "curve",
           "label": "HCTZ 100 mg",
           "legend": "HCTZ 100 mg",
@@ -8008,7 +8060,7 @@
           ]
         },
         {
-          "id": "e41",
+          "id": "e42",
           "kind": "curve",
           "label": "HCTZ 50 mg",
           "legend": "HCTZ 50 mg",
@@ -9596,7 +9648,7 @@
           ]
         },
         {
-          "id": "e42",
+          "id": "e43",
           "kind": "curve",
           "label": "HCTZ 25 mg",
           "legend": "HCTZ 25 mg",
@@ -11064,7 +11116,7 @@
           ]
         },
         {
-          "id": "e43",
+          "id": "e44",
           "kind": "curve",
           "label": "HCTZ 12.5 mg",
           "legend": "HCTZ 12.5 mg",
@@ -12464,9 +12516,39 @@
             0.0,
             0.0
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "p9",
+      "row": 2,
+      "column": 1,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time",
+        "unit": "h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "H2O uptake",
+        "unit": "ml/h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
         {
-          "id": "e44",
+          "id": "e45",
           "kind": "curve",
           "label": "Placebo",
           "legend": "Placebo",
@@ -12502,53 +12584,23 @@
             120.0
           ],
           "y": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
+            95.9097334264569,
+            95.9097334264569,
+            95.9097334264569,
+            95.9097334264569,
+            95.9097334264569,
+            95.9097334264569,
+            95.9097334264569,
+            95.9097334264569,
+            95.9097334264569,
+            95.9097334264569,
+            95.9097334264569,
+            95.9097334264569,
+            95.9097334264569
           ]
-        }
-      ]
-    },
-    {
-      "id": "p9",
-      "row": 2,
-      "column": 1,
-      "row_span": 1,
-      "column_span": 1,
-      "x": {
-        "label": "time",
-        "unit": "h",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "y": {
-        "label": "H2O uptake",
-        "unit": "ml/h",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "legend": true,
-      "elements": [
+        },
         {
-          "id": "e45",
+          "id": "e46",
           "kind": "curve",
           "label": "HCTZ 100 mg",
           "legend": "HCTZ 100 mg",
@@ -12786,7 +12838,7 @@
           ]
         },
         {
-          "id": "e46",
+          "id": "e47",
           "kind": "curve",
           "label": "HCTZ 50 mg",
           "legend": "HCTZ 50 mg",
@@ -13028,7 +13080,7 @@
           ]
         },
         {
-          "id": "e47",
+          "id": "e48",
           "kind": "curve",
           "label": "HCTZ 25 mg",
           "legend": "HCTZ 25 mg",
@@ -13260,7 +13312,7 @@
           ]
         },
         {
-          "id": "e48",
+          "id": "e49",
           "kind": "curve",
           "label": "HCTZ 12.5 mg",
           "legend": "HCTZ 12.5 mg",
@@ -13466,9 +13518,39 @@
             95.76509779944321,
             95.74341872487715
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "row": 2,
+      "column": 2,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time",
+        "unit": "h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "Na uptake",
+        "unit": "mmol/h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
         {
-          "id": "e49",
+          "id": "e50",
           "kind": "curve",
           "label": "Placebo",
           "legend": "Placebo",
@@ -13504,53 +13586,23 @@
             120.0
           ],
           "y": [
-            95.9097334264569,
-            95.9097334264569,
-            95.9097334264569,
-            95.9097334264569,
-            95.9097334264569,
-            95.9097334264569,
-            95.9097334264569,
-            95.9097334264569,
-            95.9097334264569,
-            95.9097334264569,
-            95.9097334264569,
-            95.9097334264569,
-            95.9097334264569
+            5.53910665739347,
+            5.53910665739347,
+            5.53910665739347,
+            5.53910665739347,
+            5.53910665739347,
+            5.53910665739347,
+            5.53910665739347,
+            5.53910665739347,
+            5.53910665739347,
+            5.53910665739347,
+            5.53910665739347,
+            5.53910665739347,
+            5.53910665739347
           ]
-        }
-      ]
-    },
-    {
-      "id": "p10",
-      "row": 2,
-      "column": 2,
-      "row_span": 1,
-      "column_span": 1,
-      "x": {
-        "label": "time",
-        "unit": "h",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "y": {
-        "label": "Na uptake",
-        "unit": "mmol/h",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "legend": true,
-      "elements": [
+        },
         {
-          "id": "e50",
+          "id": "e51",
           "kind": "curve",
           "label": "HCTZ 100 mg",
           "legend": "HCTZ 100 mg",
@@ -13786,7 +13838,7 @@
           ]
         },
         {
-          "id": "e51",
+          "id": "e52",
           "kind": "curve",
           "label": "HCTZ 50 mg",
           "legend": "HCTZ 50 mg",
@@ -14022,7 +14074,7 @@
           ]
         },
         {
-          "id": "e52",
+          "id": "e53",
           "kind": "curve",
           "label": "HCTZ 25 mg",
           "legend": "HCTZ 25 mg",
@@ -14242,7 +14294,7 @@
           ]
         },
         {
-          "id": "e53",
+          "id": "e54",
           "kind": "curve",
           "label": "HCTZ 12.5 mg",
           "legend": "HCTZ 12.5 mg",
@@ -14434,9 +14486,39 @@
             5.908443379491522,
             5.888161025272089
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "p11",
+      "row": 2,
+      "column": 3,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time",
+        "unit": "h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "Cl uptake",
+        "unit": "mmol/h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
         {
-          "id": "e54",
+          "id": "e55",
           "kind": "curve",
           "label": "Placebo",
           "legend": "Placebo",
@@ -14472,53 +14554,23 @@
             120.0
           ],
           "y": [
-            5.53910665739347,
-            5.53910665739347,
-            5.53910665739347,
-            5.53910665739347,
-            5.53910665739347,
-            5.53910665739347,
-            5.53910665739347,
-            5.53910665739347,
-            5.53910665739347,
-            5.53910665739347,
-            5.53910665739347,
-            5.53910665739347,
-            5.53910665739347
+            22.625209376145865,
+            22.625209376145865,
+            22.625209376145865,
+            22.625209376145865,
+            22.625209376145865,
+            22.625209376145865,
+            22.625209376145865,
+            22.625209376145865,
+            22.625209376145865,
+            22.625209376145865,
+            22.625209376145865,
+            22.625209376145865,
+            22.625209376145865
           ]
-        }
-      ]
-    },
-    {
-      "id": "p11",
-      "row": 2,
-      "column": 3,
-      "row_span": 1,
-      "column_span": 1,
-      "x": {
-        "label": "time",
-        "unit": "h",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "y": {
-        "label": "Cl uptake",
-        "unit": "mmol/h",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "legend": true,
-      "elements": [
+        },
         {
-          "id": "e55",
+          "id": "e56",
           "kind": "curve",
           "label": "HCTZ 100 mg",
           "legend": "HCTZ 100 mg",
@@ -14764,7 +14816,7 @@
           ]
         },
         {
-          "id": "e56",
+          "id": "e57",
           "kind": "curve",
           "label": "HCTZ 50 mg",
           "legend": "HCTZ 50 mg",
@@ -15010,7 +15062,7 @@
           ]
         },
         {
-          "id": "e57",
+          "id": "e58",
           "kind": "curve",
           "label": "HCTZ 25 mg",
           "legend": "HCTZ 25 mg",
@@ -15236,7 +15288,7 @@
           ]
         },
         {
-          "id": "e58",
+          "id": "e59",
           "kind": "curve",
           "label": "HCTZ 12.5 mg",
           "legend": "HCTZ 12.5 mg",
@@ -15446,9 +15498,39 @@
             22.709746708271787,
             22.692659541556488
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "row": 3,
+      "column": 0,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time",
+        "unit": "h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "blood pressure systolic",
+        "unit": "mmHg",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
         {
-          "id": "e59",
+          "id": "e60",
           "kind": "curve",
           "label": "Placebo",
           "legend": "Placebo",
@@ -15484,53 +15566,23 @@
             120.0
           ],
           "y": [
-            22.625209376145865,
-            22.625209376145865,
-            22.625209376145865,
-            22.625209376145865,
-            22.625209376145865,
-            22.625209376145865,
-            22.625209376145865,
-            22.625209376145865,
-            22.625209376145865,
-            22.625209376145865,
-            22.625209376145865,
-            22.625209376145865,
-            22.625209376145865
+            119.9808759059627,
+            119.9808759059627,
+            119.9808759059627,
+            119.9808759059627,
+            119.9808759059627,
+            119.9808759059627,
+            119.9808759059627,
+            119.9808759059627,
+            119.9808759059627,
+            119.9808759059627,
+            119.9808759059627,
+            119.9808759059627,
+            119.9808759059627
           ]
-        }
-      ]
-    },
-    {
-      "id": "p12",
-      "row": 3,
-      "column": 0,
-      "row_span": 1,
-      "column_span": 1,
-      "x": {
-        "label": "time",
-        "unit": "h",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "y": {
-        "label": "blood pressure systolic",
-        "unit": "mmHg",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "legend": true,
-      "elements": [
+        },
         {
-          "id": "e60",
+          "id": "e61",
           "kind": "curve",
           "label": "HCTZ 100 mg",
           "legend": "HCTZ 100 mg",
@@ -15760,7 +15812,7 @@
           ]
         },
         {
-          "id": "e61",
+          "id": "e62",
           "kind": "curve",
           "label": "HCTZ 50 mg",
           "legend": "HCTZ 50 mg",
@@ -16002,7 +16054,7 @@
           ]
         },
         {
-          "id": "e62",
+          "id": "e63",
           "kind": "curve",
           "label": "HCTZ 25 mg",
           "legend": "HCTZ 25 mg",
@@ -16240,7 +16292,7 @@
           ]
         },
         {
-          "id": "e63",
+          "id": "e64",
           "kind": "curve",
           "label": "HCTZ 12.5 mg",
           "legend": "HCTZ 12.5 mg",
@@ -16454,9 +16506,39 @@
             120.01709585537454,
             120.02253043037186
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "p13",
+      "row": 3,
+      "column": 1,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time",
+        "unit": "h",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "blood pressure diastolic",
+        "unit": "mmHg",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
         {
-          "id": "e64",
+          "id": "e65",
           "kind": "curve",
           "label": "Placebo",
           "legend": "Placebo",
@@ -16492,53 +16574,23 @@
             120.0
           ],
           "y": [
-            119.9808759059627,
-            119.9808759059627,
-            119.9808759059627,
-            119.9808759059627,
-            119.9808759059627,
-            119.9808759059627,
-            119.9808759059627,
-            119.9808759059627,
-            119.9808759059627,
-            119.9808759059627,
-            119.9808759059627,
-            119.9808759059627,
-            119.9808759059627
+            79.98725060397513,
+            79.98725060397513,
+            79.98725060397513,
+            79.98725060397513,
+            79.98725060397513,
+            79.98725060397513,
+            79.98725060397513,
+            79.98725060397513,
+            79.98725060397513,
+            79.98725060397513,
+            79.98725060397513,
+            79.98725060397513,
+            79.98725060397513
           ]
-        }
-      ]
-    },
-    {
-      "id": "p13",
-      "row": 3,
-      "column": 1,
-      "row_span": 1,
-      "column_span": 1,
-      "x": {
-        "label": "time",
-        "unit": "h",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "y": {
-        "label": "blood pressure diastolic",
-        "unit": "mmHg",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "legend": true,
-      "elements": [
+        },
         {
-          "id": "e65",
+          "id": "e66",
           "kind": "curve",
           "label": "HCTZ 100 mg",
           "legend": "HCTZ 100 mg",
@@ -16768,7 +16820,7 @@
           ]
         },
         {
-          "id": "e66",
+          "id": "e67",
           "kind": "curve",
           "label": "HCTZ 50 mg",
           "legend": "HCTZ 50 mg",
@@ -17010,7 +17062,7 @@
           ]
         },
         {
-          "id": "e67",
+          "id": "e68",
           "kind": "curve",
           "label": "HCTZ 25 mg",
           "legend": "HCTZ 25 mg",
@@ -17248,7 +17300,7 @@
           ]
         },
         {
-          "id": "e68",
+          "id": "e69",
           "kind": "curve",
           "label": "HCTZ 12.5 mg",
           "legend": "HCTZ 12.5 mg",
@@ -17462,58 +17514,6 @@
             80.01139723691635,
             80.01502028691458
           ]
-        },
-        {
-          "id": "e69",
-          "kind": "curve",
-          "label": "Placebo",
-          "legend": "Placebo",
-          "axis": "y",
-          "style": {
-            "color": "#000000",
-            "opacity": 1.0,
-            "line": {
-              "type": "solid",
-              "width": 2.0
-            },
-            "marker": {
-              "type": "none",
-              "size": 6.0,
-              "fill": "#000000",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            0.0,
-            2.6645352591003757e-12,
-            2.6648017126262857e-08,
-            2.9310154303630043e-07,
-            2.957636802136676e-06,
-            2.9602989393140433e-05,
-            0.000296056515303178,
-            0.0029605917744035537,
-            0.02960594436540731,
-            0.2960594702754449,
-            2.9605947293758206,
-            29.605947320379578,
-            120.0
-          ],
-          "y": [
-            79.98725060397513,
-            79.98725060397513,
-            79.98725060397513,
-            79.98725060397513,
-            79.98725060397513,
-            79.98725060397513,
-            79.98725060397513,
-            79.98725060397513,
-            79.98725060397513,
-            79.98725060397513,
-            79.98725060397513,
-            79.98725060397513,
-            79.98725060397513
-          ]
         }
       ]
     },
@@ -17547,6 +17547,58 @@
       "elements": [
         {
           "id": "e70",
+          "kind": "curve",
+          "label": "Placebo",
+          "legend": "Placebo",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "y": [
+            119.9808759059627,
+            119.9808759059627,
+            119.9808759059627,
+            119.9808759059627,
+            119.9808759059627,
+            119.9808759059627,
+            119.9808759059627,
+            119.9808759059627,
+            119.9808759059627,
+            119.9808759059627,
+            119.9808759059627,
+            119.9808759059627,
+            119.9808759059627
+          ]
+        },
+        {
+          "id": "e71",
           "kind": "curve",
           "label": "HCTZ 100 mg",
           "legend": "HCTZ 100 mg",
@@ -17716,7 +17768,7 @@
           ]
         },
         {
-          "id": "e71",
+          "id": "e72",
           "kind": "curve",
           "label": "HCTZ 50 mg",
           "legend": "HCTZ 50 mg",
@@ -17868,7 +17920,7 @@
           ]
         },
         {
-          "id": "e72",
+          "id": "e73",
           "kind": "curve",
           "label": "HCTZ 25 mg",
           "legend": "HCTZ 25 mg",
@@ -18002,7 +18054,7 @@
           ]
         },
         {
-          "id": "e73",
+          "id": "e74",
           "kind": "curve",
           "label": "HCTZ 12.5 mg",
           "legend": "HCTZ 12.5 mg",
@@ -18106,9 +18158,39 @@
             116.79848802060954,
             120.02253043037186
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "p15",
+      "row": 3,
+      "column": 3,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "HCTZ",
+        "unit": "\u03bcM",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "blood pressure diastolic",
+        "unit": "mmHg",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
         {
-          "id": "e74",
+          "id": "e75",
           "kind": "curve",
           "label": "Placebo",
           "legend": "Placebo",
@@ -18144,53 +18226,23 @@
             0.0
           ],
           "y": [
-            119.9808759059627,
-            119.9808759059627,
-            119.9808759059627,
-            119.9808759059627,
-            119.9808759059627,
-            119.9808759059627,
-            119.9808759059627,
-            119.9808759059627,
-            119.9808759059627,
-            119.9808759059627,
-            119.9808759059627,
-            119.9808759059627,
-            119.9808759059627
+            79.98725060397513,
+            79.98725060397513,
+            79.98725060397513,
+            79.98725060397513,
+            79.98725060397513,
+            79.98725060397513,
+            79.98725060397513,
+            79.98725060397513,
+            79.98725060397513,
+            79.98725060397513,
+            79.98725060397513,
+            79.98725060397513,
+            79.98725060397513
           ]
-        }
-      ]
-    },
-    {
-      "id": "p15",
-      "row": 3,
-      "column": 3,
-      "row_span": 1,
-      "column_span": 1,
-      "x": {
-        "label": "HCTZ",
-        "unit": "\u03bcM",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "y": {
-        "label": "blood pressure diastolic",
-        "unit": "mmHg",
-        "scale": "linear",
-        "reverse": false,
-        "grid": false,
-        "label_visible": true,
-        "ticks_visible": true,
-        "tick_rotation": 0.0
-      },
-      "legend": true,
-      "elements": [
+        },
         {
-          "id": "e75",
+          "id": "e76",
           "kind": "curve",
           "label": "HCTZ 100 mg",
           "legend": "HCTZ 100 mg",
@@ -18360,7 +18412,7 @@
           ]
         },
         {
-          "id": "e76",
+          "id": "e77",
           "kind": "curve",
           "label": "HCTZ 50 mg",
           "legend": "HCTZ 50 mg",
@@ -18512,7 +18564,7 @@
           ]
         },
         {
-          "id": "e77",
+          "id": "e78",
           "kind": "curve",
           "label": "HCTZ 25 mg",
           "legend": "HCTZ 25 mg",
@@ -18646,7 +18698,7 @@
           ]
         },
         {
-          "id": "e78",
+          "id": "e79",
           "kind": "curve",
           "label": "HCTZ 12.5 mg",
           "legend": "HCTZ 12.5 mg",
@@ -18749,58 +18801,6 @@
             77.54251591117001,
             77.86565868040636,
             80.01502028691458
-          ]
-        },
-        {
-          "id": "e79",
-          "kind": "curve",
-          "label": "Placebo",
-          "legend": "Placebo",
-          "axis": "y",
-          "style": {
-            "color": "#000000",
-            "opacity": 1.0,
-            "line": {
-              "type": "solid",
-              "width": 2.0
-            },
-            "marker": {
-              "type": "none",
-              "size": 6.0,
-              "fill": "#000000",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "y": [
-            79.98725060397513,
-            79.98725060397513,
-            79.98725060397513,
-            79.98725060397513,
-            79.98725060397513,
-            79.98725060397513,
-            79.98725060397513,
-            79.98725060397513,
-            79.98725060397513,
-            79.98725060397513,
-            79.98725060397513,
-            79.98725060397513,
-            79.98725060397513
           ]
         }
       ]

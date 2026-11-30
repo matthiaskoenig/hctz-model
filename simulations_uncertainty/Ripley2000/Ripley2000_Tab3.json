@@ -53,68 +53,6 @@
       "elements": [
         {
           "id": "e0",
-          "kind": "curve",
-          "label": "black \u00b1 SD (n=9)",
-          "legend": "black \u00b1 SD (n=9)",
-          "axis": "y",
-          "style": {
-            "color": "#1f77b4",
-            "opacity": 1.0,
-            "line": {
-              "type": "none",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "triangle_left",
-              "size": 6.0,
-              "fill": "#1f77b4",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            36.0
-          ],
-          "y": [
-            41.14880752435337
-          ],
-          "yerr": [
-            13.436345314074572
-          ]
-        },
-        {
-          "id": "e1",
-          "kind": "curve",
-          "label": "white \u00b1 SD (n=9)",
-          "legend": "white \u00b1 SD (n=9)",
-          "axis": "y",
-          "style": {
-            "color": "#1f77b4",
-            "opacity": 1.0,
-            "line": {
-              "type": "none",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "triangle_right",
-              "size": 6.0,
-              "fill": "#1f77b4",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            36.0
-          ],
-          "y": [
-            46.187437017131344
-          ],
-          "yerr": [
-            7.557944239166947
-          ]
-        },
-        {
-          "id": "e2",
           "kind": "band",
           "label": "Sim (baseline) (5-95 %)",
           "legend": "Sim (baseline) (5-95 %)",
@@ -127,9 +65,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             0.0,
             40.0
@@ -145,10 +84,11 @@
           "median": [
             0.0,
             0.0
-          ]
+          ],
+          "median_z": 0.0
         },
         {
-          "id": "e3",
+          "id": "e1",
           "kind": "band",
           "label": "Sim (hctz) (5-95 %)",
           "legend": "Sim (hctz) (5-95 %)",
@@ -161,9 +101,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             0.0,
             0.11268703083161473,
@@ -675,6 +616,69 @@
             52.36538200565651,
             52.47709499526218,
             52.712505341386546
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e2",
+          "kind": "curve",
+          "label": "black \u00b1 SD (n=9)",
+          "legend": "black \u00b1 SD (n=9)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "triangle_left",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            36.0
+          ],
+          "y": [
+            41.14880752435337
+          ],
+          "yerr": [
+            13.436345314074572
+          ]
+        },
+        {
+          "id": "e3",
+          "kind": "curve",
+          "label": "white \u00b1 SD (n=9)",
+          "legend": "white \u00b1 SD (n=9)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "triangle_right",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            36.0
+          ],
+          "y": [
+            46.187437017131344
+          ],
+          "yerr": [
+            7.557944239166947
           ]
         }
       ]

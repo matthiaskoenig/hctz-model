@@ -1,13 +1,13 @@
 {
   "experiment_id": "Beermann1977a",
   "engine": "core",
-  "base_path": "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz",
+  "base_path": "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz",
   "data_path": [
-    "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz/data/hydrochlorothiazide",
-    "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz/data/lisinopril",
-    "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz/data/enalapril",
-    "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz/data/aliskiren",
-    "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz/data/canagliflozin"
+    "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz/data/hydrochlorothiazide",
+    "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz/data/lisinopril",
+    "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz/data/enalapril",
+    "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz/data/aliskiren",
+    "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz/data/canagliflozin"
   ],
   "models": {
     "model": {
@@ -16,8 +16,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
-        "path": "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
+        "source": "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
+        "path": "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -12778,6 +12778,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 1
               },
               {
@@ -12810,6 +12811,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 2
               }
             ],
@@ -12828,9 +12830,10 @@
                 "median": true,
                 "over": [],
                 "color": "tab:orange",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 0
               }
             ]
           },
@@ -12904,6 +12907,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 1
               },
               {
@@ -12936,6 +12940,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 2
               }
             ],
@@ -12954,9 +12959,10 @@
                 "median": true,
                 "over": [],
                 "color": "tab:orange",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 0
               }
             ]
           },
@@ -13030,6 +13036,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 1
               },
               {
@@ -13062,6 +13069,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 2
               }
             ],
@@ -13080,9 +13088,10 @@
                 "median": true,
                 "over": [],
                 "color": "tab:orange",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 0
               }
             ]
           },
@@ -13167,6 +13176,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 1
               },
               {
@@ -13199,6 +13209,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 3
               },
               {
@@ -13231,6 +13242,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 5
               },
               {
@@ -13263,6 +13275,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 7
               },
               {
@@ -13295,6 +13308,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 9
               }
             ],
@@ -13313,9 +13327,10 @@
                 "median": true,
                 "over": [],
                 "color": "black",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 10
+                "order": 0
               },
               {
                 "sid": "Fig5tc__plot0_band1",
@@ -13330,9 +13345,10 @@
                 "median": true,
                 "over": [],
                 "color": "tab:blue",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 11
+                "order": 2
               },
               {
                 "sid": "Fig5tc__plot0_band2",
@@ -13347,9 +13363,10 @@
                 "median": true,
                 "over": [],
                 "color": "tab:orange",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 12
+                "order": 4
               },
               {
                 "sid": "Fig5tc__plot0_band3",
@@ -13364,9 +13381,10 @@
                 "median": true,
                 "over": [],
                 "color": "tab:green",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 13
+                "order": 6
               },
               {
                 "sid": "Fig5tc__plot0_band4",
@@ -13381,9 +13399,10 @@
                 "median": true,
                 "over": [],
                 "color": "tab:red",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 14
+                "order": 8
               }
             ]
           },
@@ -13457,6 +13476,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 1
               },
               {
@@ -13489,6 +13509,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 3
               },
               {
@@ -13521,6 +13542,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 5
               },
               {
@@ -13553,6 +13575,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 7
               },
               {
@@ -13585,6 +13608,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 9
               }
             ],
@@ -13603,9 +13627,10 @@
                 "median": true,
                 "over": [],
                 "color": "black",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 10
+                "order": 0
               },
               {
                 "sid": "Fig5tc__plot1_band1",
@@ -13620,9 +13645,10 @@
                 "median": true,
                 "over": [],
                 "color": "tab:blue",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 11
+                "order": 2
               },
               {
                 "sid": "Fig5tc__plot1_band2",
@@ -13637,9 +13663,10 @@
                 "median": true,
                 "over": [],
                 "color": "tab:orange",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 12
+                "order": 4
               },
               {
                 "sid": "Fig5tc__plot1_band3",
@@ -13654,9 +13681,10 @@
                 "median": true,
                 "over": [],
                 "color": "tab:green",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 13
+                "order": 6
               },
               {
                 "sid": "Fig5tc__plot1_band4",
@@ -13671,9 +13699,10 @@
                 "median": true,
                 "over": [],
                 "color": "tab:red",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 14
+                "order": 8
               }
             ]
           },
@@ -13758,6 +13787,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 1
               },
               {
@@ -13790,6 +13820,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 2
               },
               {
@@ -13822,6 +13853,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 3
               },
               {
@@ -13854,6 +13886,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 4
               },
               {
@@ -13886,6 +13919,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 5
               },
               {
@@ -13918,6 +13952,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 6
               },
               {
@@ -13950,6 +13985,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 7
               },
               {
@@ -13982,6 +14018,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 9
               },
               {
@@ -14014,6 +14051,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 10
               },
               {
@@ -14046,6 +14084,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 11
               },
               {
@@ -14078,6 +14117,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 12
               },
               {
@@ -14110,6 +14150,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 13
               },
               {
@@ -14142,6 +14183,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 14
               },
               {
@@ -14174,6 +14216,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 15
               },
               {
@@ -14206,6 +14249,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 16
               },
               {
@@ -14238,6 +14282,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 17
               },
               {
@@ -14270,6 +14315,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 19
               },
               {
@@ -14302,6 +14348,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 20
               },
               {
@@ -14334,6 +14381,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 21
               },
               {
@@ -14366,6 +14414,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 22
               },
               {
@@ -14398,6 +14447,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 23
               },
               {
@@ -14430,6 +14480,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 24
               },
               {
@@ -14462,6 +14513,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 25
               },
               {
@@ -14494,6 +14546,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 26
               },
               {
@@ -14526,6 +14579,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 27
               },
               {
@@ -14558,6 +14612,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 29
               },
               {
@@ -14590,6 +14645,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 30
               },
               {
@@ -14622,6 +14678,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 31
               },
               {
@@ -14654,6 +14711,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 32
               },
               {
@@ -14686,6 +14744,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 33
               },
               {
@@ -14718,6 +14777,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 34
               },
               {
@@ -14750,6 +14810,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 35
               },
               {
@@ -14782,6 +14843,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 36
               },
               {
@@ -14814,6 +14876,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 37
               }
             ],
@@ -14832,9 +14895,10 @@
                 "median": true,
                 "over": [],
                 "color": "tab:blue",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 38
+                "order": 0
               },
               {
                 "sid": "Tab4__plot0_band1",
@@ -14849,9 +14913,10 @@
                 "median": true,
                 "over": [],
                 "color": "tab:orange",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 39
+                "order": 8
               },
               {
                 "sid": "Tab4__plot0_band2",
@@ -14866,9 +14931,10 @@
                 "median": true,
                 "over": [],
                 "color": "tab:green",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 40
+                "order": 18
               },
               {
                 "sid": "Tab4__plot0_band3",
@@ -14883,9 +14949,10 @@
                 "median": true,
                 "over": [],
                 "color": "tab:red",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 41
+                "order": 28
               }
             ]
           },

@@ -55,146 +55,6 @@
       "elements": [
         {
           "id": "e0",
-          "kind": "curve",
-          "label": "9",
-          "legend": "9",
-          "axis": "y",
-          "style": {
-            "color": "#2ca02c",
-            "opacity": 1.0,
-            "line": {
-              "type": "none",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "triangle_right",
-              "size": 6.0,
-              "fill": "#2ca02c",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            6.0
-          ],
-          "y": [
-            4.366812227074237
-          ]
-        },
-        {
-          "id": "e1",
-          "kind": "curve",
-          "label": "1",
-          "legend": "1",
-          "axis": "y",
-          "style": {
-            "color": "#000000",
-            "opacity": 1.0,
-            "line": {
-              "type": "none",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "triangle_right",
-              "size": 6.0,
-              "fill": "#000000",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            2.0
-          ],
-          "y": [
-            1.679543164259322
-          ]
-        },
-        {
-          "id": "e2",
-          "kind": "curve",
-          "label": "3",
-          "legend": "3",
-          "axis": "y",
-          "style": {
-            "color": "#000000",
-            "opacity": 1.0,
-            "line": {
-              "type": "none",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "circle",
-              "size": 6.0,
-              "fill": "#000000",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            4.0
-          ],
-          "y": [
-            1.0077258985555932
-          ]
-        },
-        {
-          "id": "e3",
-          "kind": "curve",
-          "label": "4",
-          "legend": "4",
-          "axis": "y",
-          "style": {
-            "color": "#000000",
-            "opacity": 1.0,
-            "line": {
-              "type": "none",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "triangle",
-              "size": 6.0,
-              "fill": "#000000",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            6.0
-          ],
-          "y": [
-            1.3436345314074574
-          ]
-        },
-        {
-          "id": "e4",
-          "kind": "curve",
-          "label": "5",
-          "legend": "5",
-          "axis": "y",
-          "style": {
-            "color": "#000000",
-            "opacity": 1.0,
-            "line": {
-              "type": "none",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "star",
-              "size": 6.0,
-              "fill": "#000000",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            4.0
-          ],
-          "y": [
-            6.718172657037288
-          ]
-        },
-        {
-          "id": "e5",
           "kind": "band",
           "label": "Sim po renal mild (5-95 %)",
           "legend": "Sim po renal mild (5-95 %)",
@@ -207,9 +67,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             0.0,
             0.03362633138564873,
@@ -1005,10 +866,11 @@
             0.0019743481764055697,
             0.0010995527780912953,
             0.00028192871885182656
-          ]
+          ],
+          "median_z": 0.0
         },
         {
-          "id": "e6",
+          "id": "e1",
           "kind": "band",
           "label": "Sim po renal moderate (5-95 %)",
           "legend": "Sim po renal moderate (5-95 %)",
@@ -1021,9 +883,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             0.0,
             0.03836801030028582,
@@ -2011,10 +1874,11 @@
             0.006137709849948951,
             0.005688208876502234,
             0.0046409986217917
-          ]
+          ],
+          "median_z": 0.0
         },
         {
-          "id": "e7",
+          "id": "e2",
           "kind": "band",
           "label": "Sim po renal severe (5-95 %)",
           "legend": "Sim po renal severe (5-95 %)",
@@ -2027,9 +1891,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             0.0,
             0.04178012684821399,
@@ -3077,10 +2942,11 @@
             0.028285435719922924,
             0.027656240970906493,
             0.023658709219247398
-          ]
+          ],
+          "median_z": 0.0
         },
         {
-          "id": "e8",
+          "id": "e3",
           "kind": "band",
           "label": "Sim po control (5-95 %)",
           "legend": "Sim po control (5-95 %)",
@@ -3093,9 +2959,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             0.0,
             0.03233639306095232,
@@ -3811,6 +3678,147 @@
             0.000684477045351889,
             0.0003195074226679071,
             4.290040262323663e-05
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e4",
+          "kind": "curve",
+          "label": "9",
+          "legend": "9",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "triangle_right",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            6.0
+          ],
+          "y": [
+            4.366812227074237
+          ]
+        },
+        {
+          "id": "e5",
+          "kind": "curve",
+          "label": "1",
+          "legend": "1",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "triangle_right",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            2.0
+          ],
+          "y": [
+            1.679543164259322
+          ]
+        },
+        {
+          "id": "e6",
+          "kind": "curve",
+          "label": "3",
+          "legend": "3",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            4.0
+          ],
+          "y": [
+            1.0077258985555932
+          ]
+        },
+        {
+          "id": "e7",
+          "kind": "curve",
+          "label": "4",
+          "legend": "4",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "triangle",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            6.0
+          ],
+          "y": [
+            1.3436345314074574
+          ]
+        },
+        {
+          "id": "e8",
+          "kind": "curve",
+          "label": "5",
+          "legend": "5",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "star",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            4.0
+          ],
+          "y": [
+            6.718172657037288
           ]
         }
       ]
@@ -3847,90 +3855,6 @@
       "elements": [
         {
           "id": "e9",
-          "kind": "curve",
-          "label": "10",
-          "legend": "10",
-          "axis": "y",
-          "style": {
-            "color": "#2ca02c",
-            "opacity": 1.0,
-            "line": {
-              "type": "none",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "triangle_right",
-              "size": 6.0,
-              "fill": "#2ca02c",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            0.8
-          ],
-          "y": [
-            3.359086328518644
-          ]
-        },
-        {
-          "id": "e10",
-          "kind": "curve",
-          "label": "11",
-          "legend": "11",
-          "axis": "y",
-          "style": {
-            "color": "#2ca02c",
-            "opacity": 1.0,
-            "line": {
-              "type": "none",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "circle",
-              "size": 6.0,
-              "fill": "#2ca02c",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            2.0
-          ],
-          "y": [
-            4.702720859926101
-          ]
-        },
-        {
-          "id": "e11",
-          "kind": "curve",
-          "label": "2",
-          "legend": "2",
-          "axis": "y",
-          "style": {
-            "color": "#000000",
-            "opacity": 1.0,
-            "line": {
-              "type": "none",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "triangle_right",
-              "size": 6.0,
-              "fill": "#000000",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            1.5
-          ],
-          "y": [
-            4.030903594222373
-          ]
-        },
-        {
-          "id": "e12",
           "kind": "band",
           "label": "Sim iv renal mild (5-95 %)",
           "legend": "Sim iv renal mild (5-95 %)",
@@ -3943,9 +3867,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             0.0,
             0.012008642054412783,
@@ -4353,10 +4278,11 @@
             0.005186180524118719,
             0.0015077914830143031,
             0.00028330422145506084
-          ]
+          ],
+          "median_z": 0.0
         },
         {
-          "id": "e13",
+          "id": "e10",
           "kind": "band",
           "label": "Sim iv renal moderate (5-95 %)",
           "legend": "Sim iv renal moderate (5-95 %)",
@@ -4369,9 +4295,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             0.0,
             0.012039964126544506,
@@ -4819,10 +4746,11 @@
             0.021364348996428254,
             0.014975961970135737,
             0.005331345124330986
-          ]
+          ],
+          "median_z": 0.0
         },
         {
-          "id": "e14",
+          "id": "e11",
           "kind": "band",
           "label": "Sim iv renal severe (5-95 %)",
           "legend": "Sim iv renal severe (5-95 %)",
@@ -4835,9 +4763,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             0.0,
             0.01210258564173874,
@@ -5301,10 +5230,11 @@
             0.059181260604458094,
             0.04059550704658186,
             0.027742691595312688
-          ]
+          ],
+          "median_z": 0.0
         },
         {
-          "id": "e15",
+          "id": "e12",
           "kind": "band",
           "label": "Sim iv control (5-95 %)",
           "legend": "Sim iv control (5-95 %)",
@@ -5317,9 +5247,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             0.0,
             0.011624451601966141,
@@ -5675,6 +5606,91 @@
             0.00469149597596271,
             0.0015899186040692092,
             4.125266516193364e-05
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e13",
+          "kind": "curve",
+          "label": "10",
+          "legend": "10",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "triangle_right",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.8
+          ],
+          "y": [
+            3.359086328518644
+          ]
+        },
+        {
+          "id": "e14",
+          "kind": "curve",
+          "label": "11",
+          "legend": "11",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            2.0
+          ],
+          "y": [
+            4.702720859926101
+          ]
+        },
+        {
+          "id": "e15",
+          "kind": "curve",
+          "label": "2",
+          "legend": "2",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "triangle_right",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            1.5
+          ],
+          "y": [
+            4.030903594222373
           ]
         }
       ]

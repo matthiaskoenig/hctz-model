@@ -3,7 +3,7 @@
 from typing import ClassVar, override
 
 from sbmlsim import Q
-from sbmlsim.plot import Figure
+from sbmlsim.plot import BandStyle, Figure
 from sbmlsim.simulation import Simulation
 
 from pkdb_models.models.hctz import MODEL
@@ -15,13 +15,10 @@ from pkdb_models.models.hctz.experiments.base_experiment import (
 class DoseDependencyExperiment(HCTZSimulationExperiment):
     """Dose dependency of HCTZ: single oral and intravenous doses, multiple oral doses."""
 
-    doses: ClassVar[list[float]] = [
-        100,
-        50,
-        25,
-        12.5,
-        0,
-    ]  # [0, 12.5, 25, 50, 100]  # [mg]
+    #: the doses [mg], the placebo first
+    doses: ClassVar[list[float]] = [0, 100, 50, 25, 12.5]
+    #: the colours of the doses; over the draws (`--uncertainty`) a band is
+    #: filled in the colour of its curve, the placebo has a style of its own
     colors: ClassVar[dict[float, str]] = {
         0: "black",
         12.5: "tab:blue",
@@ -29,6 +26,10 @@ class DoseDependencyExperiment(HCTZSimulationExperiment):
         50: "tab:red",
         100: "tab:green",
     }
+    #: the band of the placebo over the draws, the spread of the drug-free
+    #: baseline: a light grey under the black median, drawn first (`order`),
+    #: so that the bands of the doses lie over it
+    placebo_band: ClassVar[BandStyle] = BandStyle(fill="0.75", alpha=0.4)
     routes: ClassVar[list[str]] = ["iv", "po"]
     applications: ClassVar[list[str]] = ["single", "multi"]
 
@@ -134,7 +135,8 @@ class DoseDependencyExperiment(HCTZSimulationExperiment):
                     plots[ksid].set_xaxis(label=self.labels[xid], unit=self.units[xid])
                     plots[ksid].set_yaxis(label=self.labels[yid], unit=self.units[yid])
                     for dose in self.doses:
-                        label = f"HCTZ {dose} mg" if dose > 0 else "Placebo"
+                        placebo = dose == 0
+                        label = "Placebo" if placebo else f"HCTZ {dose} mg"
 
                         # simulations
                         plots[ksid].add_data(
@@ -143,6 +145,8 @@ class DoseDependencyExperiment(HCTZSimulationExperiment):
                             yid=yid,
                             label=label,
                             color=self.colors[dose],
+                            band=self.placebo_band if placebo else None,
+                            order=-1 if placebo else None,
                         )
 
                 figures[self.to_sid(f"Fig_hctz_{application}_{route}")] = fig

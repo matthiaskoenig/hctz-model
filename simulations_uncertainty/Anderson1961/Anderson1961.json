@@ -1,13 +1,13 @@
 {
   "experiment_id": "Anderson1961",
   "engine": "core",
-  "base_path": "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz",
+  "base_path": "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz",
   "data_path": [
-    "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz/data/hydrochlorothiazide",
-    "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz/data/lisinopril",
-    "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz/data/enalapril",
-    "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz/data/aliskiren",
-    "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz/data/canagliflozin"
+    "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz/data/hydrochlorothiazide",
+    "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz/data/lisinopril",
+    "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz/data/enalapril",
+    "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz/data/aliskiren",
+    "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz/data/canagliflozin"
   ],
   "models": {
     "model": {
@@ -16,8 +16,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
-        "path": "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
+        "source": "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
+        "path": "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -41333,6 +41333,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 4
               },
               {
@@ -41365,6 +41366,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 5
               },
               {
@@ -41397,6 +41399,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 6
               },
               {
@@ -41429,6 +41432,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 7
               },
               {
@@ -41461,6 +41465,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 8
               },
               {
@@ -41493,6 +41498,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 9
               },
               {
@@ -41525,6 +41531,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 10
               },
               {
@@ -41557,6 +41564,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 11
               },
               {
@@ -41589,6 +41597,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 12
               }
             ],
@@ -41607,9 +41616,10 @@
                 "median": true,
                 "over": [],
                 "color": "#F4A582",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 13
+                "order": 0
               },
               {
                 "sid": "cardiac_urine__plot0_band1",
@@ -41624,9 +41634,10 @@
                 "median": true,
                 "over": [],
                 "color": "#D6604D",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 14
+                "order": 1
               },
               {
                 "sid": "cardiac_urine__plot0_band2",
@@ -41641,9 +41652,10 @@
                 "median": true,
                 "over": [],
                 "color": "#67001F",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 15
+                "order": 2
               },
               {
                 "sid": "cardiac_urine__plot0_band3",
@@ -41658,9 +41670,10 @@
                 "median": true,
                 "over": [],
                 "color": "black",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 16
+                "order": 3
               }
             ]
           },
@@ -41734,6 +41747,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 4
               },
               {
@@ -41766,6 +41780,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 5
               },
               {
@@ -41798,6 +41813,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 6
               },
               {
@@ -41830,6 +41846,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 7
               },
               {
@@ -41862,6 +41879,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 8
               }
             ],
@@ -41880,9 +41898,10 @@
                 "median": true,
                 "over": [],
                 "color": "#F4A582",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 9
+                "order": 0
               },
               {
                 "sid": "cardiac_urine__plot1_band1",
@@ -41897,9 +41916,10 @@
                 "median": true,
                 "over": [],
                 "color": "#D6604D",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 10
+                "order": 1
               },
               {
                 "sid": "cardiac_urine__plot1_band2",
@@ -41914,9 +41934,10 @@
                 "median": true,
                 "over": [],
                 "color": "#67001F",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 11
+                "order": 2
               },
               {
                 "sid": "cardiac_urine__plot1_band3",
@@ -41931,9 +41952,10 @@
                 "median": true,
                 "over": [],
                 "color": "black",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 12
+                "order": 3
               }
             ]
           },
@@ -42018,6 +42040,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 4
               },
               {
@@ -42050,6 +42073,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 5
               },
               {
@@ -42082,6 +42106,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 6
               },
               {
@@ -42114,6 +42139,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 7
               },
               {
@@ -42146,6 +42172,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 8
               },
               {
@@ -42178,6 +42205,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 9
               },
               {
@@ -42210,6 +42238,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 10
               }
             ],
@@ -42228,9 +42257,10 @@
                 "median": true,
                 "over": [],
                 "color": "#74a9cf",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 11
+                "order": 0
               },
               {
                 "sid": "hepatic_urine__plot0_band1",
@@ -42245,9 +42275,10 @@
                 "median": true,
                 "over": [],
                 "color": "#2b8cbe",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 12
+                "order": 1
               },
               {
                 "sid": "hepatic_urine__plot0_band2",
@@ -42262,9 +42293,10 @@
                 "median": true,
                 "over": [],
                 "color": "#045a8d",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 13
+                "order": 2
               },
               {
                 "sid": "hepatic_urine__plot0_band3",
@@ -42279,9 +42311,10 @@
                 "median": true,
                 "over": [],
                 "color": "black",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 14
+                "order": 3
               }
             ]
           },
@@ -42355,6 +42388,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 4
               },
               {
@@ -42387,6 +42421,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 5
               },
               {
@@ -42419,6 +42454,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 6
               },
               {
@@ -42451,6 +42487,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 7
               },
               {
@@ -42483,6 +42520,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 8
               },
               {
@@ -42515,6 +42553,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 9
               },
               {
@@ -42547,6 +42586,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 10
               },
               {
@@ -42579,6 +42619,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 11
               }
             ],
@@ -42597,9 +42638,10 @@
                 "median": true,
                 "over": [],
                 "color": "#74a9cf",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 12
+                "order": 0
               },
               {
                 "sid": "hepatic_urine__plot1_band1",
@@ -42614,9 +42656,10 @@
                 "median": true,
                 "over": [],
                 "color": "#2b8cbe",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 13
+                "order": 1
               },
               {
                 "sid": "hepatic_urine__plot1_band2",
@@ -42631,9 +42674,10 @@
                 "median": true,
                 "over": [],
                 "color": "#045a8d",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 14
+                "order": 2
               },
               {
                 "sid": "hepatic_urine__plot1_band3",
@@ -42648,9 +42692,10 @@
                 "median": true,
                 "over": [],
                 "color": "black",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 15
+                "order": 3
               }
             ]
           },
@@ -42735,6 +42780,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 4
               },
               {
@@ -42767,6 +42813,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 5
               },
               {
@@ -42799,6 +42846,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 6
               },
               {
@@ -42831,6 +42879,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 7
               },
               {
@@ -42863,6 +42912,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 8
               },
               {
@@ -42895,6 +42945,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 9
               },
               {
@@ -42927,6 +42978,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 10
               }
             ],
@@ -42945,9 +42997,10 @@
                 "median": true,
                 "over": [],
                 "color": "#66c2a4",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 11
+                "order": 0
               },
               {
                 "sid": "renal_urine__plot0_band1",
@@ -42962,9 +43015,10 @@
                 "median": true,
                 "over": [],
                 "color": "#2ca25f",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 12
+                "order": 1
               },
               {
                 "sid": "renal_urine__plot0_band2",
@@ -42979,9 +43033,10 @@
                 "median": true,
                 "over": [],
                 "color": "#006d2c",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 13
+                "order": 2
               },
               {
                 "sid": "renal_urine__plot0_band3",
@@ -42996,9 +43051,10 @@
                 "median": true,
                 "over": [],
                 "color": "black",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 14
+                "order": 3
               }
             ]
           },
@@ -43072,6 +43128,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 4
               },
               {
@@ -43104,6 +43161,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 5
               },
               {
@@ -43136,6 +43194,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 6
               },
               {
@@ -43168,6 +43227,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 7
               },
               {
@@ -43200,6 +43260,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 8
               }
             ],
@@ -43218,9 +43279,10 @@
                 "median": true,
                 "over": [],
                 "color": "#66c2a4",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 9
+                "order": 0
               },
               {
                 "sid": "renal_urine__plot1_band1",
@@ -43235,9 +43297,10 @@
                 "median": true,
                 "over": [],
                 "color": "#2ca25f",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 10
+                "order": 1
               },
               {
                 "sid": "renal_urine__plot1_band2",
@@ -43252,9 +43315,10 @@
                 "median": true,
                 "over": [],
                 "color": "#006d2c",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 11
+                "order": 2
               },
               {
                 "sid": "renal_urine__plot1_band3",
@@ -43269,9 +43333,10 @@
                 "median": true,
                 "over": [],
                 "color": "black",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 12
+                "order": 3
               }
             ]
           },
@@ -43356,6 +43421,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 4
               },
               {
@@ -43388,6 +43454,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 5
               },
               {
@@ -43420,6 +43487,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 6
               },
               {
@@ -43452,6 +43520,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 7
               },
               {
@@ -43484,6 +43553,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 8
               },
               {
@@ -43516,6 +43586,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 9
               },
               {
@@ -43548,6 +43619,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 10
               }
             ],
@@ -43566,9 +43638,10 @@
                 "median": true,
                 "over": [],
                 "color": "#F4A582",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 11
+                "order": 0
               },
               {
                 "sid": "cardiac_plasma__plot0_band1",
@@ -43583,9 +43656,10 @@
                 "median": true,
                 "over": [],
                 "color": "#D6604D",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 12
+                "order": 1
               },
               {
                 "sid": "cardiac_plasma__plot0_band2",
@@ -43600,9 +43674,10 @@
                 "median": true,
                 "over": [],
                 "color": "#67001F",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 13
+                "order": 2
               },
               {
                 "sid": "cardiac_plasma__plot0_band3",
@@ -43617,9 +43692,10 @@
                 "median": true,
                 "over": [],
                 "color": "black",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 14
+                "order": 3
               }
             ]
           },
@@ -43693,6 +43769,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 4
               },
               {
@@ -43725,6 +43802,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 5
               },
               {
@@ -43757,6 +43835,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 6
               }
             ],
@@ -43775,9 +43854,10 @@
                 "median": true,
                 "over": [],
                 "color": "#F4A582",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 7
+                "order": 0
               },
               {
                 "sid": "cardiac_plasma__plot1_band1",
@@ -43792,9 +43872,10 @@
                 "median": true,
                 "over": [],
                 "color": "#D6604D",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 8
+                "order": 1
               },
               {
                 "sid": "cardiac_plasma__plot1_band2",
@@ -43809,9 +43890,10 @@
                 "median": true,
                 "over": [],
                 "color": "#67001F",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 9
+                "order": 2
               },
               {
                 "sid": "cardiac_plasma__plot1_band3",
@@ -43826,9 +43908,10 @@
                 "median": true,
                 "over": [],
                 "color": "black",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 10
+                "order": 3
               }
             ]
           },
@@ -43913,6 +43996,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 4
               },
               {
@@ -43945,6 +44029,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 5
               },
               {
@@ -43977,6 +44062,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 6
               },
               {
@@ -44009,6 +44095,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 7
               },
               {
@@ -44041,6 +44128,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 8
               }
             ],
@@ -44059,9 +44147,10 @@
                 "median": true,
                 "over": [],
                 "color": "#74a9cf",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 9
+                "order": 0
               },
               {
                 "sid": "hepatic_plasma__plot0_band1",
@@ -44076,9 +44165,10 @@
                 "median": true,
                 "over": [],
                 "color": "#2b8cbe",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 10
+                "order": 1
               },
               {
                 "sid": "hepatic_plasma__plot0_band2",
@@ -44093,9 +44183,10 @@
                 "median": true,
                 "over": [],
                 "color": "#045a8d",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 11
+                "order": 2
               },
               {
                 "sid": "hepatic_plasma__plot0_band3",
@@ -44110,9 +44201,10 @@
                 "median": true,
                 "over": [],
                 "color": "black",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 12
+                "order": 3
               }
             ]
           },
@@ -44186,6 +44278,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 4
               },
               {
@@ -44218,6 +44311,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 5
               },
               {
@@ -44250,6 +44344,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 6
               },
               {
@@ -44282,6 +44377,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 7
               },
               {
@@ -44314,6 +44410,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 8
               },
               {
@@ -44346,6 +44443,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 9
               }
             ],
@@ -44364,9 +44462,10 @@
                 "median": true,
                 "over": [],
                 "color": "#74a9cf",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 10
+                "order": 0
               },
               {
                 "sid": "hepatic_plasma__plot1_band1",
@@ -44381,9 +44480,10 @@
                 "median": true,
                 "over": [],
                 "color": "#2b8cbe",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 11
+                "order": 1
               },
               {
                 "sid": "hepatic_plasma__plot1_band2",
@@ -44398,9 +44498,10 @@
                 "median": true,
                 "over": [],
                 "color": "#045a8d",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 12
+                "order": 2
               },
               {
                 "sid": "hepatic_plasma__plot1_band3",
@@ -44415,9 +44516,10 @@
                 "median": true,
                 "over": [],
                 "color": "black",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 13
+                "order": 3
               }
             ]
           },
@@ -44502,6 +44604,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 4
               },
               {
@@ -44534,6 +44637,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 5
               },
               {
@@ -44566,6 +44670,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 6
               },
               {
@@ -44598,6 +44703,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 7
               },
               {
@@ -44630,6 +44736,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 8
               }
             ],
@@ -44648,9 +44755,10 @@
                 "median": true,
                 "over": [],
                 "color": "#66c2a4",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 9
+                "order": 0
               },
               {
                 "sid": "renal_plasma__plot0_band1",
@@ -44665,9 +44773,10 @@
                 "median": true,
                 "over": [],
                 "color": "#2ca25f",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 10
+                "order": 1
               },
               {
                 "sid": "renal_plasma__plot0_band2",
@@ -44682,9 +44791,10 @@
                 "median": true,
                 "over": [],
                 "color": "#006d2c",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 11
+                "order": 2
               },
               {
                 "sid": "renal_plasma__plot0_band3",
@@ -44699,9 +44809,10 @@
                 "median": true,
                 "over": [],
                 "color": "black",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 12
+                "order": 3
               }
             ]
           },
@@ -44775,6 +44886,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 4
               },
               {
@@ -44807,6 +44919,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 5
               },
               {
@@ -44839,6 +44952,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 6
               }
             ],
@@ -44857,9 +44971,10 @@
                 "median": true,
                 "over": [],
                 "color": "#66c2a4",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 7
+                "order": 0
               },
               {
                 "sid": "renal_plasma__plot1_band1",
@@ -44874,9 +44989,10 @@
                 "median": true,
                 "over": [],
                 "color": "#2ca25f",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 8
+                "order": 1
               },
               {
                 "sid": "renal_plasma__plot1_band2",
@@ -44891,9 +45007,10 @@
                 "median": true,
                 "over": [],
                 "color": "#006d2c",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 9
+                "order": 2
               },
               {
                 "sid": "renal_plasma__plot1_band3",
@@ -44908,9 +45025,10 @@
                 "median": true,
                 "over": [],
                 "color": "black",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 10
+                "order": 3
               }
             ]
           },

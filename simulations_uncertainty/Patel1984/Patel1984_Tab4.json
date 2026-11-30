@@ -57,192 +57,6 @@
       "elements": [
         {
           "id": "e0",
-          "kind": "curve",
-          "label": "25 mg tab \u00b1 SD (n=12)",
-          "legend": "25 mg tab \u00b1 SD (n=12)",
-          "axis": "y",
-          "style": {
-            "color": "#1f77b4",
-            "opacity": 1.0,
-            "line": {
-              "type": "none",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "circle",
-              "size": 6.0,
-              "fill": "#1f77b4",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            12.0
-          ],
-          "y": [
-            102.0
-          ],
-          "yerr": [
-            64.0
-          ]
-        },
-        {
-          "id": "e1",
-          "kind": "curve",
-          "label": "25 mg sus \u00b1 SD (n=12)",
-          "legend": "25 mg sus \u00b1 SD (n=12)",
-          "axis": "y",
-          "style": {
-            "color": "#1f77b4",
-            "opacity": 1.0,
-            "line": {
-              "type": "none",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "square",
-              "size": 6.0,
-              "fill": "#1f77b4",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            12.0
-          ],
-          "y": [
-            103.0
-          ],
-          "yerr": [
-            57.0
-          ]
-        },
-        {
-          "id": "e2",
-          "kind": "curve",
-          "label": "50 mg tab \u00b1 SD (n=12)",
-          "legend": "50 mg tab \u00b1 SD (n=12)",
-          "axis": "y",
-          "style": {
-            "color": "#ff7f0e",
-            "opacity": 1.0,
-            "line": {
-              "type": "none",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "circle",
-              "size": 6.0,
-              "fill": "#ff7f0e",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            12.0
-          ],
-          "y": [
-            93.0
-          ],
-          "yerr": [
-            62.0
-          ]
-        },
-        {
-          "id": "e3",
-          "kind": "curve",
-          "label": "50 mg sus \u00b1 SD (n=12)",
-          "legend": "50 mg sus \u00b1 SD (n=12)",
-          "axis": "y",
-          "style": {
-            "color": "#ff7f0e",
-            "opacity": 1.0,
-            "line": {
-              "type": "none",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "square",
-              "size": 6.0,
-              "fill": "#ff7f0e",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            12.0
-          ],
-          "y": [
-            125.0
-          ],
-          "yerr": [
-            58.0
-          ]
-        },
-        {
-          "id": "e4",
-          "kind": "curve",
-          "label": "100 mg tab \u00b1 SD (n=12)",
-          "legend": "100 mg tab \u00b1 SD (n=12)",
-          "axis": "y",
-          "style": {
-            "color": "#2ca02c",
-            "opacity": 1.0,
-            "line": {
-              "type": "none",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "circle",
-              "size": 6.0,
-              "fill": "#2ca02c",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            12.0
-          ],
-          "y": [
-            109.0
-          ],
-          "yerr": [
-            76.0
-          ]
-        },
-        {
-          "id": "e5",
-          "kind": "curve",
-          "label": "100 mg sus \u00b1 SD (n=12)",
-          "legend": "100 mg sus \u00b1 SD (n=12)",
-          "axis": "y",
-          "style": {
-            "color": "#2ca02c",
-            "opacity": 1.0,
-            "line": {
-              "type": "none",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "square",
-              "size": 6.0,
-              "fill": "#2ca02c",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            12.0
-          ],
-          "y": [
-            140.0
-          ],
-          "yerr": [
-            95.0
-          ]
-        },
-        {
-          "id": "e6",
           "kind": "band",
           "label": "Sim 0 (5-95 %)",
           "legend": "Sim 0 (5-95 %)",
@@ -255,9 +69,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             -12.0,
             -10.277496470714485,
@@ -413,10 +228,11 @@
             5.541030376009182,
             8.311545564013734,
             210.5591542883459
-          ]
+          ],
+          "median_z": 0.0
         },
         {
-          "id": "e7",
+          "id": "e1",
           "kind": "band",
           "label": "Sim 25 (5-95 %)",
           "legend": "Sim 25 (5-95 %)",
@@ -429,9 +245,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             -12.0,
             -10.5,
@@ -923,10 +740,73 @@
             357.7804536950473,
             360.48963901700165,
             366.7716410430887
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e2",
+          "kind": "curve",
+          "label": "25 mg tab \u00b1 SD (n=12)",
+          "legend": "25 mg tab \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            102.0
+          ],
+          "yerr": [
+            64.0
           ]
         },
         {
-          "id": "e8",
+          "id": "e3",
+          "kind": "curve",
+          "label": "25 mg sus \u00b1 SD (n=12)",
+          "legend": "25 mg sus \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            103.0
+          ],
+          "yerr": [
+            57.0
+          ]
+        },
+        {
+          "id": "e4",
           "kind": "band",
           "label": "Sim 50 (5-95 %)",
           "legend": "Sim 50 (5-95 %)",
@@ -939,9 +819,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             -12.0,
             -10.5,
@@ -1473,10 +1354,73 @@
             409.2970450805072,
             416.4328507385248,
             426.20162360944556
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e5",
+          "kind": "curve",
+          "label": "50 mg tab \u00b1 SD (n=12)",
+          "legend": "50 mg tab \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#ff7f0e",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "fill": "#ff7f0e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            93.0
+          ],
+          "yerr": [
+            62.0
           ]
         },
         {
-          "id": "e9",
+          "id": "e6",
+          "kind": "curve",
+          "label": "50 mg sus \u00b1 SD (n=12)",
+          "legend": "50 mg sus \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#ff7f0e",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#ff7f0e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            125.0
+          ],
+          "yerr": [
+            58.0
+          ]
+        },
+        {
+          "id": "e7",
           "kind": "band",
           "label": "Sim 100 (5-95 %)",
           "legend": "Sim 100 (5-95 %)",
@@ -1489,9 +1433,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             -12.0,
             -10.5,
@@ -2039,6 +1984,69 @@
             479.76418184963666,
             483.5486552429106,
             487.4195842520533
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e8",
+          "kind": "curve",
+          "label": "100 mg tab \u00b1 SD (n=12)",
+          "legend": "100 mg tab \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            109.0
+          ],
+          "yerr": [
+            76.0
+          ]
+        },
+        {
+          "id": "e9",
+          "kind": "curve",
+          "label": "100 mg sus \u00b1 SD (n=12)",
+          "legend": "100 mg sus \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            140.0
+          ],
+          "yerr": [
+            95.0
           ]
         }
       ]
@@ -2077,192 +2085,6 @@
       "elements": [
         {
           "id": "e10",
-          "kind": "curve",
-          "label": "25 mg tab \u00b1 SD (n=12)",
-          "legend": "25 mg tab \u00b1 SD (n=12)",
-          "axis": "y",
-          "style": {
-            "color": "#1f77b4",
-            "opacity": 1.0,
-            "line": {
-              "type": "none",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "circle",
-              "size": 6.0,
-              "fill": "#1f77b4",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            12.0
-          ],
-          "y": [
-            136.0
-          ],
-          "yerr": [
-            71.0
-          ]
-        },
-        {
-          "id": "e11",
-          "kind": "curve",
-          "label": "25 mg sus \u00b1 SD (n=12)",
-          "legend": "25 mg sus \u00b1 SD (n=12)",
-          "axis": "y",
-          "style": {
-            "color": "#1f77b4",
-            "opacity": 1.0,
-            "line": {
-              "type": "none",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "square",
-              "size": 6.0,
-              "fill": "#1f77b4",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            12.0
-          ],
-          "y": [
-            137.0
-          ],
-          "yerr": [
-            61.0
-          ]
-        },
-        {
-          "id": "e12",
-          "kind": "curve",
-          "label": "50 mg tab \u00b1 SD (n=12)",
-          "legend": "50 mg tab \u00b1 SD (n=12)",
-          "axis": "y",
-          "style": {
-            "color": "#ff7f0e",
-            "opacity": 1.0,
-            "line": {
-              "type": "none",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "circle",
-              "size": 6.0,
-              "fill": "#ff7f0e",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            12.0
-          ],
-          "y": [
-            132.0
-          ],
-          "yerr": [
-            66.0
-          ]
-        },
-        {
-          "id": "e13",
-          "kind": "curve",
-          "label": "50 mg sus \u00b1 SD (n=12)",
-          "legend": "50 mg sus \u00b1 SD (n=12)",
-          "axis": "y",
-          "style": {
-            "color": "#ff7f0e",
-            "opacity": 1.0,
-            "line": {
-              "type": "none",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "square",
-              "size": 6.0,
-              "fill": "#ff7f0e",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            12.0
-          ],
-          "y": [
-            160.0
-          ],
-          "yerr": [
-            67.0
-          ]
-        },
-        {
-          "id": "e14",
-          "kind": "curve",
-          "label": "100 mg tab \u00b1 SD (n=12)",
-          "legend": "100 mg tab \u00b1 SD (n=12)",
-          "axis": "y",
-          "style": {
-            "color": "#2ca02c",
-            "opacity": 1.0,
-            "line": {
-              "type": "none",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "circle",
-              "size": 6.0,
-              "fill": "#2ca02c",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            12.0
-          ],
-          "y": [
-            142.0
-          ],
-          "yerr": [
-            85.0
-          ]
-        },
-        {
-          "id": "e15",
-          "kind": "curve",
-          "label": "100 mg sus \u00b1 SD (n=12)",
-          "legend": "100 mg sus \u00b1 SD (n=12)",
-          "axis": "y",
-          "style": {
-            "color": "#2ca02c",
-            "opacity": 1.0,
-            "line": {
-              "type": "none",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "square",
-              "size": 6.0,
-              "fill": "#2ca02c",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            12.0
-          ],
-          "y": [
-            176.0
-          ],
-          "yerr": [
-            106.0
-          ]
-        },
-        {
-          "id": "e16",
           "kind": "band",
           "label": "Sim 0 (5-95 %)",
           "legend": "Sim 0 (5-95 %)",
@@ -2275,9 +2097,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             -12.0,
             -10.303755091157303,
@@ -2421,10 +2244,11 @@
             22.632577842190003,
             33.94886676328494,
             860.0379580032161
-          ]
+          ],
+          "median_z": 0.0
         },
         {
-          "id": "e17",
+          "id": "e11",
           "kind": "band",
           "label": "Sim 25 (5-95 %)",
           "legend": "Sim 25 (5-95 %)",
@@ -2437,9 +2261,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             -12.0,
             -10.5,
@@ -2911,10 +2736,73 @@
             947.7858250090063,
             1012.7004212235178,
             1033.1237019239416
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e12",
+          "kind": "curve",
+          "label": "25 mg tab \u00b1 SD (n=12)",
+          "legend": "25 mg tab \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            136.0
+          ],
+          "yerr": [
+            71.0
           ]
         },
         {
-          "id": "e18",
+          "id": "e13",
+          "kind": "curve",
+          "label": "25 mg sus \u00b1 SD (n=12)",
+          "legend": "25 mg sus \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            137.0
+          ],
+          "yerr": [
+            61.0
+          ]
+        },
+        {
+          "id": "e14",
           "kind": "band",
           "label": "Sim 50 (5-95 %)",
           "legend": "Sim 50 (5-95 %)",
@@ -2927,9 +2815,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             -12.0,
             -10.5,
@@ -3353,10 +3242,73 @@
             1007.5454801374736,
             1043.9054750439495,
             1092.139420953738
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e15",
+          "kind": "curve",
+          "label": "50 mg tab \u00b1 SD (n=12)",
+          "legend": "50 mg tab \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#ff7f0e",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "fill": "#ff7f0e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            132.0
+          ],
+          "yerr": [
+            66.0
           ]
         },
         {
-          "id": "e19",
+          "id": "e16",
+          "kind": "curve",
+          "label": "50 mg sus \u00b1 SD (n=12)",
+          "legend": "50 mg sus \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#ff7f0e",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#ff7f0e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            160.0
+          ],
+          "yerr": [
+            67.0
+          ]
+        },
+        {
+          "id": "e17",
           "kind": "band",
           "label": "Sim 100 (5-95 %)",
           "legend": "Sim 100 (5-95 %)",
@@ -3369,9 +3321,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             -12.0,
             -10.5,
@@ -3815,6 +3768,69 @@
             1082.2007846062647,
             1121.7814011084035,
             1159.3953989724985
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e18",
+          "kind": "curve",
+          "label": "100 mg tab \u00b1 SD (n=12)",
+          "legend": "100 mg tab \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            142.0
+          ],
+          "yerr": [
+            85.0
+          ]
+        },
+        {
+          "id": "e19",
+          "kind": "curve",
+          "label": "100 mg sus \u00b1 SD (n=12)",
+          "legend": "100 mg sus \u00b1 SD (n=12)",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            12.0
+          ],
+          "y": [
+            176.0
+          ],
+          "yerr": [
+            106.0
           ]
         }
       ]

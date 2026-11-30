@@ -86,184 +86,6 @@
         },
         {
           "id": "e1",
-          "kind": "curve",
-          "label": "NL (CrCl 27 ml/min) (n=1)",
-          "legend": "NL (CrCl 27 ml/min) (n=1)",
-          "axis": "y",
-          "style": {
-            "color": "#2ca02c",
-            "opacity": 1.0,
-            "line": {
-              "type": "dashed",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "triangle_right",
-              "size": 6.0,
-              "fill": "#2ca02c",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            24.0
-          ],
-          "y": [
-            15.787705744037622
-          ]
-        },
-        {
-          "id": "e2",
-          "kind": "curve",
-          "label": "SP (CrCl 116 ml/min) (n=1)",
-          "legend": "SP (CrCl 116 ml/min) (n=1)",
-          "axis": "y",
-          "style": {
-            "color": "#000000",
-            "opacity": 1.0,
-            "line": {
-              "type": "dashed",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "square",
-              "size": 6.0,
-              "fill": "#000000",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            24.0,
-            168.0
-          ],
-          "y": [
-            113.87302653678199,
-            120.25529056096741
-          ]
-        },
-        {
-          "id": "e3",
-          "kind": "curve",
-          "label": "JG (CrCl 19 ml/min) (n=1)",
-          "legend": "JG (CrCl 19 ml/min) (n=1)",
-          "axis": "y",
-          "style": {
-            "color": "#2ca02c",
-            "opacity": 1.0,
-            "line": {
-              "type": "dashed",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "circle",
-              "size": 6.0,
-              "fill": "#2ca02c",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            24.0,
-            168.0
-          ],
-          "y": [
-            59.11991938192812,
-            78.26671145448438
-          ]
-        },
-        {
-          "id": "e4",
-          "kind": "curve",
-          "label": "SH (CrCl 47 ml/min) (n=1)",
-          "legend": "SH (CrCl 47 ml/min) (n=1)",
-          "axis": "y",
-          "style": {
-            "color": "#2ca02c",
-            "opacity": 1.0,
-            "line": {
-              "type": "dashed",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "triangle",
-              "size": 6.0,
-              "fill": "#2ca02c",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            24.0,
-            168.0
-          ],
-          "y": [
-            30.56768558951965,
-            34.93449781659389
-          ]
-        },
-        {
-          "id": "e5",
-          "kind": "curve",
-          "label": "NK (CrCl 53 ml/min) (n=1)",
-          "legend": "NK (CrCl 53 ml/min) (n=1)",
-          "axis": "y",
-          "style": {
-            "color": "#2ca02c",
-            "opacity": 1.0,
-            "line": {
-              "type": "dashed",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "star",
-              "size": 6.0,
-              "fill": "#2ca02c",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            24.0,
-            168.0
-          ],
-          "y": [
-            30.903594222371517,
-            61.471279811891165
-          ]
-        },
-        {
-          "id": "e6",
-          "kind": "curve",
-          "label": "GN (CrCl 24 ml/min) (n=1)",
-          "legend": "GN (CrCl 24 ml/min) (n=1)",
-          "axis": "y",
-          "style": {
-            "color": "#2ca02c",
-            "opacity": 1.0,
-            "line": {
-              "type": "dashed",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "triangle_left",
-              "size": 6.0,
-              "fill": "#2ca02c",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            24.0,
-            168.0
-          ],
-          "y": [
-            36.27813234800135,
-            46.69129996640914
-          ]
-        },
-        {
-          "id": "e7",
           "kind": "band",
           "label": "Sim NL (5-95 %)",
           "legend": "Sim NL (5-95 %)",
@@ -276,9 +98,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             0.0,
             0.23736053236717614,
@@ -730,10 +553,39 @@
             115.69526580267345,
             115.75958607547219,
             115.89070755570197
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e2",
+          "kind": "curve",
+          "label": "NL (CrCl 27 ml/min) (n=1)",
+          "legend": "NL (CrCl 27 ml/min) (n=1)",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "triangle_right",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            24.0
+          ],
+          "y": [
+            15.787705744037622
           ]
         },
         {
-          "id": "e8",
+          "id": "e3",
           "kind": "band",
           "label": "Sim SP (5-95 %)",
           "legend": "Sim SP (5-95 %)",
@@ -746,9 +598,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             0.0,
             0.12242351380211124,
@@ -1096,10 +949,41 @@
             111.97664520880267,
             112.02059180539027,
             112.10208690335237
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e4",
+          "kind": "curve",
+          "label": "SP (CrCl 116 ml/min) (n=1)",
+          "legend": "SP (CrCl 116 ml/min) (n=1)",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            24.0,
+            168.0
+          ],
+          "y": [
+            113.87302653678199,
+            120.25529056096741
           ]
         },
         {
-          "id": "e9",
+          "id": "e5",
           "kind": "band",
           "label": "Sim JG (5-95 %)",
           "legend": "Sim JG (5-95 %)",
@@ -1112,9 +996,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             0.0,
             0.25427580817542533,
@@ -1606,10 +1491,41 @@
             123.08401866688965,
             123.1298110112671,
             123.1490057283969
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e6",
+          "kind": "curve",
+          "label": "JG (CrCl 19 ml/min) (n=1)",
+          "legend": "JG (CrCl 19 ml/min) (n=1)",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            24.0,
+            168.0
+          ],
+          "y": [
+            59.11991938192812,
+            78.26671145448438
           ]
         },
         {
-          "id": "e10",
+          "id": "e7",
           "kind": "band",
           "label": "Sim SH (5-95 %)",
           "legend": "Sim SH (5-95 %)",
@@ -1622,9 +1538,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             0.0,
             0.2167569422949125,
@@ -2068,10 +1985,41 @@
             111.78793614681456,
             111.7931141837119,
             111.90136539231389
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e8",
+          "kind": "curve",
+          "label": "SH (CrCl 47 ml/min) (n=1)",
+          "legend": "SH (CrCl 47 ml/min) (n=1)",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "triangle",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            24.0,
+            168.0
+          ],
+          "y": [
+            30.56768558951965,
+            34.93449781659389
           ]
         },
         {
-          "id": "e11",
+          "id": "e9",
           "kind": "band",
           "label": "Sim NK (5-95 %)",
           "legend": "Sim NK (5-95 %)",
@@ -2084,9 +2032,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             0.0,
             0.21531537708531814,
@@ -2534,10 +2483,41 @@
             111.79291841020006,
             111.90121783792881,
             111.90171185585383
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e10",
+          "kind": "curve",
+          "label": "NK (CrCl 53 ml/min) (n=1)",
+          "legend": "NK (CrCl 53 ml/min) (n=1)",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "star",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            24.0,
+            168.0
+          ],
+          "y": [
+            30.903594222371517,
+            61.471279811891165
           ]
         },
         {
-          "id": "e12",
+          "id": "e11",
           "kind": "band",
           "label": "Sim GN (5-95 %)",
           "legend": "Sim GN (5-95 %)",
@@ -2550,9 +2530,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             0.0,
             0.22551801189597284,
@@ -3044,6 +3025,37 @@
             115.13382015864497,
             115.13466459076116,
             115.21457553002797
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e12",
+          "kind": "curve",
+          "label": "GN (CrCl 24 ml/min) (n=1)",
+          "legend": "GN (CrCl 24 ml/min) (n=1)",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "triangle_left",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            24.0,
+            168.0
+          ],
+          "y": [
+            36.27813234800135,
+            46.69129996640914
           ]
         }
       ]

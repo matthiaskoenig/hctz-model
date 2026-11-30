@@ -1,13 +1,13 @@
 {
   "experiment_id": "Barbhaiya1982",
   "engine": "core",
-  "base_path": "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz",
+  "base_path": "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz",
   "data_path": [
-    "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz/data/hydrochlorothiazide",
-    "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz/data/lisinopril",
-    "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz/data/enalapril",
-    "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz/data/aliskiren",
-    "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz/data/canagliflozin"
+    "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz/data/hydrochlorothiazide",
+    "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz/data/lisinopril",
+    "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz/data/enalapril",
+    "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz/data/aliskiren",
+    "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz/data/canagliflozin"
   ],
   "models": {
     "model": {
@@ -16,8 +16,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
-        "path": "/home/mkoenig/git/hctz-model-release-0.13.0/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
+        "source": "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
+        "path": "/home/mkoenig/git/hctz-model-release-0.14.0/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -8433,6 +8433,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 1
               },
               {
@@ -8465,6 +8466,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 3
               },
               {
@@ -8497,6 +8499,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 5
               }
             ],
@@ -8515,9 +8518,10 @@
                 "median": true,
                 "over": [],
                 "color": "black",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 6
+                "order": 0
               },
               {
                 "sid": "Fig1_5__plot0_band1",
@@ -8532,9 +8536,10 @@
                 "median": true,
                 "over": [],
                 "color": "tab:blue",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 7
+                "order": 2
               },
               {
                 "sid": "Fig1_5__plot0_band2",
@@ -8549,9 +8554,10 @@
                 "median": true,
                 "over": [],
                 "color": "tab:green",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 8
+                "order": 4
               }
             ]
           },
@@ -8625,6 +8631,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 1
               },
               {
@@ -8657,6 +8664,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 3
               },
               {
@@ -8689,6 +8697,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 5
               }
             ],
@@ -8707,9 +8716,10 @@
                 "median": true,
                 "over": [],
                 "color": "black",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 6
+                "order": 0
               },
               {
                 "sid": "Fig1_5__plot1_band1",
@@ -8724,9 +8734,10 @@
                 "median": true,
                 "over": [],
                 "color": "tab:blue",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 7
+                "order": 2
               },
               {
                 "sid": "Fig1_5__plot1_band2",
@@ -8741,9 +8752,10 @@
                 "median": true,
                 "over": [],
                 "color": "tab:green",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 8
+                "order": 4
               }
             ]
           },
@@ -8817,6 +8829,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 1
               },
               {
@@ -8849,6 +8862,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 3
               },
               {
@@ -8881,6 +8895,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 5
               }
             ],
@@ -8899,9 +8914,10 @@
                 "median": true,
                 "over": [],
                 "color": "black",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 6
+                "order": 0
               },
               {
                 "sid": "Fig1_5__plot2_band1",
@@ -8916,9 +8932,10 @@
                 "median": true,
                 "over": [],
                 "color": "tab:blue",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 7
+                "order": 2
               },
               {
                 "sid": "Fig1_5__plot2_band2",
@@ -8933,9 +8950,10 @@
                 "median": true,
                 "over": [],
                 "color": "tab:green",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 8
+                "order": 4
               }
             ]
           },
@@ -9009,6 +9027,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 1
               },
               {
@@ -9041,6 +9060,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 3
               },
               {
@@ -9073,6 +9093,7 @@
                     "second_color": null
                   }
                 },
+                "band": null,
                 "order": 5
               }
             ],
@@ -9091,9 +9112,10 @@
                 "median": true,
                 "over": [],
                 "color": "black",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 6
+                "order": 0
               },
               {
                 "sid": "Fig1_5__plot3_band1",
@@ -9108,9 +9130,10 @@
                 "median": true,
                 "over": [],
                 "color": "tab:blue",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 7
+                "order": 2
               },
               {
                 "sid": "Fig1_5__plot3_band2",
@@ -9125,9 +9148,10 @@
                 "median": true,
                 "over": [],
                 "color": "tab:green",
-                "alpha": 0.3,
+                "fill": null,
+                "alpha": null,
                 "yaxis_position": null,
-                "order": 8
+                "order": 4
               }
             ]
           },

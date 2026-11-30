@@ -56,161 +56,6 @@
       "elements": [
         {
           "id": "e0",
-          "kind": "curve",
-          "label": "hctz 0 mg \u00b1 SD (n=8)",
-          "legend": "hctz 0 mg \u00b1 SD (n=8)",
-          "axis": "y",
-          "style": {
-            "color": "#000000",
-            "opacity": 1.0,
-            "line": {
-              "type": "dashed",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "square",
-              "size": 6.0,
-              "fill": "#000000",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            10.0
-          ],
-          "y": [
-            1208.0
-          ],
-          "yerr": [
-            284.0
-          ]
-        },
-        {
-          "id": "e1",
-          "kind": "curve",
-          "label": "hctz 12.5 mg \u00b1 SD (n=8)",
-          "legend": "hctz 12.5 mg \u00b1 SD (n=8)",
-          "axis": "y",
-          "style": {
-            "color": "#1f77b4",
-            "opacity": 1.0,
-            "line": {
-              "type": "dashed",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "square",
-              "size": 6.0,
-              "fill": "#1f77b4",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            10.0
-          ],
-          "y": [
-            2009.0
-          ],
-          "yerr": [
-            320.0
-          ]
-        },
-        {
-          "id": "e2",
-          "kind": "curve",
-          "label": "hctz 25 mg \u00b1 SD (n=8)",
-          "legend": "hctz 25 mg \u00b1 SD (n=8)",
-          "axis": "y",
-          "style": {
-            "color": "#ff7f0e",
-            "opacity": 1.0,
-            "line": {
-              "type": "dashed",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "square",
-              "size": 6.0,
-              "fill": "#ff7f0e",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            10.0
-          ],
-          "y": [
-            2005.0
-          ],
-          "yerr": [
-            379.0
-          ]
-        },
-        {
-          "id": "e3",
-          "kind": "curve",
-          "label": "hctz 50 mg \u00b1 SD (n=8)",
-          "legend": "hctz 50 mg \u00b1 SD (n=8)",
-          "axis": "y",
-          "style": {
-            "color": "#2ca02c",
-            "opacity": 1.0,
-            "line": {
-              "type": "dashed",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "square",
-              "size": 6.0,
-              "fill": "#2ca02c",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            10.0
-          ],
-          "y": [
-            1962.0
-          ],
-          "yerr": [
-            391.0
-          ]
-        },
-        {
-          "id": "e4",
-          "kind": "curve",
-          "label": "hctz 75 mg \u00b1 SD (n=8)",
-          "legend": "hctz 75 mg \u00b1 SD (n=8)",
-          "axis": "y",
-          "style": {
-            "color": "#d62728",
-            "opacity": 1.0,
-            "line": {
-              "type": "dashed",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "square",
-              "size": 6.0,
-              "fill": "#d62728",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            10.0
-          ],
-          "y": [
-            2040.0
-          ],
-          "yerr": [
-            440.0
-          ]
-        },
-        {
-          "id": "e5",
           "kind": "band",
           "label": "Sim 0 (5-95 %)",
           "legend": "Sim 0 (5-95 %)",
@@ -223,9 +68,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             -3.0,
             -1.450661117556106,
@@ -357,10 +203,42 @@
             2740.174202017783,
             2919.5905952201806,
             3123.9180242761363
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e1",
+          "kind": "curve",
+          "label": "hctz 0 mg \u00b1 SD (n=8)",
+          "legend": "hctz 0 mg \u00b1 SD (n=8)",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            10.0
+          ],
+          "y": [
+            1208.0
+          ],
+          "yerr": [
+            284.0
           ]
         },
         {
-          "id": "e6",
+          "id": "e2",
           "kind": "band",
           "label": "Sim 12.5 (5-95 %)",
           "legend": "Sim 12.5 (5-95 %)",
@@ -373,9 +251,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             -3.0,
             -1.4513493679145462,
@@ -727,10 +606,42 @@
             3627.745791469306,
             3762.299421532641,
             3887.4963744474303
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e3",
+          "kind": "curve",
+          "label": "hctz 12.5 mg \u00b1 SD (n=8)",
+          "legend": "hctz 12.5 mg \u00b1 SD (n=8)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            10.0
+          ],
+          "y": [
+            2009.0
+          ],
+          "yerr": [
+            320.0
           ]
         },
         {
-          "id": "e7",
+          "id": "e4",
           "kind": "band",
           "label": "Sim 25 (5-95 %)",
           "legend": "Sim 25 (5-95 %)",
@@ -743,9 +654,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             -3.0,
             -1.4717975095887268,
@@ -1169,10 +1081,42 @@
             3980.148190491521,
             4082.293371036916,
             4208.5933387129235
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e5",
+          "kind": "curve",
+          "label": "hctz 25 mg \u00b1 SD (n=8)",
+          "legend": "hctz 25 mg \u00b1 SD (n=8)",
+          "axis": "y",
+          "style": {
+            "color": "#ff7f0e",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#ff7f0e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            10.0
+          ],
+          "y": [
+            2005.0
+          ],
+          "yerr": [
+            379.0
           ]
         },
         {
-          "id": "e8",
+          "id": "e6",
           "kind": "band",
           "label": "Sim 50 (5-95 %)",
           "legend": "Sim 50 (5-95 %)",
@@ -1185,9 +1129,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             -3.0,
             -1.4286857586013162,
@@ -1647,10 +1592,42 @@
             4523.750225554338,
             4539.698350001741,
             4591.935129478786
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e7",
+          "kind": "curve",
+          "label": "hctz 50 mg \u00b1 SD (n=8)",
+          "legend": "hctz 50 mg \u00b1 SD (n=8)",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            10.0
+          ],
+          "y": [
+            1962.0
+          ],
+          "yerr": [
+            391.0
           ]
         },
         {
-          "id": "e9",
+          "id": "e8",
           "kind": "band",
           "label": "Sim 75 (5-95 %)",
           "legend": "Sim 75 (5-95 %)",
@@ -1663,9 +1640,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             -3.0,
             -1.3846717817324645,
@@ -2137,6 +2115,38 @@
             4648.423000584926,
             4738.6818680165,
             4812.839038977778
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e9",
+          "kind": "curve",
+          "label": "hctz 75 mg \u00b1 SD (n=8)",
+          "legend": "hctz 75 mg \u00b1 SD (n=8)",
+          "axis": "y",
+          "style": {
+            "color": "#d62728",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#d62728",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            10.0
+          ],
+          "y": [
+            2040.0
+          ],
+          "yerr": [
+            440.0
           ]
         }
       ]
@@ -2174,161 +2184,6 @@
       "elements": [
         {
           "id": "e10",
-          "kind": "curve",
-          "label": "hctz 0 mg \u00b1 SD (n=8)",
-          "legend": "hctz 0 mg \u00b1 SD (n=8)",
-          "axis": "y",
-          "style": {
-            "color": "#000000",
-            "opacity": 1.0,
-            "line": {
-              "type": "dashed",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "square",
-              "size": 6.0,
-              "fill": "#000000",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            10.0
-          ],
-          "y": [
-            36.9
-          ],
-          "yerr": [
-            14.0
-          ]
-        },
-        {
-          "id": "e11",
-          "kind": "curve",
-          "label": "hctz 12.5 mg \u00b1 SD (n=8)",
-          "legend": "hctz 12.5 mg \u00b1 SD (n=8)",
-          "axis": "y",
-          "style": {
-            "color": "#1f77b4",
-            "opacity": 1.0,
-            "line": {
-              "type": "dashed",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "square",
-              "size": 6.0,
-              "fill": "#1f77b4",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            10.0
-          ],
-          "y": [
-            136.7
-          ],
-          "yerr": [
-            22.9
-          ]
-        },
-        {
-          "id": "e12",
-          "kind": "curve",
-          "label": "hctz 25 mg \u00b1 SD (n=8)",
-          "legend": "hctz 25 mg \u00b1 SD (n=8)",
-          "axis": "y",
-          "style": {
-            "color": "#ff7f0e",
-            "opacity": 1.0,
-            "line": {
-              "type": "dashed",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "square",
-              "size": 6.0,
-              "fill": "#ff7f0e",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            10.0
-          ],
-          "y": [
-            144.6
-          ],
-          "yerr": [
-            41.4
-          ]
-        },
-        {
-          "id": "e13",
-          "kind": "curve",
-          "label": "hctz 50 mg \u00b1 SD (n=8)",
-          "legend": "hctz 50 mg \u00b1 SD (n=8)",
-          "axis": "y",
-          "style": {
-            "color": "#2ca02c",
-            "opacity": 1.0,
-            "line": {
-              "type": "dashed",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "square",
-              "size": 6.0,
-              "fill": "#2ca02c",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            10.0
-          ],
-          "y": [
-            160.1
-          ],
-          "yerr": [
-            18.5
-          ]
-        },
-        {
-          "id": "e14",
-          "kind": "curve",
-          "label": "hctz 75 mg \u00b1 SD (n=8)",
-          "legend": "hctz 75 mg \u00b1 SD (n=8)",
-          "axis": "y",
-          "style": {
-            "color": "#d62728",
-            "opacity": 1.0,
-            "line": {
-              "type": "dashed",
-              "width": 1.0
-            },
-            "marker": {
-              "type": "square",
-              "size": 6.0,
-              "fill": "#d62728",
-              "edge": "#000000",
-              "edge_width": 1.0
-            }
-          },
-          "x": [
-            10.0
-          ],
-          "y": [
-            157.4
-          ],
-          "yerr": [
-            50.0
-          ]
-        },
-        {
-          "id": "e15",
           "kind": "band",
           "label": "Sim 0 (5-95 %)",
           "legend": "Sim 0 (5-95 %)",
@@ -2341,9 +2196,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             -3.0,
             -0.20648899834720894,
@@ -2415,10 +2271,42 @@
             168.1509447008271,
             198.27694350931762,
             274.9374601204954
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e11",
+          "kind": "curve",
+          "label": "hctz 0 mg \u00b1 SD (n=8)",
+          "legend": "hctz 0 mg \u00b1 SD (n=8)",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#000000",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            10.0
+          ],
+          "y": [
+            36.9
+          ],
+          "yerr": [
+            14.0
           ]
         },
         {
-          "id": "e16",
+          "id": "e12",
           "kind": "band",
           "label": "Sim 12.5 (5-95 %)",
           "legend": "Sim 12.5 (5-95 %)",
@@ -2431,9 +2319,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             -3.0,
             -0.28307665907366525,
@@ -2749,10 +2638,42 @@
             363.6744962991082,
             372.9835198202246,
             383.0819108544229
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e13",
+          "kind": "curve",
+          "label": "hctz 12.5 mg \u00b1 SD (n=8)",
+          "legend": "hctz 12.5 mg \u00b1 SD (n=8)",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#1f77b4",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            10.0
+          ],
+          "y": [
+            136.7
+          ],
+          "yerr": [
+            22.9
           ]
         },
         {
-          "id": "e17",
+          "id": "e14",
           "kind": "band",
           "label": "Sim 25 (5-95 %)",
           "legend": "Sim 25 (5-95 %)",
@@ -2765,9 +2686,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             -3.0,
             -0.21247005542102698,
@@ -3147,10 +3069,42 @@
             420.3118095663949,
             423.0248336570566,
             431.118901768792
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e15",
+          "kind": "curve",
+          "label": "hctz 25 mg \u00b1 SD (n=8)",
+          "legend": "hctz 25 mg \u00b1 SD (n=8)",
+          "axis": "y",
+          "style": {
+            "color": "#ff7f0e",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#ff7f0e",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            10.0
+          ],
+          "y": [
+            144.6
+          ],
+          "yerr": [
+            41.4
           ]
         },
         {
-          "id": "e18",
+          "id": "e16",
           "kind": "band",
           "label": "Sim 50 (5-95 %)",
           "legend": "Sim 50 (5-95 %)",
@@ -3163,9 +3117,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             -3.0,
             -0.1411634566336605,
@@ -3569,10 +3524,42 @@
             482.0221945557747,
             487.3984141272349,
             490.21261236470525
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e17",
+          "kind": "curve",
+          "label": "hctz 50 mg \u00b1 SD (n=8)",
+          "legend": "hctz 50 mg \u00b1 SD (n=8)",
+          "axis": "y",
+          "style": {
+            "color": "#2ca02c",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#2ca02c",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            10.0
+          ],
+          "y": [
+            160.1
+          ],
+          "yerr": [
+            18.5
           ]
         },
         {
-          "id": "e19",
+          "id": "e18",
           "kind": "band",
           "label": "Sim 75 (5-95 %)",
           "legend": "Sim 75 (5-95 %)",
@@ -3585,9 +3572,10 @@
               "width": 2.0
             },
             "fill": {
-              "opacity": 0.3
+              "opacity": 0.2
             }
           },
+          "z": -0.5,
           "x": [
             -3.0,
             -0.13499696537434086,
@@ -3995,6 +3983,38 @@
             520.6328851794083,
             523.467418057533,
             526.3947505282132
+          ],
+          "median_z": 0.0
+        },
+        {
+          "id": "e19",
+          "kind": "curve",
+          "label": "hctz 75 mg \u00b1 SD (n=8)",
+          "legend": "hctz 75 mg \u00b1 SD (n=8)",
+          "axis": "y",
+          "style": {
+            "color": "#d62728",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "fill": "#d62728",
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            10.0
+          ],
+          "y": [
+            157.4
+          ],
+          "yerr": [
+            50.0
           ]
         }
       ]
