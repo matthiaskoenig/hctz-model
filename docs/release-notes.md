@@ -1,5 +1,60 @@
 # Release notes
 
+## Release notes for hctz-model 0.14.1
+
+Made from pkdb_models 3d4e35f106 with pkpdsim 0.49.3.
+
+App: <https://matthiaskoenig.github.io/hctz-model/hctz_app.html>
+
+The changes since 0.14.0.
+
+### Core libraries
+
+pkpdsim 0.49.2 → 0.49.3:
+
+- `sbmlsim>=0.59.4`: the web app of a model ships sbmlsim-web 0.7.8.
+
+sbmlsim 0.59.3 → 0.59.4:
+
+- sbmlsim-web 0.7.8 in the web app of a model and the service of the panels ([#764](https://github.com/matthiaskoenig/sbmlsim/pull/764)).
+
+### Libraries
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `pkpdsim` | 0.49.2 | 0.49.3 |
+| `sbmlsim` | 0.59.3 | 0.59.4 |
+
+<details>
+<summary>All changed packages</summary>
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `pkpdsim` | 0.49.2 | 0.49.3 |
+| `sbmlsim` | 0.59.3 | 0.59.4 |
+
+</details>
+
+### Data
+
+No changes.
+
+### Analysis
+
+#### Models
+
+- `hctz_body.xml`: changed, with the same species, reactions and parameter values
+- `hctz_body_flat.xml`: changed, with the same species, reactions and parameter values
+- `hctz_fluid.xml`: changed, with the same species, reactions and parameter values
+
+#### Experiments
+
+No changes.
+
+#### Fits
+
+No changes.
+
 ## Release notes for hctz-model 0.14.0
 
 Made from pkdb_models 322cebf4f2 with pkpdsim 0.49.2.

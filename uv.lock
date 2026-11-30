@@ -71,7 +71,7 @@ constraints = [
     { name = "pillow", specifier = "==13.0.0" },
     { name = "pint", specifier = "==0.26.2" },
     { name = "pkdb", specifier = "==0.12.20" },
-    { name = "pkpdsim", specifier = "==0.49.2" },
+    { name = "pkpdsim", specifier = "==0.49.3" },
     { name = "pkpdutils", specifier = "==2.0.1" },
     { name = "pkpdutils-core", specifier = "==0.7.1" },
     { name = "platformdirs", specifier = "==4.14.8" },
@@ -105,7 +105,7 @@ constraints = [
     { name = "rpds-py", specifier = "==2026.9.1" },
     { name = "ruff", specifier = "==0.17.6" },
     { name = "sbmlmath", specifier = "==0.4.1" },
-    { name = "sbmlsim", specifier = "==0.59.3" },
+    { name = "sbmlsim", specifier = "==0.59.4" },
     { name = "sbmlsim-core", specifier = "==0.51.1" },
     { name = "sbmlutils", specifier = "==0.19.1" },
     { name = "scikit-learn", specifier = "==1.9.1" },
@@ -482,7 +482,7 @@ wheels = [
 
 [[package]]
 name = "hctz-model"
-version = "0.14.0"
+version = "0.14.1"
 source = { editable = "." }
 dependencies = [
     { name = "libroadrunner" },
@@ -521,12 +521,12 @@ requires-dist = [
     { name = "petab", specifier = ">=0.10.0" },
     { name = "pillow", specifier = ">=13.0.0" },
     { name = "pint", specifier = ">=0.26.2" },
-    { name = "pkpdsim", specifier = ">=0.49.2" },
+    { name = "pkpdsim", specifier = ">=0.49.3" },
     { name = "pkpdutils", specifier = ">=2.0.1" },
     { name = "pymetadata", specifier = ">=0.9.2" },
     { name = "python-libsbml", specifier = ">=5.21.2" },
     { name = "rich", specifier = ">=15.0.0" },
-    { name = "sbmlsim", specifier = ">=0.59.3" },
+    { name = "sbmlsim", specifier = ">=0.59.4" },
     { name = "sbmlsim-core", specifier = ">=0.51.1" },
     { name = "sbmlutils", specifier = ">=0.19.1" },
     { name = "scikit-learn", specifier = ">=1.9.1" },
@@ -1111,7 +1111,7 @@ wheels = [
 
 [[package]]
 name = "pkpdsim"
-version = "0.49.2"
+version = "0.49.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "certifi" },
@@ -1131,9 +1131,9 @@ dependencies = [
     { name = "sbmlutils" },
     { name = "scipy" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9f/35/23b260665ed846b9ac4f075fa9889e0dc0faecf8f946d00fa23265b48f05/pkpdsim-0.49.2.tar.gz", hash = "sha256:c716a7682b26ca701e57835a3285df07a04c8c0bdc9b50129a8b413ff0583632", size = 10707769, upload-time = "2026-11-30T18:14:29.415Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ad/0b/fd0a9f2d61157d95fc2b84d60932f6b9f60ff10f7c3326f27655bdf1bafe/pkpdsim-0.49.3.tar.gz", hash = "sha256:1e2bcb4271e5b8fe10f3c397f6ee18563b254e771e8ff582332a03f6a3b425f1", size = 10708095, upload-time = "2026-11-30T20:38:04.685Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/69/f2/5451357f6a3461b5a4ba1769e4adf5019c00e9a406ac387f2a856dad4bc1/pkpdsim-0.49.2-py3-none-any.whl", hash = "sha256:61f9831dbdc5bd01ab26f525b00c80dff91f3beb9def47e2b3d53804300127d4", size = 1182663, upload-time = "2026-11-30T18:14:27.733Z" },
+    { url = "https://files.pythonhosted.org/packages/97/ce/2ea39dd5248869cdfdccc7781c85f00a5205ea7a27a04672c787fad270af/pkpdsim-0.49.3-py3-none-any.whl", hash = "sha256:ae3223194c70be1f6ab37e57228597ca1124c89342ad67089d44a978a99120f7", size = 1182666, upload-time = "2026-11-30T20:38:01.965Z" },
 ]
 
 [[package]]
@@ -1547,7 +1547,7 @@ sdist = { url = "https://files.pythonhosted.org/packages/6d/2a/ac44ff69317579485
 
 [[package]]
 name = "sbmlsim"
-version = "0.59.3"
+version = "0.59.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "certifi" },
@@ -1577,9 +1577,9 @@ dependencies = [
     { name = "typst" },
     { name = "xarray" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b3/7e/7aa32de49a0aff39880b3f31f2e73c14ac67a69e5f13c45527307e674ca8/sbmlsim-0.59.3.tar.gz", hash = "sha256:ae38a4be6fe4c753dea0e985a1ae34e08894edecc131f0735d23ba0d9fdb3ab6", size = 7234283, upload-time = "2026-11-30T17:15:34.903Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7f/06/7a31ee43ea29e7b549ab8e331b36a2d618a2d9e63a8fe49762e6cc2c5cab/sbmlsim-0.59.4.tar.gz", hash = "sha256:137e6af1132a5685fb5c04bc796f0934c595f90547008eeaf07822d25f039728", size = 7235572, upload-time = "2026-11-30T19:40:46.255Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ef/74/045b80d125fd7547874f9c5832146a8437f83055d9359a6fd9d7dab017e3/sbmlsim-0.59.3-py3-none-any.whl", hash = "sha256:e8111211a540b279c5bf473300f3875bf98c4304479684cde336fb8decfad0b1", size = 1705449, upload-time = "2026-11-30T17:15:33.037Z" },
+    { url = "https://files.pythonhosted.org/packages/bc/bd/4ee54a6c9e8b60ab9bd03a94fdaf01392707cad0777d45e1304ef7fb5cca/sbmlsim-0.59.4-py3-none-any.whl", hash = "sha256:d051af5aedc1e2d06fe92436ff52d1615dd8269c24a34d1e514888a856959bb5", size = 1706097, upload-time = "2026-11-30T19:40:43.354Z" },
 ]
 
 [package.optional-dependencies]
