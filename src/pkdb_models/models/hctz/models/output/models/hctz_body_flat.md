@@ -1,6 +1,6 @@
 # Hydrochlorothiazide (HCTZ) body model
 
-Model `hctz_body`, SBML Level 3 Version 2, read from hctz\_body\_flat.xml, written by sbmlsim-core 0.51.1.
+Model `hctz_body`, SBML Level 3 Version 2, read from hctz\_body\_flat.xml, written by sbmlsim-core 0.54.0.
 
 Hydrochlorothiazide (HCTZ) body model
 
