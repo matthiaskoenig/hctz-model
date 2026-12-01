@@ -1,13 +1,13 @@
 {
   "experiment_id": "Barbhaiya1982",
   "engine": "core",
-  "base_path": "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz",
+  "base_path": "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz",
   "data_path": [
-    "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz/data/hydrochlorothiazide",
-    "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz/data/lisinopril",
-    "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz/data/enalapril",
-    "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz/data/aliskiren",
-    "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz/data/canagliflozin"
+    "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz/data/hydrochlorothiazide",
+    "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz/data/lisinopril",
+    "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz/data/enalapril",
+    "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz/data/aliskiren",
+    "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz/data/canagliflozin"
   ],
   "models": {
     "model": {
@@ -16,8 +16,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
-        "path": "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
+        "source": "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
+        "path": "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -2414,6 +2414,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -2447,6 +2448,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
@@ -2480,6 +2482,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
@@ -2513,6 +2516,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
@@ -2546,6 +2550,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
@@ -2579,11 +2584,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
@@ -2656,6 +2664,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -2689,6 +2698,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
@@ -2722,6 +2732,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
@@ -2755,6 +2766,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
@@ -2788,6 +2800,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
@@ -2821,11 +2834,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 2,
@@ -2898,6 +2914,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -2931,6 +2948,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
@@ -2964,6 +2982,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
@@ -2997,6 +3016,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
@@ -3030,6 +3050,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
@@ -3063,11 +3084,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 3,
@@ -3140,6 +3164,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -3173,6 +3198,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
@@ -3206,6 +3232,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
@@ -3239,6 +3266,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
@@ -3272,6 +3300,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
@@ -3305,18 +3334,22 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 4,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     }
   }
 }

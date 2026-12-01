@@ -1,13 +1,13 @@
 {
   "experiment_id": "BloodPressureExperiment",
   "engine": "core",
-  "base_path": "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz",
+  "base_path": "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz",
   "data_path": [
-    "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz/data/hydrochlorothiazide",
-    "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz/data/lisinopril",
-    "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz/data/enalapril",
-    "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz/data/aliskiren",
-    "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz/data/canagliflozin"
+    "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz/data/hydrochlorothiazide",
+    "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz/data/lisinopril",
+    "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz/data/enalapril",
+    "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz/data/aliskiren",
+    "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz/data/canagliflozin"
   ],
   "models": {
     "model": {
@@ -16,8 +16,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz/models/output/models/hctz_fluid.xml",
-        "path": "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz/models/output/models/hctz_fluid.xml",
+        "source": "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz/models/output/models/hctz_fluid.xml",
+        "path": "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz/models/output/models/hctz_fluid.xml",
         "content": null
       },
       "base_path": null,
@@ -1576,6 +1576,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -1609,11 +1610,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
@@ -1686,11 +1690,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 2,
@@ -1763,11 +1770,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 3,
@@ -1840,11 +1850,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 1,
@@ -1917,6 +1930,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -1950,11 +1964,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 2,
@@ -2027,6 +2044,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -2060,11 +2078,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 3,
@@ -2137,6 +2158,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -2170,11 +2192,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 3,
           "col": 1,
@@ -2247,6 +2272,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -2280,11 +2306,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 3,
           "col": 2,
@@ -2357,6 +2386,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -2390,18 +2420,22 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 3,
           "col": 3,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     },
     "Fig_blood_pressure_Increase_H2O_uptake": {
       "sid": "Fig_blood_pressure_Increase_H2O_uptake",
@@ -2478,6 +2512,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -2511,11 +2546,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
@@ -2588,11 +2626,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 2,
@@ -2665,11 +2706,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 3,
@@ -2742,11 +2786,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 1,
@@ -2819,6 +2866,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -2852,11 +2900,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 2,
@@ -2929,6 +2980,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -2962,11 +3014,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 3,
@@ -3039,6 +3094,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -3072,11 +3128,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 3,
           "col": 1,
@@ -3149,6 +3208,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -3182,11 +3242,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 3,
           "col": 2,
@@ -3259,6 +3322,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -3292,18 +3356,22 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 3,
           "col": 3,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     },
     "Fig_blood_pressure_Increase_diuresis_via_GFR": {
       "sid": "Fig_blood_pressure_Increase_diuresis_via_GFR",
@@ -3380,6 +3448,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -3413,11 +3482,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
@@ -3490,11 +3562,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 2,
@@ -3567,11 +3642,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 3,
@@ -3644,11 +3722,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 1,
@@ -3721,6 +3802,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -3754,11 +3836,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 2,
@@ -3831,6 +3916,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -3864,11 +3950,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 3,
@@ -3941,6 +4030,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -3974,11 +4064,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 3,
           "col": 1,
@@ -4051,6 +4144,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -4084,11 +4178,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 3,
           "col": 2,
@@ -4161,6 +4258,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -4194,18 +4292,22 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 3,
           "col": 3,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     },
     "Fig_blood_pressure_Increase_ECF": {
       "sid": "Fig_blood_pressure_Increase_ECF",
@@ -4282,6 +4384,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -4315,11 +4418,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
@@ -4392,11 +4498,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 2,
@@ -4469,11 +4578,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 3,
@@ -4546,11 +4658,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 1,
@@ -4623,6 +4738,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -4656,11 +4772,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 2,
@@ -4733,6 +4852,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -4766,11 +4886,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 3,
@@ -4843,6 +4966,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -4876,11 +5000,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 3,
           "col": 1,
@@ -4953,6 +5080,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -4986,11 +5114,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 3,
           "col": 2,
@@ -5063,6 +5194,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -5096,18 +5228,22 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 3,
           "col": 3,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     },
     "Fig_blood_pressure_Increase_HCTZ": {
       "sid": "Fig_blood_pressure_Increase_HCTZ",
@@ -5184,6 +5320,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -5217,11 +5354,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
@@ -5294,11 +5434,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 2,
@@ -5371,11 +5514,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 3,
@@ -5448,11 +5594,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 1,
@@ -5525,6 +5674,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -5558,11 +5708,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 2,
@@ -5635,6 +5788,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -5668,11 +5822,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 3,
@@ -5745,6 +5902,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -5778,11 +5936,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 3,
           "col": 1,
@@ -5855,6 +6016,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -5888,11 +6050,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 3,
           "col": 2,
@@ -5965,6 +6130,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -5998,18 +6164,22 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 3,
           "col": 3,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     }
   }
 }

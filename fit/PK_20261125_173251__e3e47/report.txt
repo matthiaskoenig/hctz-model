@@ -337,7 +337,6 @@ FitSettings:
 	loss_function: LINEAR
 	weighting_curves: ['MAPPING', 'POINTS']
 	weighting_points: ERROR_WEIGHTING
-	variable_step_size: True
 	relative_tolerance: 1e-06
 	absolute_tolerance: {'amount': 1e-06, 'concentration': 1e-06, 'other': 1e-06, 'ids': {}, 'relative': None, 'scales': {}}
 	initial_time_step: 0.0

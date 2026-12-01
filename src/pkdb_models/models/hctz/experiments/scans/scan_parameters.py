@@ -369,7 +369,7 @@ class HCTZParameterScan(HCTZSimulationExperiment):
         return pd.DataFrame(rows)
 
     @override
-    def figures_mpl(self) -> dict[str, Chart]:
+    def charts(self) -> dict[str, Chart]:
         """Get the figures of the scans, charts of sbmlsim.
 
         The timecourses have their lines and color bars in the sequential
@@ -380,12 +380,12 @@ class HCTZParameterScan(HCTZSimulationExperiment):
         self.pd_dfs = self.calculate_hctz_pd()
 
         return {
-            **self._figures_mpl_timecourses(),
-            **self._figures_mpl_pharmacokinetics(),
-            **self._figures_mpl_pharmacodynamics(),
+            **self._charts_timecourses(),
+            **self._charts_pharmacokinetics(),
+            **self._charts_pharmacodynamics(),
         }
 
-    def _figures_mpl_timecourses(self) -> dict[str, Chart]:
+    def _charts_timecourses(self) -> dict[str, Chart]:
         """Get the timecourses of the outputs at the points of every scan.
 
         A point is drawn in the color of its value on the colormap of the scan
@@ -491,7 +491,7 @@ class HCTZParameterScan(HCTZSimulationExperiment):
 
         return figures
 
-    def _figures_mpl_pharmacokinetics(self) -> dict[str, Chart]:
+    def _charts_pharmacokinetics(self) -> dict[str, Chart]:
         """Visualize dependency of pharmacokinetics parameters."""
         figures = {}
         # the pharmacokinetic parameters of hctz, black
@@ -557,7 +557,7 @@ class HCTZParameterScan(HCTZSimulationExperiment):
             figures[f"pk_{scan_key}"] = chart
         return figures
 
-    def _figures_mpl_pharmacodynamics(self) -> dict[str, Chart]:
+    def _charts_pharmacodynamics(self) -> dict[str, Chart]:
         """Visualize dependency of pharmacodynamic parameters."""
         figures = {}
 

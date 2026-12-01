@@ -1,13 +1,13 @@
 {
   "experiment_id": "Nilsen1989",
   "engine": "core",
-  "base_path": "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz",
+  "base_path": "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz",
   "data_path": [
-    "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz/data/hydrochlorothiazide",
-    "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz/data/lisinopril",
-    "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz/data/enalapril",
-    "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz/data/aliskiren",
-    "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz/data/canagliflozin"
+    "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz/data/hydrochlorothiazide",
+    "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz/data/lisinopril",
+    "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz/data/enalapril",
+    "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz/data/aliskiren",
+    "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz/data/canagliflozin"
   ],
   "models": {
     "model": {
@@ -16,8 +16,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
-        "path": "/home/mkoenig/git/hctz-model-release-0.15.1/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
+        "source": "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
+        "path": "/home/mkoenig/git/hctz-model-release-0.15.2/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -2346,6 +2346,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
@@ -2369,7 +2370,9 @@
                 "yaxis_position": null,
                 "order": 0
               }
-            ]
+            ],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
@@ -2442,6 +2445,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
@@ -2465,7 +2469,9 @@
                 "yaxis_position": null,
                 "order": 0
               }
-            ]
+            ],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 2,
@@ -2538,6 +2544,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -100
               },
               {
@@ -2571,6 +2578,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -99
               },
               {
@@ -2604,6 +2612,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -98
               },
               {
@@ -2637,6 +2646,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -97
               },
               {
@@ -2670,6 +2680,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -96
               },
               {
@@ -2703,6 +2714,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -95
               },
               {
@@ -2736,6 +2748,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -94
               },
               {
@@ -2769,6 +2782,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -93
               },
               {
@@ -2802,6 +2816,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -92
               },
               {
@@ -2835,6 +2850,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -91
               },
               {
@@ -2868,6 +2884,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -90
               },
               {
@@ -2901,6 +2918,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -89
               },
               {
@@ -2934,6 +2952,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -88
               },
               {
@@ -2967,6 +2986,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -87
               },
               {
@@ -3000,6 +3020,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -86
               },
               {
@@ -3033,6 +3054,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -85
               },
               {
@@ -3066,6 +3088,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -84
               },
               {
@@ -3099,6 +3122,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -83
               },
               {
@@ -3132,6 +3156,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -82
               },
               {
@@ -3165,6 +3190,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -81
               },
               {
@@ -3198,6 +3224,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -80
               },
               {
@@ -3231,6 +3258,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -79
               },
               {
@@ -3264,6 +3292,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -78
               },
               {
@@ -3297,6 +3326,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -77
               },
               {
@@ -3330,6 +3360,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -76
               },
               {
@@ -3363,6 +3394,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -75
               },
               {
@@ -3396,6 +3428,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -74
               },
               {
@@ -3429,6 +3462,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -73
               },
               {
@@ -3462,6 +3496,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -72
               },
               {
@@ -3495,6 +3530,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -71
               },
               {
@@ -3528,6 +3564,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -70
               },
               {
@@ -3561,6 +3598,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -69
               },
               {
@@ -3594,6 +3632,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -68
               },
               {
@@ -3627,6 +3666,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -67
               },
               {
@@ -3660,6 +3700,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -66
               },
               {
@@ -3693,6 +3734,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -65
               },
               {
@@ -3726,6 +3768,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -64
               },
               {
@@ -3759,6 +3802,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -63
               },
               {
@@ -3792,6 +3836,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -62
               },
               {
@@ -3825,6 +3870,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -61
               },
               {
@@ -3858,6 +3904,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -60
               },
               {
@@ -3891,6 +3938,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -59
               },
               {
@@ -3924,6 +3972,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -58
               },
               {
@@ -3957,6 +4006,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -57
               },
               {
@@ -3990,6 +4040,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -56
               },
               {
@@ -4023,6 +4074,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -55
               },
               {
@@ -4056,6 +4108,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -54
               },
               {
@@ -4089,6 +4142,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -53
               },
               {
@@ -4122,6 +4176,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -52
               },
               {
@@ -4155,6 +4210,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -51
               },
               {
@@ -4188,6 +4244,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -50
               },
               {
@@ -4221,6 +4278,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -49
               },
               {
@@ -4254,6 +4312,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -48
               },
               {
@@ -4287,6 +4346,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -47
               },
               {
@@ -4320,6 +4380,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -46
               },
               {
@@ -4353,6 +4414,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -45
               },
               {
@@ -4386,6 +4448,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -44
               },
               {
@@ -4419,6 +4482,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -43
               },
               {
@@ -4452,6 +4516,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -42
               },
               {
@@ -4485,6 +4550,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -41
               },
               {
@@ -4518,6 +4584,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -40
               },
               {
@@ -4551,6 +4618,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -39
               },
               {
@@ -4584,6 +4652,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -38
               },
               {
@@ -4617,6 +4686,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -37
               },
               {
@@ -4650,6 +4720,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -36
               },
               {
@@ -4683,6 +4754,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -35
               },
               {
@@ -4716,6 +4788,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -34
               },
               {
@@ -4749,6 +4822,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -33
               },
               {
@@ -4782,6 +4856,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -32
               },
               {
@@ -4815,6 +4890,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -31
               },
               {
@@ -4848,6 +4924,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -30
               },
               {
@@ -4881,6 +4958,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -29
               },
               {
@@ -4914,6 +4992,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -28
               },
               {
@@ -4947,6 +5026,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -27
               },
               {
@@ -4980,6 +5060,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -26
               },
               {
@@ -5013,6 +5094,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -25
               },
               {
@@ -5046,6 +5128,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -24
               },
               {
@@ -5079,6 +5162,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -23
               },
               {
@@ -5112,6 +5196,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -22
               },
               {
@@ -5145,6 +5230,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -21
               },
               {
@@ -5178,6 +5264,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -20
               },
               {
@@ -5211,6 +5298,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -19
               },
               {
@@ -5244,6 +5332,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -18
               },
               {
@@ -5277,6 +5366,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -17
               },
               {
@@ -5310,6 +5400,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -16
               },
               {
@@ -5343,6 +5434,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -15
               },
               {
@@ -5376,6 +5468,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -14
               },
               {
@@ -5409,6 +5502,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -13
               },
               {
@@ -5442,6 +5536,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -12
               },
               {
@@ -5475,6 +5570,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -11
               },
               {
@@ -5508,6 +5604,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -10
               },
               {
@@ -5541,6 +5638,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -9
               },
               {
@@ -5574,6 +5672,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -8
               },
               {
@@ -5607,6 +5706,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -7
               },
               {
@@ -5640,6 +5740,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -6
               },
               {
@@ -5673,6 +5774,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -5
               },
               {
@@ -5706,6 +5808,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -4
               },
               {
@@ -5739,6 +5842,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -3
               },
               {
@@ -5772,6 +5876,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -2
               },
               {
@@ -5805,6 +5910,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": -1
               },
               {
@@ -5838,6 +5944,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -5871,11 +5978,14 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 3,
@@ -5948,6 +6058,7 @@
                   }
                 },
                 "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
@@ -5971,14 +6082,17 @@
                 "yaxis_position": null,
                 "order": 0
               }
-            ]
+            ],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 4,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     }
   }
 }

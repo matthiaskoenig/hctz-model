@@ -88,7 +88,6 @@
     "flatness": 0.05,
     "reoptimize": true,
     "optimizer_kwargs": {},
-    "scan_timeout": null,
     "timeout": null
   },
   "fit_settings": {
@@ -100,7 +99,6 @@
       "POINTS"
     ],
     "weighting_points": "ERROR_WEIGHTING",
-    "variable_step_size": true,
     "relative_tolerance": 1e-06,
     "absolute_tolerance": {
       "amount": 1e-06,
