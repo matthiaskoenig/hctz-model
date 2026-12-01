@@ -1,6 +1,6 @@
 # Hydrochlorothiazide (HCTZ) body model
 
-Model `hctz_body`, SBML Level 3 Version 2, read from hctz\_body\_flat.xml, written by sbmlsim-core 0.54.0.
+Model `hctz_body`, SBML Level 3 Version 2, read from hctz\_body\_flat.xml, written by sbmlsim-core 0.56.0.
 
 Hydrochlorothiazide (HCTZ) body model
 
@@ -523,12 +523,77 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{FLUID}_{\mathrm{\_H2O\_UPTAKE}}$ | `FLUID__H2O_UPTAKE` | water uptake (counter-regulated) |  | l/min |  |
 | $\mathrm{FLUID}_{\mathrm{\_hctz\_urine\_excretion}}$ | `FLUID__hctz_urine_excretion` | HCTZ concentration in excreted urine |  | mmol/l |  |
 
-## Initial assignments and assignment rules
+## Initial values and assignment rules
 
-The initial assignments set the values at $t = 0$:
+The model starts with these values at $t = 0$.
 
 $$
 \begin{aligned}
+\mathrm{FLUID}_{\mathrm{\_Vurine}} &= 10^{-6} \\[1ex]
+\mathrm{Car}_{\mathrm{hctz}} &= 0 \\[1ex]
+\mathrm{Cve}_{\mathrm{hctz}} &= 0 \\[1ex]
+\mathrm{Cpo}_{\mathrm{hctz}} &= 0 \\[1ex]
+\mathrm{Aurine}_{\mathrm{hctz}} &= 0 \\[1ex]
+\mathrm{Afeces}_{\mathrm{hctz}} &= 0 \\[1ex]
+\mathrm{Cbile}_{\mathrm{hctz}} &= 0 \\[1ex]
+\mathrm{LU}_{\mathrm{\_Cpl\_hctz}} &= 0 \\[1ex]
+\mathrm{LU}_{\mathrm{\_Cti\_hctz}} &= 0 \\[1ex]
+\mathrm{HE}_{\mathrm{\_Cpl\_hctz}} &= 0 \\[1ex]
+\mathrm{HE}_{\mathrm{\_Cti\_hctz}} &= 0 \\[1ex]
+\mathrm{BR}_{\mathrm{\_Cpl\_hctz}} &= 0 \\[1ex]
+\mathrm{BR}_{\mathrm{\_Cti\_hctz}} &= 0 \\[1ex]
+\mathrm{LI}_{\mathrm{\_Cpl\_hctz}} &= 0 \\[1ex]
+\mathrm{LI}_{\mathrm{\_Cti\_hctz}} &= 0 \\[1ex]
+\mathrm{KI}_{\mathrm{\_Cpl\_hctz}} &= 0 \\[1ex]
+\mathrm{KI}_{\mathrm{\_Cis\_hctz}} &= 0 \\[1ex]
+\mathrm{KI}_{\mathrm{\_Cic\_hctz}} &= 0 \\[1ex]
+\mathrm{ST}_{\mathrm{\_Cpl\_hctz}} &= 0 \\[1ex]
+\mathrm{ST}_{\mathrm{\_Cti\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Cpl\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Cti\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Clumen\_st\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Clumen\_du\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Clumen\_jej1\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Clumen\_jej2\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Clumen\_ile1\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Clumen\_ile2\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Clumen\_cae\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Clumen\_asc\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Clumen\_tra\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Clumen\_des\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Clumen\_sig\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Clumen\_rec\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Asolid\_du\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Asolid\_jej1\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Asolid\_jej2\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Asolid\_ile1\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Asolid\_ile2\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Asolid\_cae\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Asolid\_asc\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Asolid\_tra\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Asolid\_des\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Asolid\_sig\_hctz}} &= 0 \\[1ex]
+\mathrm{GU}_{\mathrm{\_Asolid\_rec\_hctz}} &= 0 \\[1ex]
+\mathrm{SP}_{\mathrm{\_Cpl\_hctz}} &= 0 \\[1ex]
+\mathrm{SP}_{\mathrm{\_Cti\_hctz}} &= 0 \\[1ex]
+\mathrm{PA}_{\mathrm{\_Cpl\_hctz}} &= 0 \\[1ex]
+\mathrm{PA}_{\mathrm{\_Cti\_hctz}} &= 0 \\[1ex]
+\mathrm{MU}_{\mathrm{\_Cpl\_hctz}} &= 0 \\[1ex]
+\mathrm{MU}_{\mathrm{\_Cti\_hctz}} &= 0 \\[1ex]
+\mathrm{SK}_{\mathrm{\_Cpl\_hctz}} &= 0 \\[1ex]
+\mathrm{SK}_{\mathrm{\_Cti\_hctz}} &= 0 \\[1ex]
+\mathrm{AD}_{\mathrm{\_Cpl\_hctz}} &= 0 \\[1ex]
+\mathrm{AD}_{\mathrm{\_Cti\_hctz}} &= 0 \\[1ex]
+\mathrm{BO}_{\mathrm{\_Cpl\_hctz}} &= 0 \\[1ex]
+\mathrm{BO}_{\mathrm{\_Cti\_hctz}} &= 0 \\[1ex]
+\mathrm{GO}_{\mathrm{\_Cpl\_hctz}} &= 0 \\[1ex]
+\mathrm{GO}_{\mathrm{\_Cti\_hctz}} &= 0 \\[1ex]
+\mathrm{FLUID}_{\mathrm{\_na}} &= 139.941051142325 \\[1ex]
+\mathrm{FLUID}_{\mathrm{\_na\_loop}} &= 140.295116972459 \\[1ex]
+\mathrm{FLUID}_{\mathrm{\_na\_urine}} &= 0 \\[1ex]
+\mathrm{FLUID}_{\mathrm{\_cl}} &= 102.376241960077 \\[1ex]
+\mathrm{FLUID}_{\mathrm{\_cl\_loop}} &= 100.139429695792 \\[1ex]
+\mathrm{FLUID}_{\mathrm{\_cl\_urine}} &= 0 \\[1ex]
 \mathrm{BSA}_{\mathrm{ref}} &= 0.007184 \cdot \mathopen{}\left(\frac{\mathrm{BW}_{\mathrm{ref}}}{1}\right)^{0.425} \cdot \mathopen{}\left(\frac{\mathrm{HEIGHT}_{\mathrm{ref}}}{1}\right)^{0.725} \\[1ex]
 \mathrm{FFM}_{\mathrm{ref}} &= \frac{\mathrm{BW}_{\mathrm{ref}} \cdot 9270}{6680 + \frac{216 \cdot \frac{\mathrm{BW}_{\mathrm{ref}}}{1}}{\mathopen{}\left(\frac{\mathrm{HEIGHT}_{\mathrm{ref}}}{100}\right)^{2}}} \cdot \mathrm{fage}_{\mathrm{FFM}} \\[1ex]
 \mathrm{HCT}_{\mathrm{ref}} &= 0.43 \cdot \mathrm{fage}_{\mathrm{HCT}} \\[1ex]
@@ -743,6 +808,9 @@ f_{\mathrm{int\_ad}} &= 0.140013237615193 \cdot \mathopen{}\left(1 - f_{\mathrm{
 \mathrm{fimp}_{\mathrm{t\_si}} &= \mathrm{fckd}_{\mathrm{si\_transit\_time}} \\[1ex]
 \mathrm{fimp}_{\mathrm{ki\_slc22a6}} &= 1 \\[1ex]
 \mathrm{fu}_{\mathrm{hctz}} &= \mathrm{fu}_{\mathrm{ref\_hctz}} \\[1ex]
+\mathrm{IVDOSE}_{\mathrm{hctz}} &= 0 \\[1ex]
+\mathrm{PODOSE}_{\mathrm{hctz}} &= 0 \\[1ex]
+\mathrm{SOLDOSE}_{\mathrm{hctz}} &= 0 \\[1ex]
 \mathrm{LU}_{\mathrm{\_PS\_hctz}} &= \frac{\mathrm{ftissue}_{\mathrm{hctz}} \cdot \mathrm{Vlu} \cdot \mathopen{}\left(1 - f_{\mathrm{vas\_lu}}\right)}{\mathrm{Vti}_{\mathrm{total\_ref\_hctz}}} \\[1ex]
 \mathrm{HE}_{\mathrm{\_PS\_hctz}} &= \frac{\mathrm{ftissue}_{\mathrm{hctz}} \cdot \mathrm{Vhe} \cdot \mathopen{}\left(1 - f_{\mathrm{vas\_he}}\right)}{\mathrm{Vti}_{\mathrm{total\_ref\_hctz}}} \\[1ex]
 \mathrm{BR}_{\mathrm{\_PS\_hctz}} &= \frac{\mathrm{ftissue}_{\mathrm{hctz}} \cdot \mathrm{Vbr} \cdot \mathopen{}\left(1 - f_{\mathrm{vas\_br}}\right)}{\mathrm{Vti}_{\mathrm{total\_ref\_hctz}}} \\[1ex]

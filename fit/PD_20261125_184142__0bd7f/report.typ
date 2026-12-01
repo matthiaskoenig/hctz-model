@@ -87,7 +87,7 @@ with the number $n$ of data points of the training data and the number $n_p$ of 
 
 == Provenance
 
-The fit PD\_20261125\_184142\_\_0bd7f was run on 2026-11-25 17:41:51 UTC with sbmlsim 0.41.0 #cite(<Koenig2026_sbmlsim>), libRoadRunner 2.12.0.dev724 #cite(<Welsh2023>), SciPy 1.18.1 #cite(<Virtanen2020>), NumPy 2.5.5 #cite(<Harris2020>) and Python 3.14.10 (seed 1234). The models and data were those of commit #raw("b6bc75e288c7b05d7154e150b1eabea1f6cbcdac") of #raw("/home/mkoenig/git/pkdb_models") with uncommitted changes; their SHA-256 checksums are listed in #ref(<tab:checksums:PD_20261125_184142__0bd7f>). The fit kept the values #raw("ftissue_hctz") \= 0.0296173, #raw("MU__kps_hctz") \= 0.0217902, #raw("Kp_hctz") \= 1.37478, #raw("KI__HCTZUP_k") \= 0.362307, #raw("Ka_dis_hctz") \= 1.52258 and #raw("ka_hctz") \= 0.304821 of the model fixed.
+The fit PD\_20261125\_184142\_\_0bd7f was run on 2026-11-25 17:41:51 UTC with sbmlsim 0.41.0 #cite(<Koenig2026_sbmlsim>), sbmlsim-core 0.26.0, libRoadRunner 2.12.0.dev724 #cite(<Welsh2023>), SciPy 1.18.1 #cite(<Virtanen2020>), NumPy 2.5.5 #cite(<Harris2020>) and Python 3.14.10 (seed 1234). The models and data were those of commit #raw("b6bc75e288c7b05d7154e150b1eabea1f6cbcdac") of #raw("/home/mkoenig/git/pkdb_models") with uncommitted changes; their SHA-256 checksums are listed in #ref(<tab:checksums:PD_20261125_184142__0bd7f>). The fit kept the values #raw("ftissue_hctz") \= 0.0296173, #raw("MU__kps_hctz") \= 0.0217902, #raw("Kp_hctz") \= 1.37478, #raw("KI__HCTZUP_k") \= 0.362307, #raw("Ka_dis_hctz") \= 1.52258 and #raw("ka_hctz") \= 0.304821 of the model fixed.
 
 #figure(
   table(

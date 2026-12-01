@@ -87,7 +87,7 @@ with the number $n$ of data points of the training data and the number $n_p$ of 
 
 == Provenance
 
-The fit PK\_20261125\_173251\_\_e3e47 was run on 2026-11-25 16:32:58 UTC with sbmlsim 0.41.0 #cite(<Koenig2026_sbmlsim>), libRoadRunner 2.12.0.dev724 #cite(<Welsh2023>), SciPy 1.18.1 #cite(<Virtanen2020>), NumPy 2.5.5 #cite(<Harris2020>) and Python 3.14.10 (seed 1234). The models and data were those of commit #raw("b6bc75e288c7b05d7154e150b1eabea1f6cbcdac") of #raw("/home/mkoenig/git/pkdb_models"); their SHA-256 checksums are listed in #ref(<tab:checksums:PK_20261125_173251__e3e47>). The fit kept the values #raw("FLUID__E50_hctz_nacl") \= $7.45 dot 10^(-5)$, #raw("FLUID__Emax_hctz_na") \= 1.81914, #raw("FLUID__Emax_hctz_cl") \= 0.510157, #raw("FLUID__k_na") \= $6.58 dot 10^(-4)$ and #raw("FLUID__k_cl") \= 0.00376561 of the model fixed.
+The fit PK\_20261125\_173251\_\_e3e47 was run on 2026-11-25 16:32:58 UTC with sbmlsim 0.41.0 #cite(<Koenig2026_sbmlsim>), sbmlsim-core 0.26.0, libRoadRunner 2.12.0.dev724 #cite(<Welsh2023>), SciPy 1.18.1 #cite(<Virtanen2020>), NumPy 2.5.5 #cite(<Harris2020>) and Python 3.14.10 (seed 1234). The models and data were those of commit #raw("b6bc75e288c7b05d7154e150b1eabea1f6cbcdac") of #raw("/home/mkoenig/git/pkdb_models"); their SHA-256 checksums are listed in #ref(<tab:checksums:PK_20261125_173251__e3e47>). The fit kept the values #raw("FLUID__E50_hctz_nacl") \= $7.45 dot 10^(-5)$, #raw("FLUID__Emax_hctz_na") \= 1.81914, #raw("FLUID__Emax_hctz_cl") \= 0.510157, #raw("FLUID__k_na") \= $6.58 dot 10^(-4)$ and #raw("FLUID__k_cl") \= 0.00376561 of the model fixed.
 
 #figure(
   table(

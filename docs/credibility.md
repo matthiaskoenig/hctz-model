@@ -284,11 +284,10 @@ The variants of the model are checked without data, the same for every context o
 | Check | Factor | Cases | Largest deviation | Result |
 | --- | --- | --- | --- | --- |
 | dose states of the model | `use_error` | 1 |  | passed |
-| mass balance | `numerical_code_verification` | 5 | 5e-15 | passed |
-| non-negativity | `numerical_code_verification` | 64 | 7e-31 | passed |
+| mass balance | `numerical_code_verification` | 5 | 2.7e-15 | passed |
+| non-negativity | `numerical_code_verification` | 64 | 5.2e-31 | passed |
 | zero dose | `numerical_code_verification` | 58 | 0 | passed |
-| steady state | `numerical_code_verification` | 65 | 3.5e-15 | passed |
+| steady state | `numerical_code_verification` | 65 | 4.9e-15 | passed |
 | superposition | `numerical_code_verification` | 4 | 3.2e-09 | passed |
-| second simulator | `numerical_code_verification` |  |  | not applicable: AMICI is not installed, install sbmlsim with the extra 'amici'. |
 | plausibility of the values | `use_error` | 495 |  | passed |
 | rebuild | `software_quality_assurance` | 10 |  | passed |
