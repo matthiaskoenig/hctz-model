@@ -401,7 +401,7 @@ PANELS: dict[str, Panel] = {
 STUDY_CONDITIONS: tuple[Scenario, ...] = (
     Scenario(
         id="healthy_50",
-        label=f"Barbhaiya 1982, Beermann 1976 I, III, 50{NBSP}mg",
+        label=f"Healthy, 50{NBSP}mg",
         values={"impairment": CLEARANCE[REFERENCE], "dose": 50.0},
     ),
     Scenario(

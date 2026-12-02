@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "hctz-model"
-version = "0.15.2"
+version = "0.15.3"
 description = "This repository provides the hydrochlorothiazide (hctz) physiologically based pharmacokinetic/pharmacodynamic (PBPK/PD) model."
 readme = "README.md"
 requires-python = ">=3.14"
@@ -29,10 +29,10 @@ classifiers = [
 dependencies = [
     "pymetadata>=0.9.2",
     "sbmlutils>=0.19.1",
-    "sbmlsim-core>=0.63.0",
-    "sbmlsim>=0.63.0",
+    "sbmlsim-core>=0.64.0",
+    "sbmlsim>=0.66.0",
     "pkpdutils>=2.0.2",
-    "pkpdsim>=0.56.0",
+    "pkpdsim>=0.58.0",
     "python-libsbml>=5.21.2",
     "numpy>=2.5.4",
     "pandas>=3.1.0",
@@ -120,7 +120,7 @@ constraint-dependencies = [
     "pillow==13.0.0",
     "pint==0.26.2",
     "pkdb==0.12.20",
-    "pkpdsim==0.56.0",
+    "pkpdsim==0.58.0",
     "pkpdutils==2.0.2",
     "pkpdutils-core==0.8.0",
     "platformdirs==4.14.8",
@@ -154,8 +154,8 @@ constraint-dependencies = [
     "rpds-py==2026.9.1",
     "ruff==0.17.6",
     "sbmlmath==0.4.1",
-    "sbmlsim==0.63.0",
-    "sbmlsim-core==0.63.0",
+    "sbmlsim==0.66.0",
+    "sbmlsim-core==0.64.0",
     "sbmlutils==0.19.1",
     "scikit-learn==1.9.1",
     "scipy==1.18.1",

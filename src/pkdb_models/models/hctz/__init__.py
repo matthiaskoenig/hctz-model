@@ -85,6 +85,7 @@ RELEASE = PKPDReleaseSettings(
         "physiologically based pharmacokinetic/pharmacodynamic (PBPK/PD) model."
     ),
     first_year=2024,
+    data_license=None,
 )
 
 #: the year of the latest release of the model repository, which the app cites;
@@ -104,8 +105,9 @@ APP = App(
     figure=FIGURE,
     citation=RELEASE.citation(RELEASE_YEAR, markdown=False),
     doi=RELEASE.doi,
-    # the package carries the license texts and not their display names
-    licenses=("Models: CC BY-SA 4.0", "Source code: MIT"),
+    # the licenses of the parts of the release (`Project.default_app_licenses`),
+    # which the factory checks against the data license of the release
+    licenses=RELEASE.app_licenses,
 )
 
 MODEL = PKPDModel(
