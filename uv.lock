@@ -71,8 +71,8 @@ constraints = [
     { name = "pint", specifier = "==0.26.2" },
     { name = "pkdb", specifier = "==0.12.20" },
     { name = "pkpdsim", specifier = "==0.56.0" },
-    { name = "pkpdutils", specifier = "==2.0.1" },
-    { name = "pkpdutils-core", specifier = "==0.7.1" },
+    { name = "pkpdutils", specifier = "==2.0.2" },
+    { name = "pkpdutils-core", specifier = "==0.8.0" },
     { name = "platformdirs", specifier = "==4.14.8" },
     { name = "pluggy", specifier = "==1.7.0" },
     { name = "polars", specifier = "==1.44.2" },
@@ -519,7 +519,7 @@ requires-dist = [
     { name = "pillow", specifier = ">=13.0.0" },
     { name = "pint", specifier = ">=0.26.2" },
     { name = "pkpdsim", specifier = ">=0.56.0" },
-    { name = "pkpdutils", specifier = ">=2.0.1" },
+    { name = "pkpdutils", specifier = ">=2.0.2" },
     { name = "pymetadata", specifier = ">=0.9.2" },
     { name = "python-libsbml", specifier = ">=5.21.2" },
     { name = "rich", specifier = ">=15.0.0" },
@@ -1120,7 +1120,7 @@ wheels = [
 
 [[package]]
 name = "pkpdutils"
-version = "2.0.1"
+version = "2.0.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
@@ -1133,25 +1133,25 @@ dependencies = [
     { name = "scipy" },
     { name = "xarray" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/77/eb/0723c45c54966318f360f64b5b67e0012577bed240d8fde20a11feeb6129/pkpdutils-2.0.1.tar.gz", hash = "sha256:f2423b5ab24057336f6160d3a87222ef073eed0d46b05e013fcc08c603c09c0a", size = 1176145, upload-time = "2026-11-27T14:47:47.817Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/28/51/be91f65865b25c24dc0ba154a999b980382fc9a852d4858e66ce7648ab2b/pkpdutils-2.0.2.tar.gz", hash = "sha256:e9f9092de362f1b94caceb8a7e9f096d9e51db4db4312b123c664abec9fe9c9e", size = 1178250, upload-time = "2026-12-02T13:23:20.077Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e2/e5/13b22c8ba5eda69f81a623ea2ade68cfc990a63c6acec64799bbf316e643/pkpdutils-2.0.1-py3-none-any.whl", hash = "sha256:6291794c6d4bbfc9ac633fa76039530b297dabb4878aa5087acf5cd87ee54f72", size = 405643, upload-time = "2026-11-27T14:47:46.469Z" },
+    { url = "https://files.pythonhosted.org/packages/67/85/3390d9c56a188d2d3f211e67c16294a39478f4434617bd184f6e706d566e/pkpdutils-2.0.2-py3-none-any.whl", hash = "sha256:2e83177b03852a1777c993d59557aee31c738816854d985c950541cde8b02c73", size = 405642, upload-time = "2026-12-02T13:23:18.638Z" },
 ]
 
 [[package]]
 name = "pkpdutils-core"
-version = "0.7.1"
+version = "0.8.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/3f/b1/b79a323497981e91ab66451f24baf5c9ef92d3c00254588ea0d9064dfb54/pkpdutils_core-0.7.1.tar.gz", hash = "sha256:ccb41b084562cbd14efb47ee52fb9bb1ba7cc3a21368a8cbbe0c411eac75dcf4", size = 511256, upload-time = "2026-11-28T20:27:27.039Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/47/e5/1d0d7e26dc8305f696206039519a70fa4a3f11ae870c0aa6de3dc493cdff/pkpdutils_core-0.8.0.tar.gz", hash = "sha256:418ee3b32119aa1ec64f2d831a025d291e7c41ad25988c30c7f385088e263d9c", size = 511998, upload-time = "2026-12-02T09:09:54.049Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d9/60/6762f1b4e81254847ff6eea909c8e35386c6c0dda7c5b6c167380061b67f/pkpdutils_core-0.7.1-cp313-abi3-macosx_10_12_x86_64.whl", hash = "sha256:7679162990626723c1c6493e7187e1d2a2cc951bad638f4ca5795a571d243d7a", size = 613598, upload-time = "2026-11-28T20:27:19.004Z" },
-    { url = "https://files.pythonhosted.org/packages/51/20/925403c93e9fac11896be633157c8cb57d5794f3485cb5c543b392074981/pkpdutils_core-0.7.1-cp313-abi3-macosx_11_0_arm64.whl", hash = "sha256:d8c49796e7660e970d87c289995086a890cbc41a9ecd19d94638dd83cafe2cf6", size = 591095, upload-time = "2026-11-28T20:27:20.741Z" },
-    { url = "https://files.pythonhosted.org/packages/5c/11/e2574c0092dc073015c65b7179efc3452c7a5372f06df94d67255ba02d86/pkpdutils_core-0.7.1-cp313-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:77056b3ad47054c45be2dd64db5e19422aa34ea6c65fb31ccb252733c7d9ab7b", size = 741055, upload-time = "2026-11-28T20:27:22.103Z" },
-    { url = "https://files.pythonhosted.org/packages/35/e7/a7fe00579ed010c834e54e35e6236bcdf78d32c2e91271f1d16c0960f8e6/pkpdutils_core-0.7.1-cp313-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:93b9155a9cd8824da072079892ae6800e70c616fdc55ca280e940f168a0ac004", size = 714515, upload-time = "2026-11-28T20:27:23.734Z" },
-    { url = "https://files.pythonhosted.org/packages/8a/aa/11742d480997a4bb11b10e071ae65d1bf1142558905921725ea768ef65ae/pkpdutils_core-0.7.1-cp313-abi3-win_amd64.whl", hash = "sha256:29e1ae9a6a281d485183334bc6d291f8f71574fccde6a4ede004ca0af3286497", size = 546187, upload-time = "2026-11-28T20:27:25.447Z" },
+    { url = "https://files.pythonhosted.org/packages/d5/35/7126a374b179c42e207c9c41c17218086287c12abb494048d93eda21ee70/pkpdutils_core-0.8.0-cp313-abi3-macosx_10_12_x86_64.whl", hash = "sha256:866953352250ef1d27996e4713c634e46ef2b194d4e80b8ccf4ec19c17506da6", size = 613566, upload-time = "2026-12-02T09:09:46.377Z" },
+    { url = "https://files.pythonhosted.org/packages/b8/b2/a55385a057a0cd8d953a257a4be8cc6218f5cf0523faed556aeae2a0e221/pkpdutils_core-0.8.0-cp313-abi3-macosx_11_0_arm64.whl", hash = "sha256:6652b8c71fb13be4d7ca10030670ca0dda113e454743bac3e9bc291b1721e784", size = 591024, upload-time = "2026-12-02T09:09:47.924Z" },
+    { url = "https://files.pythonhosted.org/packages/8f/06/18fa4ef18e56e030ffa55b688f4a446cbf7f7f75ccc24b0c0e79396ef721/pkpdutils_core-0.8.0-cp313-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:5e86d85d6d2bcef613037e0ee2f10c1a31183e5c135d3ef0c6df66446eed7a4e", size = 741105, upload-time = "2026-12-02T09:09:49.456Z" },
+    { url = "https://files.pythonhosted.org/packages/9e/55/ab00a76a64c7b066bb8dd44ede9a72c7080e2f7e6339580dff7a080c843c/pkpdutils_core-0.8.0-cp313-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:d9c46cefe827e8517d7094eef274dc2b711862e734da4b2defce2ebc5a4cc4d6", size = 714908, upload-time = "2026-12-02T09:09:50.621Z" },
+    { url = "https://files.pythonhosted.org/packages/2b/3a/04ea89ffb2e8f618aaa94176e9274c2ee54b60059388abcbcf155a7e2af3/pkpdutils_core-0.8.0-cp313-abi3-win_amd64.whl", hash = "sha256:e374157d19cfc54c8947cf005e58ffdafbaf94f0eb41265360318e31b6d41fb8", size = 546060, upload-time = "2026-12-02T09:09:52.189Z" },
 ]
 
 [[package]]
