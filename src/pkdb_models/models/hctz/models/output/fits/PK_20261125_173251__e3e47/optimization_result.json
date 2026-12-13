@@ -1686,7 +1686,8 @@
     "initial_time_step": 0.0,
     "data_at_change": "before",
     "objective": "least_squares",
-    "count_weighting": "smallest"
+    "count_weighting": "smallest",
+    "error_model": null
   },
   "provenance": {
     "created": "2026-11-25T16:32:58+00:00",
@@ -2017,7 +2018,9 @@
       "FLUID__k_na": 0.0006580323306923969,
       "FLUID__k_cl": 0.0037656104801225615
     },
-    "sources": null
+    "sources": null,
+    "draw_seed": null
   },
-  "optimizer_of": "engine"
+  "optimizer_of": "engine",
+  "error_groups": []
 }
