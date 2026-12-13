@@ -7,14 +7,14 @@
       "PD_20261125_184142__0bd7f"
     ],
     "versions": {
-      "sbmlsim": "0.66.0",
-      "sbmlutils": "0.19.1",
-      "sbmlsim-core": "0.64.0",
-      "pkpdsim": "0.58.0"
+      "sbmlsim": "0.77.0",
+      "sbmlutils": "0.23.0",
+      "sbmlsim-core": "0.87.0",
+      "pkpdsim": "0.66.0"
     },
     "commit": "b5b423281d768f1c93cc0c3afd1429307144cd35",
     "dirty": null,
-    "date": "2026-12-02T19:43:20+01:00",
+    "date": "2026-12-13T12:44:09+01:00",
     "lock": null
   },
   "contexts": [
@@ -115,7 +115,7 @@
           "id": "numerical_code_verification",
           "name": "Numerical code verification",
           "status": "assessed",
-          "statement": "sbmlsim simulates with its engine sbmlsim-core, which passes 1754 of the 1789 timecourse cases of the SBML Test Suite (the others have a fast reaction, which it does not simulate), and runs the PEtab test suite; the agreement of the simulations of the model with other simulators is its agreement report of sbmlsim-compare (https://github.com/matthiaskoenig/sbmlsim-compare). Mass balance of 5 cases, largest deviation 2.7e-15 at male IVDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 5.2e-31 at male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 4.9e-15 at male: FLUID__cl: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.",
+          "statement": "sbmlsim simulates with its engine sbmlsim-core, which passes 1754 of the 1789 timecourse cases of the SBML Test Suite (the others have a fast reaction, which it does not simulate), and runs the PEtab test suite; the agreement of the simulations of the model with other simulators is its agreement report of sbmlsim-compare (https://github.com/matthiaskoenig/sbmlsim-compare). Mass balance of 5 cases, largest deviation 3.9e-15 at male SOLDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 5.2e-31 at male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 4.9e-15 at male: FLUID__cl: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.",
           "step": null
         },
         {
@@ -136,7 +136,7 @@
           "id": "use_error",
           "name": "Use error",
           "status": "assessed",
-          "statement": "The variants are valid SBML with consistent units and the 688 decisive predictions are finite: passed. Dose states of the model of 1 case: passed. Plausibility of the values of 495 cases: passed.",
+          "statement": "The variants are valid SBML with consistent units and the 688 decisive predictions are finite: passed. Dose states of the model of 1 case: passed. Plausibility of the values of 499 cases: passed.",
           "step": null
         },
         {
@@ -204,7 +204,7 @@
           "check": "tolerances",
           "factor": "discretization_error",
           "n_points": 688,
-          "max_difference": 0.00029598864195807883,
+          "max_difference": 0.0002959886419816381,
           "at": "Anderson1961.fm_cmax_HCTZiv_2 at 90",
           "acceptance_changed": false,
           "passed": true,
@@ -214,7 +214,7 @@
           "check": "integrator",
           "factor": "numerical_solver_error",
           "n_points": 688,
-          "max_difference": 0.00027534334748997006,
+          "max_difference": 0.00027534334750433043,
           "at": "Anderson1961.fm_cmax_HCTZiv_2 at 90",
           "acceptance_changed": false,
           "passed": true,
@@ -244,8 +244,8 @@
           "check": "mass_balance",
           "factor": "numerical_code_verification",
           "n_points": 5,
-          "max_difference": 2.685421329751117e-15,
-          "at": "male IVDOSE_hctz",
+          "max_difference": 3.9248465588670235e-15,
+          "at": "male SOLDOSE_hctz",
           "acceptance_changed": null,
           "passed": true,
           "problems": []
@@ -254,7 +254,7 @@
           "check": "non_negativity",
           "factor": "numerical_code_verification",
           "n_points": 64,
-          "max_difference": 5.215113369611256e-31,
+          "max_difference": 5.216863659250068e-31,
           "at": "male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz",
           "acceptance_changed": null,
           "passed": true,
@@ -284,7 +284,7 @@
           "check": "superposition",
           "factor": "numerical_code_verification",
           "n_points": 4,
-          "max_difference": 3.193837271068522e-09,
+          "max_difference": 3.1939611501528542e-09,
           "at": "male IVDOSE_hctz two doses: MU__Cti_hctz",
           "acceptance_changed": null,
           "passed": true,
@@ -293,7 +293,7 @@
         {
           "check": "plausibility",
           "factor": "use_error",
-          "n_points": 495,
+          "n_points": 499,
           "max_difference": null,
           "at": "",
           "acceptance_changed": null,
@@ -479,7 +479,7 @@
           "id": "numerical_code_verification",
           "name": "Numerical code verification",
           "status": "assessed",
-          "statement": "sbmlsim simulates with its engine sbmlsim-core, which passes 1754 of the 1789 timecourse cases of the SBML Test Suite (the others have a fast reaction, which it does not simulate), and runs the PEtab test suite; the agreement of the simulations of the model with other simulators is its agreement report of sbmlsim-compare (https://github.com/matthiaskoenig/sbmlsim-compare). Mass balance of 5 cases, largest deviation 2.7e-15 at male IVDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 5.2e-31 at male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 4.9e-15 at male: FLUID__cl: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.",
+          "statement": "sbmlsim simulates with its engine sbmlsim-core, which passes 1754 of the 1789 timecourse cases of the SBML Test Suite (the others have a fast reaction, which it does not simulate), and runs the PEtab test suite; the agreement of the simulations of the model with other simulators is its agreement report of sbmlsim-compare (https://github.com/matthiaskoenig/sbmlsim-compare). Mass balance of 5 cases, largest deviation 3.9e-15 at male SOLDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 5.2e-31 at male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 4.9e-15 at male: FLUID__cl: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.",
           "step": null
         },
         {
@@ -500,7 +500,7 @@
           "id": "use_error",
           "name": "Use error",
           "status": "assessed",
-          "statement": "The variants are valid SBML with consistent units and the 66 decisive predictions are finite: passed. Dose states of the model of 1 case: passed. Plausibility of the values of 495 cases: passed.",
+          "statement": "The variants are valid SBML with consistent units and the 66 decisive predictions are finite: passed. Dose states of the model of 1 case: passed. Plausibility of the values of 499 cases: passed.",
           "step": null
         },
         {
@@ -568,7 +568,7 @@
           "check": "tolerances",
           "factor": "discretization_error",
           "n_points": 66,
-          "max_difference": 1.337557663287921e-05,
+          "max_difference": 1.3375576631657643e-05,
           "at": "Jordo1979.fm_Fig1_12p5_hctz at 1440",
           "acceptance_changed": false,
           "passed": true,
@@ -578,7 +578,7 @@
           "check": "integrator",
           "factor": "numerical_solver_error",
           "n_points": 66,
-          "max_difference": 1.6174969489740063e-05,
+          "max_difference": 1.617496946449363e-05,
           "at": "Jordo1979.fm_Fig1_12p5_hctz at 1440",
           "acceptance_changed": false,
           "passed": true,
@@ -608,8 +608,8 @@
           "check": "mass_balance",
           "factor": "numerical_code_verification",
           "n_points": 5,
-          "max_difference": 2.685421329751117e-15,
-          "at": "male IVDOSE_hctz",
+          "max_difference": 3.9248465588670235e-15,
+          "at": "male SOLDOSE_hctz",
           "acceptance_changed": null,
           "passed": true,
           "problems": []
@@ -618,7 +618,7 @@
           "check": "non_negativity",
           "factor": "numerical_code_verification",
           "n_points": 64,
-          "max_difference": 5.215113369611256e-31,
+          "max_difference": 5.216863659250068e-31,
           "at": "male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz",
           "acceptance_changed": null,
           "passed": true,
@@ -648,7 +648,7 @@
           "check": "superposition",
           "factor": "numerical_code_verification",
           "n_points": 4,
-          "max_difference": 3.193837271068522e-09,
+          "max_difference": 3.1939611501528542e-09,
           "at": "male IVDOSE_hctz two doses: MU__Cti_hctz",
           "acceptance_changed": null,
           "passed": true,
@@ -657,7 +657,7 @@
         {
           "check": "plausibility",
           "factor": "use_error",
-          "n_points": 495,
+          "n_points": 499,
           "max_difference": null,
           "at": "",
           "acceptance_changed": null,
@@ -797,7 +797,7 @@
         },
         {
           "name": "GMFE",
-          "value": 1.456715590400347,
+          "value": 1.4567155904003446,
           "limit": "<= 1.5",
           "met": true
         }
@@ -815,7 +815,7 @@
           "id": "numerical_code_verification",
           "name": "Numerical code verification",
           "status": "assessed",
-          "statement": "sbmlsim simulates with its engine sbmlsim-core, which passes 1754 of the 1789 timecourse cases of the SBML Test Suite (the others have a fast reaction, which it does not simulate), and runs the PEtab test suite; the agreement of the simulations of the model with other simulators is its agreement report of sbmlsim-compare (https://github.com/matthiaskoenig/sbmlsim-compare). Mass balance of 5 cases, largest deviation 2.7e-15 at male IVDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 5.2e-31 at male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 4.9e-15 at male: FLUID__cl: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.",
+          "statement": "sbmlsim simulates with its engine sbmlsim-core, which passes 1754 of the 1789 timecourse cases of the SBML Test Suite (the others have a fast reaction, which it does not simulate), and runs the PEtab test suite; the agreement of the simulations of the model with other simulators is its agreement report of sbmlsim-compare (https://github.com/matthiaskoenig/sbmlsim-compare). Mass balance of 5 cases, largest deviation 3.9e-15 at male SOLDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 5.2e-31 at male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 4.9e-15 at male: FLUID__cl: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.",
           "step": null
         },
         {
@@ -836,7 +836,7 @@
           "id": "use_error",
           "name": "Use error",
           "status": "assessed",
-          "statement": "The variants are valid SBML with consistent units and the 10 decisive predictions are finite: passed. Dose states of the model of 1 case: passed. Plausibility of the values of 495 cases: passed.",
+          "statement": "The variants are valid SBML with consistent units and the 10 decisive predictions are finite: passed. Dose states of the model of 1 case: passed. Plausibility of the values of 499 cases: passed.",
           "step": null
         },
         {
@@ -904,7 +904,7 @@
           "check": "tolerances",
           "factor": "discretization_error",
           "n_points": 10,
-          "max_difference": 4.272031882683896e-06,
+          "max_difference": 4.272031883764123e-06,
           "at": "Niemeyer1983.fm_Fig1_hctz50_S at 30",
           "acceptance_changed": false,
           "passed": true,
@@ -914,7 +914,7 @@
           "check": "integrator",
           "factor": "numerical_solver_error",
           "n_points": 10,
-          "max_difference": 2.265582015903608e-06,
+          "max_difference": 2.2655820381832033e-06,
           "at": "Niemeyer1983.fm_Fig1_hctz50_S at 30",
           "acceptance_changed": false,
           "passed": true,
@@ -944,8 +944,8 @@
           "check": "mass_balance",
           "factor": "numerical_code_verification",
           "n_points": 5,
-          "max_difference": 2.685421329751117e-15,
-          "at": "male IVDOSE_hctz",
+          "max_difference": 3.9248465588670235e-15,
+          "at": "male SOLDOSE_hctz",
           "acceptance_changed": null,
           "passed": true,
           "problems": []
@@ -954,7 +954,7 @@
           "check": "non_negativity",
           "factor": "numerical_code_verification",
           "n_points": 64,
-          "max_difference": 5.215113369611256e-31,
+          "max_difference": 5.216863659250068e-31,
           "at": "male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz",
           "acceptance_changed": null,
           "passed": true,
@@ -984,7 +984,7 @@
           "check": "superposition",
           "factor": "numerical_code_verification",
           "n_points": 4,
-          "max_difference": 3.193837271068522e-09,
+          "max_difference": 3.1939611501528542e-09,
           "at": "male IVDOSE_hctz two doses: MU__Cti_hctz",
           "acceptance_changed": null,
           "passed": true,
@@ -993,7 +993,7 @@
         {
           "check": "plausibility",
           "factor": "use_error",
-          "n_points": 495,
+          "n_points": 499,
           "max_difference": null,
           "at": "",
           "acceptance_changed": null,
@@ -1147,7 +1147,7 @@
         },
         {
           "name": "GMFE",
-          "value": 1.1614987417911486,
+          "value": 1.1614987417911407,
           "limit": "<= 1.5",
           "met": true
         }
@@ -1165,7 +1165,7 @@
           "id": "numerical_code_verification",
           "name": "Numerical code verification",
           "status": "assessed",
-          "statement": "sbmlsim simulates with its engine sbmlsim-core, which passes 1754 of the 1789 timecourse cases of the SBML Test Suite (the others have a fast reaction, which it does not simulate), and runs the PEtab test suite; the agreement of the simulations of the model with other simulators is its agreement report of sbmlsim-compare (https://github.com/matthiaskoenig/sbmlsim-compare). Mass balance of 5 cases, largest deviation 2.7e-15 at male IVDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 5.2e-31 at male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 4.9e-15 at male: FLUID__cl: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.",
+          "statement": "sbmlsim simulates with its engine sbmlsim-core, which passes 1754 of the 1789 timecourse cases of the SBML Test Suite (the others have a fast reaction, which it does not simulate), and runs the PEtab test suite; the agreement of the simulations of the model with other simulators is its agreement report of sbmlsim-compare (https://github.com/matthiaskoenig/sbmlsim-compare). Mass balance of 5 cases, largest deviation 3.9e-15 at male SOLDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 5.2e-31 at male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 4.9e-15 at male: FLUID__cl: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.",
           "step": null
         },
         {
@@ -1186,7 +1186,7 @@
           "id": "use_error",
           "name": "Use error",
           "status": "assessed",
-          "statement": "The variants are valid SBML with consistent units and the 117 decisive predictions are finite: passed. Dose states of the model of 1 case: passed. Plausibility of the values of 495 cases: passed.",
+          "statement": "The variants are valid SBML with consistent units and the 117 decisive predictions are finite: passed. Dose states of the model of 1 case: passed. Plausibility of the values of 499 cases: passed.",
           "step": null
         },
         {
@@ -1254,7 +1254,7 @@
           "check": "tolerances",
           "factor": "discretization_error",
           "n_points": 117,
-          "max_difference": 1.556610238834672e-05,
+          "max_difference": 1.5566102382640905e-05,
           "at": "Koytchev2004.fm_Fig2_test_hydro at 30",
           "acceptance_changed": false,
           "passed": true,
@@ -1264,7 +1264,7 @@
           "check": "integrator",
           "factor": "numerical_solver_error",
           "n_points": 117,
-          "max_difference": 1.4352075502977015e-05,
+          "max_difference": 1.4352067354589895e-05,
           "at": "Vaidyanathan2006.fm_Fig3_hctz_HCTZ25_ALI300HCTZ at 15",
           "acceptance_changed": false,
           "passed": true,
@@ -1294,8 +1294,8 @@
           "check": "mass_balance",
           "factor": "numerical_code_verification",
           "n_points": 5,
-          "max_difference": 2.685421329751117e-15,
-          "at": "male IVDOSE_hctz",
+          "max_difference": 3.9248465588670235e-15,
+          "at": "male SOLDOSE_hctz",
           "acceptance_changed": null,
           "passed": true,
           "problems": []
@@ -1304,7 +1304,7 @@
           "check": "non_negativity",
           "factor": "numerical_code_verification",
           "n_points": 64,
-          "max_difference": 5.215113369611256e-31,
+          "max_difference": 5.216863659250068e-31,
           "at": "male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz",
           "acceptance_changed": null,
           "passed": true,
@@ -1334,7 +1334,7 @@
           "check": "superposition",
           "factor": "numerical_code_verification",
           "n_points": 4,
-          "max_difference": 3.193837271068522e-09,
+          "max_difference": 3.1939611501528542e-09,
           "at": "male IVDOSE_hctz two doses: MU__Cti_hctz",
           "acceptance_changed": null,
           "passed": true,
@@ -1343,7 +1343,7 @@
         {
           "check": "plausibility",
           "factor": "use_error",
-          "n_points": 495,
+          "n_points": 499,
           "max_difference": null,
           "at": "",
           "acceptance_changed": null,
@@ -1482,7 +1482,7 @@
           "id": "numerical_code_verification",
           "name": "Numerical code verification",
           "status": "assessed",
-          "statement": "sbmlsim simulates with its engine sbmlsim-core, which passes 1754 of the 1789 timecourse cases of the SBML Test Suite (the others have a fast reaction, which it does not simulate), and runs the PEtab test suite; the agreement of the simulations of the model with other simulators is its agreement report of sbmlsim-compare (https://github.com/matthiaskoenig/sbmlsim-compare). Mass balance of 5 cases, largest deviation 2.7e-15 at male IVDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 5.2e-31 at male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 4.9e-15 at male: FLUID__cl: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.",
+          "statement": "sbmlsim simulates with its engine sbmlsim-core, which passes 1754 of the 1789 timecourse cases of the SBML Test Suite (the others have a fast reaction, which it does not simulate), and runs the PEtab test suite; the agreement of the simulations of the model with other simulators is its agreement report of sbmlsim-compare (https://github.com/matthiaskoenig/sbmlsim-compare). Mass balance of 5 cases, largest deviation 3.9e-15 at male SOLDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 5.2e-31 at male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 4.9e-15 at male: FLUID__cl: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.",
           "step": null
         },
         {
@@ -1503,7 +1503,7 @@
           "id": "use_error",
           "name": "Use error",
           "status": "assessed",
-          "statement": "The variants are valid SBML with consistent units and the 2 decisive predictions are finite: passed. Dose states of the model of 1 case: passed. Plausibility of the values of 495 cases: passed.",
+          "statement": "The variants are valid SBML with consistent units and the 2 decisive predictions are finite: passed. Dose states of the model of 1 case: passed. Plausibility of the values of 499 cases: passed.",
           "step": null
         },
         {
@@ -1571,7 +1571,7 @@
           "check": "tolerances",
           "factor": "discretization_error",
           "n_points": 2,
-          "max_difference": 2.0237459764113917e-06,
+          "max_difference": 2.0237459961771876e-06,
           "at": "Patel1984.fm_Naurine_50_tab at 720",
           "acceptance_changed": false,
           "passed": true,
@@ -1581,7 +1581,7 @@
           "check": "integrator",
           "factor": "numerical_solver_error",
           "n_points": 2,
-          "max_difference": 1.7231661807706371e-06,
+          "max_difference": 1.7231661210273915e-06,
           "at": "Patel1984.fm_Naurine_50_tab at 720",
           "acceptance_changed": false,
           "passed": true,
@@ -1611,8 +1611,8 @@
           "check": "mass_balance",
           "factor": "numerical_code_verification",
           "n_points": 5,
-          "max_difference": 2.685421329751117e-15,
-          "at": "male IVDOSE_hctz",
+          "max_difference": 3.9248465588670235e-15,
+          "at": "male SOLDOSE_hctz",
           "acceptance_changed": null,
           "passed": true,
           "problems": []
@@ -1621,7 +1621,7 @@
           "check": "non_negativity",
           "factor": "numerical_code_verification",
           "n_points": 64,
-          "max_difference": 5.215113369611256e-31,
+          "max_difference": 5.216863659250068e-31,
           "at": "male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz",
           "acceptance_changed": null,
           "passed": true,
@@ -1651,7 +1651,7 @@
           "check": "superposition",
           "factor": "numerical_code_verification",
           "n_points": 4,
-          "max_difference": 3.193837271068522e-09,
+          "max_difference": 3.1939611501528542e-09,
           "at": "male IVDOSE_hctz two doses: MU__Cti_hctz",
           "acceptance_changed": null,
           "passed": true,
@@ -1660,7 +1660,7 @@
         {
           "check": "plausibility",
           "factor": "use_error",
-          "n_points": 495,
+          "n_points": 499,
           "max_difference": null,
           "at": "",
           "acceptance_changed": null,
@@ -1759,8 +1759,8 @@
       "outliers_dropped": 0,
       "limitation_subtracted": 0,
       "metrics": {
-        "GMFE": 1.297072471149752,
-        "AFE": 0.9817178603218403,
+        "GMFE": 1.297072471149745,
+        "AFE": 0.9817178603218423,
         "within_1.25fold": 62.5242718446602,
         "within_1.5fold": 83.30097087378641,
         "within_2fold": 92.23300970873787,
@@ -1780,8 +1780,8 @@
       "outliers_dropped": 0,
       "limitation_subtracted": 0,
       "metrics": {
-        "GMFE": 1.7451836707058113,
-        "AFE": 0.6788047241559472,
+        "GMFE": 1.7451836707058086,
+        "AFE": 0.6788047241559471,
         "within_1.25fold": 38.50931677018634,
         "within_1.5fold": 63.975155279503106,
         "within_2fold": 88.81987577639751,
@@ -1801,8 +1801,8 @@
       "outliers_dropped": 0,
       "limitation_subtracted": 0,
       "metrics": {
-        "GMFE": 1.2191352124472457,
-        "AFE": 1.1790407660821098,
+        "GMFE": 1.2191352124472452,
+        "AFE": 1.1790407660821085,
         "within_1.25fold": 57.89473684210527,
         "within_1.5fold": 94.73684210526315,
         "within_2fold": 100.0,
@@ -1823,7 +1823,7 @@
       "limitation_subtracted": 0,
       "metrics": {
         "GMFE": 1.4714400265774374,
-        "AFE": 1.0139478933130859,
+        "AFE": 1.0139478933130857,
         "within_1.25fold": 42.857142857142854,
         "within_1.5fold": 71.42857142857143,
         "within_2fold": 85.71428571428571,
@@ -1844,7 +1844,7 @@
       "limitation_subtracted": 0,
       "metrics": {
         "GMFE": 1.2915663447735233,
-        "AFE": 1.014642766754482,
+        "AFE": 1.0146427667544844,
         "within_1.25fold": 63.56382978723404,
         "within_1.5fold": 84.57446808510637,
         "within_2fold": 93.08510638297872,
@@ -1864,8 +1864,8 @@
       "outliers_dropped": 0,
       "limitation_subtracted": 4,
       "metrics": {
-        "GMFE": 1.456715590400347,
-        "AFE": 1.176689073491623,
+        "GMFE": 1.4567155904003446,
+        "AFE": 1.1766890734916202,
         "within_1.25fold": 30.0,
         "within_1.5fold": 70.0,
         "within_2fold": 80.0,
@@ -1885,8 +1885,8 @@
       "outliers_dropped": 0,
       "limitation_subtracted": 0,
       "metrics": {
-        "GMFE": 1.543849019613018,
-        "AFE": 0.6529455810458378,
+        "GMFE": 1.5438490196130221,
+        "AFE": 0.652945581045835,
         "within_1.25fold": 22.22222222222222,
         "within_1.5fold": 55.55555555555556,
         "within_2fold": 77.77777777777779,
@@ -1906,8 +1906,8 @@
       "outliers_dropped": 0,
       "limitation_subtracted": 0,
       "metrics": {
-        "GMFE": 1.3531179026449744,
-        "AFE": 1.057442317807404,
+        "GMFE": 1.353117902644972,
+        "AFE": 1.0574423178074022,
         "within_1.25fold": 50.0,
         "within_1.5fold": 70.83333333333334,
         "within_2fold": 91.66666666666666,
@@ -1927,8 +1927,8 @@
       "outliers_dropped": 0,
       "limitation_subtracted": 0,
       "metrics": {
-        "GMFE": 1.1614987417911486,
-        "AFE": 0.903443401266673,
+        "GMFE": 1.1614987417911407,
+        "AFE": 0.9034434012666795,
         "within_1.25fold": 79.3103448275862,
         "within_1.5fold": 98.27586206896551,
         "within_2fold": 100.0,
@@ -1948,8 +1948,8 @@
       "outliers_dropped": 0,
       "limitation_subtracted": 0,
       "metrics": {
-        "GMFE": 1.1401860051272639,
-        "AFE": 0.9017730516345797,
+        "GMFE": 1.1401860051272679,
+        "AFE": 0.901773051634574,
         "within_1.25fold": 50.0,
         "within_1.5fold": 100.0,
         "within_2fold": 100.0,
@@ -1969,8 +1969,8 @@
       "outliers_dropped": 0,
       "limitation_subtracted": 0,
       "metrics": {
-        "GMFE": 1.5048714197079451,
-        "AFE": 0.7161198637821452,
+        "GMFE": 1.5048714197079427,
+        "AFE": 0.7161198637821466,
         "within_1.25fold": 23.4375,
         "within_1.5fold": 53.125,
         "within_2fold": 85.9375,
@@ -2170,8 +2170,8 @@
       "outliers_dropped": 0,
       "limitation_subtracted": 0,
       "metrics": {
-        "GMFE": 1.9174505436087594,
-        "AFE": 1.3015753505989816,
+        "GMFE": 1.917450543608771,
+        "AFE": 1.3015753505988643,
         "within_1.25fold": 24.0,
         "within_1.5fold": 46.666666666666664,
         "within_2fold": 60.0,
@@ -2233,8 +2233,8 @@
           "factor": "numerical_code_verification",
           "status": "passed",
           "cases": 5,
-          "largest": 2.685421329751117e-15,
-          "at": "male IVDOSE_hctz",
+          "largest": 3.9248465588670235e-15,
+          "at": "male SOLDOSE_hctz",
           "problems": [],
           "statement": "The amounts of the substances, of their sinks and doses change by the infusion and the flows of the reactions which read no dose alone, at most 1e-06 of the largest term."
         },
@@ -2244,7 +2244,7 @@
           "factor": "numerical_code_verification",
           "status": "passed",
           "cases": 64,
-          "largest": 5.215113369611256e-31,
+          "largest": 5.216863659250068e-31,
           "at": "male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz",
           "problems": [],
           "statement": "No species becomes negative beyond 1e-06 of its largest value."
@@ -2277,7 +2277,7 @@
           "factor": "numerical_code_verification",
           "status": "passed",
           "cases": 4,
-          "largest": 3.193837271068522e-09,
+          "largest": 3.1939611501528542e-09,
           "at": "male IVDOSE_hctz two doses: MU__Cti_hctz",
           "problems": [],
           "statement": "Twice a dose of 0.01 mg gives twice the response, and two doses at 0 and 720 min the sum of their responses, within 0.01 of the largest response."
@@ -2287,7 +2287,7 @@
           "label": "plausibility of the values",
           "factor": "use_error",
           "status": "passed",
-          "cases": 495,
+          "cases": 499,
           "largest": null,
           "at": "",
           "problems": [],
@@ -2313,10 +2313,10 @@
             "substance": "hctz",
             "amount": 0.03359086328518643,
             "parts": {
-              "body": 0.0008799598215204365,
-              "urine": 0.032710903463666084
+              "body": 0.0008799598215207265,
+              "urine": 0.03271090346366582
             },
-            "imbalance": 2.685421329751117e-15
+            "imbalance": 3.511704815828388e-15
           },
           {
             "build": "male",
@@ -2324,10 +2324,10 @@
             "substance": "hctz",
             "amount": 0.03359086328518643,
             "parts": {
-              "body": 0.0008941367354592561,
-              "urine": 0.03269672654972716
+              "body": 0.0008941367354592467,
+              "urine": 0.03269672654972714
             },
-            "imbalance": 4.1314174303863637e-16
+            "imbalance": 1.2394252291159092e-15
           },
           {
             "build": "male",
@@ -2335,11 +2335,11 @@
             "substance": "hctz",
             "amount": 0.03359086328518643,
             "parts": {
-              "body": 0.002987410547443555,
-              "urine": 0.021580034191686522,
-              "feces": 0.009023418546056362
+              "body": 0.0029874105474435365,
+              "urine": 0.02158003419168657,
+              "feces": 0.00902341854605638
             },
-            "imbalance": 4.131417430386362e-16
+            "imbalance": 1.85913784367386e-15
           },
           {
             "build": "male",
@@ -2347,11 +2347,11 @@
             "substance": "hctz",
             "amount": 0.03359086328518643,
             "parts": {
-              "body": 0.0027289043054063663,
-              "urine": 0.022984411232776635,
-              "feces": 0.007877547747003355
+              "body": 0.002728904305406405,
+              "urine": 0.0229844112327766,
+              "feces": 0.007877547747003293
             },
-            "imbalance": 2.065708715193167e-15
+            "imbalance": 3.9248465588670235e-15
           }
         ]
       },

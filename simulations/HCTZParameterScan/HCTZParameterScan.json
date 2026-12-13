@@ -1,13 +1,13 @@
 {
   "experiment_id": "HCTZParameterScan",
   "engine": "core",
-  "base_path": "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz",
+  "base_path": "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz",
   "data_path": [
-    "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/data/hydrochlorothiazide",
-    "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/data/lisinopril",
-    "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/data/enalapril",
-    "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/data/aliskiren",
-    "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/data/canagliflozin"
+    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/hydrochlorothiazide",
+    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/lisinopril",
+    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/enalapril",
+    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/aliskiren",
+    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/canagliflozin"
   ],
   "models": {
     "model": {
@@ -16,8 +16,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
-        "path": "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
+        "source": "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
+        "path": "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
         "content": null
       },
       "base_path": null,

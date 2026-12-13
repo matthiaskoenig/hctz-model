@@ -605,7 +605,7 @@ model *hctz_body()
   fage_HCT has dimensionless;
   HCT_ref = 0.43 dimensionless*fage_HCT;
   HCT_ref has dimensionless;
-  fimp_HCT = fcp_hematocrit*fckd_hematocrit;
+  fimp_HCT = fcp_hematocrit*fckd_hematocrit*fca_hematocrit;
   fimp_HCT has dimensionless;
   Mlu_ref = 0.5;
   Mlu_ref has kg;
@@ -841,6 +841,8 @@ model *hctz_body()
   CP_severity has dimensionless;
   HF_severity = 0;
   HF_severity has dimensionless;
+  CA_severity = 0;
+  CA_severity has dimensionless;
   CKD_hepatic = 0;
   CKD_hepatic has dimensionless;
   fcp_hepatic_artery_flow = piecewise(1 dimensionless, CP_severity <= 0 dimensionless, 1 dimensionless + 0.3 dimensionless*(CP_severity - 0 dimensionless), CP_severity < 1 dimensionless, 1.3 dimensionless + 1 dimensionless*(CP_severity - 1 dimensionless), CP_severity < 2 dimensionless, 2.3 dimensionless + 1.1 dimensionless*(CP_severity - 2 dimensionless), CP_severity < 3 dimensionless, 3.4 dimensionless);
@@ -879,9 +881,15 @@ model *hctz_body()
   fhf_kidney_flow has dimensionless;
   fhf_peripheral_flow = piecewise(1 dimensionless, HF_severity <= 0 dimensionless, 1 dimensionless + -0.1756 dimensionless*(HF_severity - 0 dimensionless), HF_severity < 1 dimensionless, 0.8244 dimensionless + -0.1756 dimensionless*(HF_severity - 1 dimensionless), HF_severity < 2 dimensionless, 0.6488 dimensionless + -0.0779000000000001 dimensionless*(HF_severity - 2 dimensionless), HF_severity < 3 dimensionless, 0.5709 dimensionless + -0.1055 dimensionless*(HF_severity - 3 dimensionless), HF_severity < 4 dimensionless, 0.4654 dimensionless);
   fhf_peripheral_flow has dimensionless;
-  fimp_albumin = fcp_albumin;
+  fca_albumin = piecewise(1 dimensionless, CA_severity <= 0 dimensionless, 1 dimensionless + -0.2 dimensionless*(CA_severity - 0 dimensionless), CA_severity < 1 dimensionless, 0.8 dimensionless);
+  fca_albumin has dimensionless;
+  fca_agp = piecewise(1 dimensionless, CA_severity <= 0 dimensionless, 1 dimensionless + 0.77 dimensionless*(CA_severity - 0 dimensionless), CA_severity < 1 dimensionless, 1.77 dimensionless);
+  fca_agp has dimensionless;
+  fca_hematocrit = piecewise(1 dimensionless, CA_severity <= 0 dimensionless, 1 dimensionless + -0.1 dimensionless*(CA_severity - 0 dimensionless), CA_severity < 1 dimensionless, 0.9 dimensionless);
+  fca_hematocrit has dimensionless;
+  fimp_albumin = fcp_albumin*fca_albumin;
   fimp_albumin has dimensionless;
-  fimp_agp = fcp_agp;
+  fimp_agp = fcp_agp*fca_agp;
   fimp_agp has dimensionless;
   fimp_plasma_protein = fckd_plasma_protein;
   fimp_plasma_protein has dimensionless;
@@ -1170,29 +1178,29 @@ model *hctz_body()
   const Qbr, fimp_Qbr, Qli, fimp_Qli, Qki, fimp_Qki, Qst, fimp_Qst, Qsi, fimp_Qsi;
   const Qla, fimp_Qla, Qsp, fimp_Qsp, Qpa, fimp_Qpa, Qmu, fimp_Qmu, Qsk, fimp_Qsk;
   const Qad, fimp_Qad, Qbo, fimp_Qbo, Qgo, fimp_Qgo, Qha, Qpo, Qh, fage_GFR;
-  const GFR_base, fimp_GFR, GFR, CP_severity, HF_severity, CKD_hepatic, fcp_hepatic_artery_flow;
-  const fcp_kidney_flow, fcp_cardiac_index, fcp_gfr, fcp_albumin, fcp_agp;
-  const fcp_hematocrit, fcp_rest_flow, eGFR, fckd_plasma_protein, fckd_hematocrit;
-  const fckd_kidney_volume, fckd_kidney_flow, fckd_gastric_emptying_time;
+  const GFR_base, fimp_GFR, GFR, CP_severity, HF_severity, CA_severity, CKD_hepatic;
+  const fcp_hepatic_artery_flow, fcp_kidney_flow, fcp_cardiac_index, fcp_gfr;
+  const fcp_albumin, fcp_agp, fcp_hematocrit, fcp_rest_flow, eGFR, fckd_plasma_protein;
+  const fckd_hematocrit, fckd_kidney_volume, fckd_kidney_flow, fckd_gastric_emptying_time;
   const fckd_si_transit_time, fhf_liver_flow, fhf_kidney_flow, fhf_peripheral_flow;
-  const fimp_albumin, fimp_agp, fimp_plasma_protein, fimp_t_stomach, fimp_t_si;
-  const fimp_ki_slc22a6, Mr_ren, Mr_hctz, fu_ref_hctz, fu_hctz, f_reabsorbed_hctz;
-  const Kp_hctz, ftissue_hctz, Vti_total_ref_hctz, k_bile, ka_hctz, FED, Ri_hctz;
-  const ti_hctz, Ka_dis_hctz, Ka_sol_hctz, w_arm_sk, w_arm_mu, LU__PS_hctz;
-  const HE__PS_hctz, BR__PS_hctz, LI__PS_hctz, KI__f_water_int, KI__f_water_pls;
-  const KI__r_protein_int_pls, KI__K_int_pls_hctz, KI__K_cell_pls_hctz, KI__k_vas;
-  const KI__PS_vas, KI__PS_hctz, KI__f_slc22a6, KI__f_abcc4, KI__f_tubular;
-  const KI__HCTZUP_k, KI__HCTZSEC_k, ST__PS_hctz, GU__T_st, GU__T_du, GU__f_area_du;
-  const GU__T_jej1, GU__f_area_jej1, GU__T_jej2, GU__f_area_jej2, GU__T_ile1;
-  const GU__f_area_ile1, GU__T_ile2, GU__f_area_ile2, GU__T_cae, GU__f_area_cae;
-  const GU__T_asc, GU__f_area_asc, GU__T_tra, GU__f_area_tra, GU__T_des, GU__f_area_des;
-  const GU__T_sig, GU__f_area_sig, GU__T_rec, GU__f_area_rec, GU__T_st_fed;
-  const GU__Qgu, GU__PS_hctz, T_st_eff, SP__PS_hctz, PA__PS_hctz, MU__kps_hctz;
-  const MU__PS_hctz, SK__PS_hctz, AD__PS_hctz, BO__PS_hctz, GO__PS_hctz, FLUID__f_TBW;
-  const FLUID__f_ECF, FLUID__Psys_ref, FLUID__Pdia_ref, FLUID__Mr_nacl, FLUID__Mr_na;
-  const FLUID__Mr_cl, FLUID__k_na, FLUID__na_ref, FLUID__k_cl, FLUID__cl_ref;
-  const FLUID__vin_h2o, FLUID__k_h2o, FLUID__counter_gamma, FLUID__f_h2o_max;
-  const FLUID__E50_hctz_nacl, FLUID__Emax_hctz_na, FLUID__Emax_hctz_cl;
+  const fca_albumin, fca_agp, fca_hematocrit, fimp_albumin, fimp_agp, fimp_plasma_protein;
+  const fimp_t_stomach, fimp_t_si, fimp_ki_slc22a6, Mr_ren, Mr_hctz, fu_ref_hctz;
+  const fu_hctz, f_reabsorbed_hctz, Kp_hctz, ftissue_hctz, Vti_total_ref_hctz;
+  const k_bile, ka_hctz, FED, Ri_hctz, ti_hctz, Ka_dis_hctz, Ka_sol_hctz;
+  const w_arm_sk, w_arm_mu, LU__PS_hctz, HE__PS_hctz, BR__PS_hctz, LI__PS_hctz;
+  const KI__f_water_int, KI__f_water_pls, KI__r_protein_int_pls, KI__K_int_pls_hctz;
+  const KI__K_cell_pls_hctz, KI__k_vas, KI__PS_vas, KI__PS_hctz, KI__f_slc22a6;
+  const KI__f_abcc4, KI__f_tubular, KI__HCTZUP_k, KI__HCTZSEC_k, ST__PS_hctz;
+  const GU__T_st, GU__T_du, GU__f_area_du, GU__T_jej1, GU__f_area_jej1, GU__T_jej2;
+  const GU__f_area_jej2, GU__T_ile1, GU__f_area_ile1, GU__T_ile2, GU__f_area_ile2;
+  const GU__T_cae, GU__f_area_cae, GU__T_asc, GU__f_area_asc, GU__T_tra, GU__f_area_tra;
+  const GU__T_des, GU__f_area_des, GU__T_sig, GU__f_area_sig, GU__T_rec, GU__f_area_rec;
+  const GU__T_st_fed, GU__Qgu, GU__PS_hctz, T_st_eff, SP__PS_hctz, PA__PS_hctz;
+  const MU__kps_hctz, MU__PS_hctz, SK__PS_hctz, AD__PS_hctz, BO__PS_hctz;
+  const GO__PS_hctz, FLUID__f_TBW, FLUID__f_ECF, FLUID__Psys_ref, FLUID__Pdia_ref;
+  const FLUID__Mr_nacl, FLUID__Mr_na, FLUID__Mr_cl, FLUID__k_na, FLUID__na_ref;
+  const FLUID__k_cl, FLUID__cl_ref, FLUID__vin_h2o, FLUID__k_h2o, FLUID__counter_gamma;
+  const FLUID__f_h2o_max, FLUID__E50_hctz_nacl, FLUID__Emax_hctz_na, FLUID__Emax_hctz_cl;
 
   // Unit definitions:
   unit cm = 0.01 metre;
@@ -1572,6 +1580,7 @@ model *hctz_body()
   GFR is "glomerular filtration rate [l/min]";
   CP_severity is "severity of liver cirrhosis";
   HF_severity is "severity of heart failure";
+  CA_severity is "severity of cancer";
   CKD_hepatic is "hepatic changes of chronic kidney disease";
   fcp_hepatic_artery_flow is "cirrhosis factor hepatic_artery_flow";
   fcp_kidney_flow is "cirrhosis factor kidney_flow";
@@ -1591,6 +1600,9 @@ model *hctz_body()
   fhf_liver_flow is "heart failure factor liver flow";
   fhf_kidney_flow is "heart failure factor kidney flow";
   fhf_peripheral_flow is "heart failure factor peripheral flow";
+  fca_albumin is "cancer factor albumin";
+  fca_agp is "cancer factor agp";
+  fca_hematocrit is "cancer factor hematocrit";
   fimp_albumin is "impairment factor albumin";
   fimp_agp is "impairment factor agp";
   fimp_plasma_protein is "impairment factor plasma_protein";
@@ -2161,6 +2173,7 @@ model *hctz_body()
   GFR.sboTerm = 2
   CP_severity.sboTerm = 2
   HF_severity.sboTerm = 2
+  CA_severity.sboTerm = 2
   CKD_hepatic.sboTerm = 2
   fcp_hepatic_artery_flow.sboTerm = 2
   fcp_kidney_flow.sboTerm = 2
@@ -2180,6 +2193,9 @@ model *hctz_body()
   fhf_liver_flow.sboTerm = 2
   fhf_kidney_flow.sboTerm = 2
   fhf_peripheral_flow.sboTerm = 2
+  fca_albumin.sboTerm = 2
+  fca_agp.sboTerm = 2
+  fca_hematocrit.sboTerm = 2
   fimp_albumin.sboTerm = 2
   fimp_agp.sboTerm = 2
   fimp_plasma_protein.sboTerm = 2
@@ -3932,6 +3948,8 @@ model *hctz_body()
                        "https://identifiers.org/ncit:C121007"
   HF_severity identity "https://bioregistry.io/PBPKO:00006"
   HF_severity isPropertyOf "https://identifiers.org/ncit:C50577"
+  CA_severity identity "https://bioregistry.io/PBPKO:00006"
+  CA_severity isPropertyOf "https://identifiers.org/ncit:C9305"
   CKD_hepatic identity "https://bioregistry.io/PBPKO:00006"
   CKD_hepatic isPropertyOf "https://identifiers.org/ncit:C80078"
   fcp_hepatic_artery_flow identity "https://bioregistry.io/PBPKO:00006"
@@ -3974,6 +3992,12 @@ model *hctz_body()
   fhf_kidney_flow isPropertyOf "https://identifiers.org/ncit:C50577"
   fhf_peripheral_flow identity "https://bioregistry.io/PBPKO:00006"
   fhf_peripheral_flow isPropertyOf "https://identifiers.org/ncit:C50577"
+  fca_albumin identity "https://bioregistry.io/PBPKO:00006"
+  fca_albumin isPropertyOf "https://identifiers.org/ncit:C9305"
+  fca_agp identity "https://bioregistry.io/PBPKO:00006"
+  fca_agp isPropertyOf "https://identifiers.org/ncit:C9305"
+  fca_hematocrit identity "https://bioregistry.io/PBPKO:00006"
+  fca_hematocrit isPropertyOf "https://identifiers.org/ncit:C9305"
   fimp_albumin identity "https://bioregistry.io/PBPKO:00006"
   fimp_agp identity "https://bioregistry.io/PBPKO:00006"
   fimp_plasma_protein identity "https://bioregistry.io/PBPKO:00006"
@@ -5016,8 +5040,8 @@ model *hctz_body()
   model hasTaxon "https://identifiers.org/taxonomy:9606"
   model hasProperty "https://identifiers.org/mamo:MAMO_0000046",
                     "https://identifiers.org/ncit:C15299"
-  model created "2026-12-02T15:48:53Z"
-  model modified "2026-12-02T15:48:53Z"
+  model created "2026-12-13T12:41:26Z"
+  model modified "2026-12-13T12:41:26Z"
   model creator1.givenName "Amanda"
   model creator1.familyName "Schwaiger"
   model creator1.organization "Charité - Universitätsmedizin Berlin, Charitéplatz 1, 10117 Berlin, Germany"
@@ -6045,11 +6069,11 @@ Sources:
 - Valentin J (ed). Basic anatomical and physiological data for use in radiological protection: reference values. ICRP Publication 89. Ann ICRP 32(3-4), 2002. doi:10.1016/S0146-6453(03)00002-2
 ```
   fimp_HCT notes ```
-The factor of all impairments (cirrhosis, CKD, heart failure) on the hematocrit of
-the sex of the build; the anaemia of cirrhosis and of chronic kidney disease combine
-multiplicatively.
+The factor of all impairments (cirrhosis, CKD, heart failure, cancer) on the hematocrit
+of the sex of the build; the anaemia of cirrhosis, of chronic kidney disease and
+of cancer combine multiplicatively.
 
-`fimp_HCT = fcp_hematocrit * fckd_hematocrit`
+`fimp_HCT = fcp_hematocrit * fckd_hematocrit * fca_hematocrit`
 ```
   Mlu_ref notes ```
 Mass of the organ tissue without its blood of the reference individual of the age.
@@ -6688,8 +6712,8 @@ Sources:
 - Huisinga W, Solms A, Fronton L, Pilari S. Modeling interindividual variability in physiologically based pharmacokinetics and its link to mechanistic covariate modeling. CPT Pharmacometrics Syst Pharmacol 1(9):e4, 2012. doi:10.1038/psp.2012.3
 ```
   fimp_Mki notes ```
-The factor of all impairments (cirrhosis, CKD, heart failure) on the kidney mass
-(adipose, the remainder, takes the difference).
+The factor of all impairments (cirrhosis, CKD, heart failure, cancer) on the kidney
+mass (adipose, the remainder, takes the difference).
 
 `fimp_Mki = fckd_kidney_volume`
 ```
@@ -7069,10 +7093,10 @@ Sources:
 - Huisinga W, Solms A, Fronton L, Pilari S. Modeling interindividual variability in physiologically based pharmacokinetics and its link to mechanistic covariate modeling. CPT Pharmacometrics Syst Pharmacol 1(9):e4, 2012. doi:10.1038/psp.2012.3
 ```
   fimp_CO notes ```
-The factor of all impairments (cirrhosis, CKD, heart failure) on the cardiac output:
-the sum of the blood flows of the organs with their factors as fractions of the healthy
-cardiac output (cirrhosis: the cardiac index; heart failure: the sum of the reduced
-flows, Gu 2025).
+The factor of all impairments (cirrhosis, CKD, heart failure, cancer) on the cardiac
+output: the sum of the blood flows of the organs with their factors as fractions
+of the healthy cardiac output (cirrhosis: the cardiac index; heart failure: the sum
+of the reduced flows, Gu 2025).
 
 `fimp_CO = 1 dimensionless + fQbr * (fimp_Qbr - 1 dimensionless) + fQli * (fimp_Qli - 1 dimensionless) + fQki * (fimp_Qki - 1 dimensionless) + fQst * (fimp_Qst - 1 dimensionless) + fQsi * (fimp_Qsi - 1 dimensionless) + fQla * (fimp_Qla - 1 dimensionless) + fQsp * (fimp_Qsp - 1 dimensionless) + fQpa * (fimp_Qpa - 1 dimensionless) + (fQhe + fQbo + fQgo) * (fcp_rest_flow - 1 dimensionless) + (fQmu + fQsk + fQad) * (fcp_rest_flow * fhf_peripheral_flow - 1 dimensionless)` 
 
@@ -7100,8 +7124,8 @@ Sources:
 - Valentin J (ed). Basic anatomical and physiological data for use in radiological protection: reference values. ICRP Publication 89. Ann ICRP 32(3-4), 2002. doi:10.1016/S0146-6453(03)00002-2
 ```
   fimp_Qhe notes ```
-The factor of all impairments (cirrhosis, CKD, heart failure) on the blood flow `Qhe`;
-the cardiac output is the sum of the flows (`fimp_CO`).
+The factor of all impairments (cirrhosis, CKD, heart failure, cancer) on the blood
+flow `Qhe`; the cardiac output is the sum of the flows (`fimp_CO`).
 
 `fimp_Qhe = fcp_rest_flow`
 ```
@@ -7116,8 +7140,8 @@ Sources:
 - Valentin J (ed). Basic anatomical and physiological data for use in radiological protection: reference values. ICRP Publication 89. Ann ICRP 32(3-4), 2002. doi:10.1016/S0146-6453(03)00002-2
 ```
   fimp_Qbr notes ```
-The factor of all impairments (cirrhosis, CKD, heart failure) on the blood flow `Qbr`;
-the cardiac output is the sum of the flows (`fimp_CO`).
+The factor of all impairments (cirrhosis, CKD, heart failure, cancer) on the blood
+flow `Qbr`; the cardiac output is the sum of the flows (`fimp_CO`).
 
 `fimp_Qbr = 1 dimensionless`
 ```
@@ -7132,8 +7156,8 @@ Sources:
 - Valentin J (ed). Basic anatomical and physiological data for use in radiological protection: reference values. ICRP Publication 89. Ann ICRP 32(3-4), 2002. doi:10.1016/S0146-6453(03)00002-2
 ```
   fimp_Qli notes ```
-The factor of all impairments (cirrhosis, CKD, heart failure) on the blood flow `Qli`;
-the cardiac output is the sum of the flows (`fimp_CO`).
+The factor of all impairments (cirrhosis, CKD, heart failure, cancer) on the blood
+flow `Qli`; the cardiac output is the sum of the flows (`fimp_CO`).
 
 `fimp_Qli = fcp_hepatic_artery_flow * fhf_liver_flow`
 ```
@@ -7148,8 +7172,8 @@ Sources:
 - Valentin J (ed). Basic anatomical and physiological data for use in radiological protection: reference values. ICRP Publication 89. Ann ICRP 32(3-4), 2002. doi:10.1016/S0146-6453(03)00002-2
 ```
   fimp_Qki notes ```
-The factor of all impairments (cirrhosis, CKD, heart failure) on the blood flow `Qki`;
-the cardiac output is the sum of the flows (`fimp_CO`).
+The factor of all impairments (cirrhosis, CKD, heart failure, cancer) on the blood
+flow `Qki`; the cardiac output is the sum of the flows (`fimp_CO`).
 
 `fimp_Qki = fcp_kidney_flow * fckd_kidney_flow * fhf_kidney_flow`
 ```
@@ -7164,8 +7188,8 @@ Sources:
 - Valentin J (ed). Basic anatomical and physiological data for use in radiological protection: reference values. ICRP Publication 89. Ann ICRP 32(3-4), 2002. doi:10.1016/S0146-6453(03)00002-2
 ```
   fimp_Qst notes ```
-The factor of all impairments (cirrhosis, CKD, heart failure) on the blood flow `Qst`;
-the cardiac output is the sum of the flows (`fimp_CO`).
+The factor of all impairments (cirrhosis, CKD, heart failure, cancer) on the blood
+flow `Qst`; the cardiac output is the sum of the flows (`fimp_CO`).
 
 `fimp_Qst = fhf_liver_flow`
 ```
@@ -7180,8 +7204,8 @@ Sources:
 - Valentin J (ed). Basic anatomical and physiological data for use in radiological protection: reference values. ICRP Publication 89. Ann ICRP 32(3-4), 2002. doi:10.1016/S0146-6453(03)00002-2
 ```
   fimp_Qsi notes ```
-The factor of all impairments (cirrhosis, CKD, heart failure) on the blood flow `Qsi`;
-the cardiac output is the sum of the flows (`fimp_CO`).
+The factor of all impairments (cirrhosis, CKD, heart failure, cancer) on the blood
+flow `Qsi`; the cardiac output is the sum of the flows (`fimp_CO`).
 
 `fimp_Qsi = fhf_liver_flow`
 ```
@@ -7196,8 +7220,8 @@ Sources:
 - Valentin J (ed). Basic anatomical and physiological data for use in radiological protection: reference values. ICRP Publication 89. Ann ICRP 32(3-4), 2002. doi:10.1016/S0146-6453(03)00002-2
 ```
   fimp_Qla notes ```
-The factor of all impairments (cirrhosis, CKD, heart failure) on the blood flow `Qla`;
-the cardiac output is the sum of the flows (`fimp_CO`).
+The factor of all impairments (cirrhosis, CKD, heart failure, cancer) on the blood
+flow `Qla`; the cardiac output is the sum of the flows (`fimp_CO`).
 
 `fimp_Qla = fhf_liver_flow`
 ```
@@ -7212,8 +7236,8 @@ Sources:
 - Valentin J (ed). Basic anatomical and physiological data for use in radiological protection: reference values. ICRP Publication 89. Ann ICRP 32(3-4), 2002. doi:10.1016/S0146-6453(03)00002-2
 ```
   fimp_Qsp notes ```
-The factor of all impairments (cirrhosis, CKD, heart failure) on the blood flow `Qsp`;
-the cardiac output is the sum of the flows (`fimp_CO`).
+The factor of all impairments (cirrhosis, CKD, heart failure, cancer) on the blood
+flow `Qsp`; the cardiac output is the sum of the flows (`fimp_CO`).
 
 `fimp_Qsp = fhf_liver_flow`
 ```
@@ -7228,8 +7252,8 @@ Sources:
 - Valentin J (ed). Basic anatomical and physiological data for use in radiological protection: reference values. ICRP Publication 89. Ann ICRP 32(3-4), 2002. doi:10.1016/S0146-6453(03)00002-2
 ```
   fimp_Qpa notes ```
-The factor of all impairments (cirrhosis, CKD, heart failure) on the blood flow `Qpa`;
-the cardiac output is the sum of the flows (`fimp_CO`).
+The factor of all impairments (cirrhosis, CKD, heart failure, cancer) on the blood
+flow `Qpa`; the cardiac output is the sum of the flows (`fimp_CO`).
 
 `fimp_Qpa = fhf_liver_flow`
 ```
@@ -7244,8 +7268,8 @@ Sources:
 - Valentin J (ed). Basic anatomical and physiological data for use in radiological protection: reference values. ICRP Publication 89. Ann ICRP 32(3-4), 2002. doi:10.1016/S0146-6453(03)00002-2
 ```
   fimp_Qmu notes ```
-The factor of all impairments (cirrhosis, CKD, heart failure) on the blood flow `Qmu`;
-the cardiac output is the sum of the flows (`fimp_CO`).
+The factor of all impairments (cirrhosis, CKD, heart failure, cancer) on the blood
+flow `Qmu`; the cardiac output is the sum of the flows (`fimp_CO`).
 
 `fimp_Qmu = fcp_rest_flow * fhf_peripheral_flow`
 ```
@@ -7260,8 +7284,8 @@ Sources:
 - Valentin J (ed). Basic anatomical and physiological data for use in radiological protection: reference values. ICRP Publication 89. Ann ICRP 32(3-4), 2002. doi:10.1016/S0146-6453(03)00002-2
 ```
   fimp_Qsk notes ```
-The factor of all impairments (cirrhosis, CKD, heart failure) on the blood flow `Qsk`;
-the cardiac output is the sum of the flows (`fimp_CO`).
+The factor of all impairments (cirrhosis, CKD, heart failure, cancer) on the blood
+flow `Qsk`; the cardiac output is the sum of the flows (`fimp_CO`).
 
 `fimp_Qsk = fcp_rest_flow * fhf_peripheral_flow`
 ```
@@ -7276,8 +7300,8 @@ Sources:
 - Valentin J (ed). Basic anatomical and physiological data for use in radiological protection: reference values. ICRP Publication 89. Ann ICRP 32(3-4), 2002. doi:10.1016/S0146-6453(03)00002-2
 ```
   fimp_Qad notes ```
-The factor of all impairments (cirrhosis, CKD, heart failure) on the blood flow `Qad`;
-the cardiac output is the sum of the flows (`fimp_CO`).
+The factor of all impairments (cirrhosis, CKD, heart failure, cancer) on the blood
+flow `Qad`; the cardiac output is the sum of the flows (`fimp_CO`).
 
 `fimp_Qad = fcp_rest_flow * fhf_peripheral_flow`
 ```
@@ -7292,8 +7316,8 @@ Sources:
 - Valentin J (ed). Basic anatomical and physiological data for use in radiological protection: reference values. ICRP Publication 89. Ann ICRP 32(3-4), 2002. doi:10.1016/S0146-6453(03)00002-2
 ```
   fimp_Qbo notes ```
-The factor of all impairments (cirrhosis, CKD, heart failure) on the blood flow `Qbo`;
-the cardiac output is the sum of the flows (`fimp_CO`).
+The factor of all impairments (cirrhosis, CKD, heart failure, cancer) on the blood
+flow `Qbo`; the cardiac output is the sum of the flows (`fimp_CO`).
 
 `fimp_Qbo = fcp_rest_flow`
 ```
@@ -7308,8 +7332,8 @@ Sources:
 - Valentin J (ed). Basic anatomical and physiological data for use in radiological protection: reference values. ICRP Publication 89. Ann ICRP 32(3-4), 2002. doi:10.1016/S0146-6453(03)00002-2
 ```
   fimp_Qgo notes ```
-The factor of all impairments (cirrhosis, CKD, heart failure) on the blood flow `Qgo`;
-the cardiac output is the sum of the flows (`fimp_CO`).
+The factor of all impairments (cirrhosis, CKD, heart failure, cancer) on the blood
+flow `Qgo`; the cardiac output is the sum of the flows (`fimp_CO`).
 
 `fimp_Qgo = fcp_rest_flow`
 ```
@@ -7387,8 +7411,8 @@ Sources:
 - Valentin J (ed). Basic anatomical and physiological data for use in radiological protection: reference values. ICRP Publication 89. Ann ICRP 32(3-4), 2002. doi:10.1016/S0146-6453(03)00002-2
 ```
   fimp_GFR notes ```
-The factor of all impairments (cirrhosis, CKD, heart failure) on the GFR (heart failure:
-the GFR follows the renal blood flow; chronic kidney disease is `f_renal_function`).
+The factor of all impairments (cirrhosis, CKD, heart failure, cancer) on the GFR
+(heart failure: the GFR follows the renal blood flow; chronic kidney disease is `f_renal_function`).
 
 `fimp_GFR = fcp_gfr * fhf_kidney_flow`
 ```
@@ -7408,6 +7432,11 @@ interpolates linearly. An initial value, as the covariates.
   HF_severity notes ```
 0 healthy, 1 to 4 the NYHA classes I to IV; between the classes every factor interpolates
 linearly. An initial value, as the covariates.
+```
+  CA_severity notes ```
+0 healthy, 1 the typical patient with advanced solid cancer against healthy volunteers;
+every factor interpolates linearly in between and is constant above 1. An initial
+value, as the covariates.
 ```
   CKD_hepatic notes ```
 Switch (0 off, 1 on) of the reduced activity of the hepatic CYP2D6 and OATP1B of
@@ -7782,40 +7811,86 @@ Sources:
 - Leithe ME, Margorien RD, Hermiller JB, Unverferth DV, Leier CV. Relationship between central hemodynamics and regional blood flow in normal subjects and in patients with congestive heart failure. Circulation 69(1):57-64, 1984. doi:10.1161/01.CIR.69.1.57
 - Choice of a library of pkpdsim (PBPK or machine perfusion), not a value of the literature; the notes of the value give the reasoning.
 ```
-  fimp_albumin notes ```
-The factor of all impairments (cirrhosis, CKD, heart failure) on the plasma albumin.
+  fca_albumin notes ```
+Factor of cancer on the plasma albumin (CA_severity 1 the typical patient with advanced
+solid cancer, linear from healthy at 0, constant above 1), the values of the classes:
+advanced 0.8; plasma albumin of patients with advanced solid cancer relative to healthy
+volunteers, the binding protein factor of fu: the oncology population of Cheeti 2013
+(not read), human serum albumin 20 % lower in patients with cancer; the cancer population
+of Simcyp V21 (after Cheeti 2013) has 15 % less (Yang 2023, Methods 2.4.1); interval
+0.80 to 0.85
 
-`fimp_albumin = fcp_albumin`
+`fca_albumin = piecewise(1.0 dimensionless, CA_severity <= 0 dimensionless, 1.0 dimensionless + -0.19999999999999996 dimensionless * (CA_severity - 0 dimensionless), CA_severity < 1 dimensionless, 0.8 dimensionless)` 
+
+Sources:
+
+- Pilla Reddy V, Walker M, Sharma P, Ballard P, Vishwanathan K. Development, verification, and prediction of osimertinib drug-drug interactions using PBPK modeling approach to inform drug label. CPT Pharmacometrics Syst Pharmacol 7(5):321-330, 2018. doi:10.1002/psp4.12289
+- Yang X, Grimstein M, Pressly M, Fletcher EP, Shord S, Leong R. Utility of physiologically based pharmacokinetic modeling to investigate the impact of physiological changes of pregnancy and cancer on oncology drug pharmacokinetics. Pharmaceutics 15(12):2727, 2023. doi:10.3390/pharmaceutics15122727
+```
+  fca_agp notes ```
+Factor of cancer on the plasma alpha-1-acid glycoprotein (CA_severity 1 the typical
+patient with advanced solid cancer, linear from healthy at 0, constant above 1),
+the values of the classes: advanced 1.77; plasma alpha-1-acid glycoprotein of patients
+with advanced solid cancer relative to healthy volunteers (acute-phase protein),
+the binding protein factor of fu: the oncology population of Cheeti 2013 (not read),
+77 % higher in patients with cancer; the cancer population of Simcyp V21 (after Cheeti
+2013) has 100 % more (Yang 2023, Methods 2.4.1); interval 1.77 to 2.0
+
+`fca_agp = piecewise(1.0 dimensionless, CA_severity <= 0 dimensionless, 1.0 dimensionless + 0.77 dimensionless * (CA_severity - 0 dimensionless), CA_severity < 1 dimensionless, 1.77 dimensionless)` 
+
+Sources:
+
+- Pilla Reddy V, Walker M, Sharma P, Ballard P, Vishwanathan K. Development, verification, and prediction of osimertinib drug-drug interactions using PBPK modeling approach to inform drug label. CPT Pharmacometrics Syst Pharmacol 7(5):321-330, 2018. doi:10.1002/psp4.12289
+- Yang X, Grimstein M, Pressly M, Fletcher EP, Shord S, Leong R. Utility of physiologically based pharmacokinetic modeling to investigate the impact of physiological changes of pregnancy and cancer on oncology drug pharmacokinetics. Pharmaceutics 15(12):2727, 2023. doi:10.3390/pharmaceutics15122727
+```
+  fca_hematocrit notes ```
+Factor of cancer on the hematocrit (CA_severity 1 the typical patient with advanced
+solid cancer, linear from healthy at 0, constant above 1), the values of the classes:
+advanced 0.9; hematocrit of patients with advanced solid cancer relative to healthy
+volunteers (the anaemia of cancer): the oncology population of Cheeti 2013 (not read),
+10 % lower in patients with cancer; no other publication read gives it
+
+`fca_hematocrit = piecewise(1.0 dimensionless, CA_severity <= 0 dimensionless, 1.0 dimensionless + -0.09999999999999998 dimensionless * (CA_severity - 0 dimensionless), CA_severity < 1 dimensionless, 0.9 dimensionless)` 
+
+Sources:
+
+- Pilla Reddy V, Walker M, Sharma P, Ballard P, Vishwanathan K. Development, verification, and prediction of osimertinib drug-drug interactions using PBPK modeling approach to inform drug label. CPT Pharmacometrics Syst Pharmacol 7(5):321-330, 2018. doi:10.1002/psp4.12289
+```
+  fimp_albumin notes ```
+The factor of all impairments (cirrhosis, CKD, heart failure, cancer) on the plasma
+albumin.
+
+`fimp_albumin = fcp_albumin * fca_albumin`
 ```
   fimp_agp notes ```
-The factor of all impairments (cirrhosis, CKD, heart failure) on the plasma alpha-1-acid
-glycoprotein.
+The factor of all impairments (cirrhosis, CKD, heart failure, cancer) on the plasma
+alpha-1-acid glycoprotein.
 
-`fimp_agp = fcp_agp`
+`fimp_agp = fcp_agp * fca_agp`
 ```
   fimp_plasma_protein notes ```
-The factor of all impairments (cirrhosis, CKD, heart failure) on the binding capacity
-of the plasma proteins: it divides the binding factor of fu, so fu of a strongly
-bound drug rises by it.
+The factor of all impairments (cirrhosis, CKD, heart failure, cancer) on the binding
+capacity of the plasma proteins: it divides the binding factor of fu, so fu of a
+strongly bound drug rises by it.
 
 `fimp_plasma_protein = fckd_plasma_protein`
 ```
   fimp_t_stomach notes ```
-The factor of all impairments (cirrhosis, CKD, heart failure) on the gastric emptying
-time.
+The factor of all impairments (cirrhosis, CKD, heart failure, cancer) on the gastric
+emptying time.
 
 `fimp_t_stomach = fckd_gastric_emptying_time`
 ```
   fimp_t_si notes ```
-The factor of all impairments (cirrhosis, CKD, heart failure) on the transit times
-of the small intestine.
+The factor of all impairments (cirrhosis, CKD, heart failure, cancer) on the transit
+times of the small intestine.
 
 `fimp_t_si = fckd_si_transit_time`
 ```
   fimp_ki_slc22a6 notes ```
-The factor of the individual (the impairments, the age and the sex) on the activity
-of SLC22A6 in the kidney, the input `fimp_slc22a6` of the organ; its rates run with `f_slc22a6` times
-it.
+The factor of the individual (the impairments, cancer, the age and the sex) on the
+activity of SLC22A6 in the kidney, the input `fimp_slc22a6` of the organ; its rates run with
+`f_slc22a6` times it.
 
 `fimp_ki_slc22a6 = 1 dimensionless`
 ```
@@ -9014,6 +9089,7 @@ Basolateral influx between the cell and the interstitium on the unbound concentr
   GFR.range = {0, inf}
   CP_severity.range = {0, 3}
   HF_severity.range = {0, 4}
+  CA_severity.range = {0, 1}
   CKD_hepatic.range = {0, 1}
   CKD_hepatic.externalParameter = 1
   CKD_hepatic.externalParameter is "http://www.w3.org/2001/XMLSchema#boolean"
@@ -9035,6 +9111,9 @@ Basolateral influx between the cell and the interstitium on the unbound concentr
   fhf_liver_flow.range = {0, inf}
   fhf_kidney_flow.range = {0, inf}
   fhf_peripheral_flow.range = {0, inf}
+  fca_albumin.range = {0, inf}
+  fca_agp.range = {0, inf}
+  fca_hematocrit.range = {0, inf}
   fimp_albumin.range = {0, inf}
   fimp_agp.range = {0, inf}
   fimp_plasma_protein.range = {0, inf}

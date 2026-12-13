@@ -1,6 +1,6 @@
 {
  "contract": "model/2",
- "compiler": "sbmlsim-compiler 0.64.0",
+ "compiler": "sbmlsim-compiler 0.87.0",
  "id": "hctz_body",
  "states": [
   {
@@ -2100,6 +2100,12 @@
    "settable": true
   },
   {
+   "id": "CA_severity",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
    "id": "CKD_hepatic",
    "kind": "parameter",
    "initial": 0.0,
@@ -2221,6 +2227,24 @@
   },
   {
    "id": "fhf_peripheral_flow",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fca_albumin",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fca_agp",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fca_hematocrit",
    "kind": "parameter",
    "initial": 1.0,
    "settable": true
@@ -4656,1224 +4680,1240 @@
    "index": 345
   },
   {
-   "id": "CKD_hepatic",
+   "id": "CA_severity",
    "index": 346
   },
   {
-   "id": "fcp_functional_liver",
+   "id": "CKD_hepatic",
    "index": 347
   },
   {
-   "id": "fcp_hepatic_artery_flow",
+   "id": "fcp_functional_liver",
    "index": 348
   },
   {
-   "id": "fcp_kidney_flow",
+   "id": "fcp_hepatic_artery_flow",
    "index": 349
   },
   {
-   "id": "fcp_cardiac_index",
+   "id": "fcp_kidney_flow",
    "index": 350
   },
   {
-   "id": "fcp_gfr",
+   "id": "fcp_cardiac_index",
    "index": 351
   },
   {
-   "id": "fcp_albumin",
+   "id": "fcp_gfr",
    "index": 352
   },
   {
-   "id": "fcp_agp",
+   "id": "fcp_albumin",
    "index": 353
   },
   {
-   "id": "fcp_hematocrit",
+   "id": "fcp_agp",
    "index": 354
   },
   {
-   "id": "fcp_shunt",
+   "id": "fcp_hematocrit",
    "index": 355
   },
   {
-   "id": "fcp_rest_flow",
+   "id": "fcp_shunt",
    "index": 356
   },
   {
-   "id": "eGFR",
+   "id": "fcp_rest_flow",
    "index": 357
   },
   {
-   "id": "fckd_plasma_protein",
+   "id": "eGFR",
    "index": 358
   },
   {
-   "id": "fckd_hematocrit",
+   "id": "fckd_plasma_protein",
    "index": 359
   },
   {
-   "id": "fckd_kidney_volume",
+   "id": "fckd_hematocrit",
    "index": 360
   },
   {
-   "id": "fckd_kidney_flow",
+   "id": "fckd_kidney_volume",
    "index": 361
   },
   {
-   "id": "fckd_gastric_emptying_time",
+   "id": "fckd_kidney_flow",
    "index": 362
   },
   {
-   "id": "fckd_si_transit_time",
+   "id": "fckd_gastric_emptying_time",
    "index": 363
   },
   {
-   "id": "fhf_liver_flow",
+   "id": "fckd_si_transit_time",
    "index": 364
   },
   {
-   "id": "fhf_kidney_flow",
+   "id": "fhf_liver_flow",
    "index": 365
   },
   {
-   "id": "fhf_peripheral_flow",
+   "id": "fhf_kidney_flow",
    "index": 366
   },
   {
-   "id": "fimp_Qhe",
+   "id": "fhf_peripheral_flow",
    "index": 367
   },
   {
-   "id": "fimp_Qbr",
+   "id": "fca_albumin",
    "index": 368
   },
   {
-   "id": "fimp_Qli",
+   "id": "fca_agp",
    "index": 369
   },
   {
-   "id": "fimp_Qki",
+   "id": "fca_hematocrit",
    "index": 370
   },
   {
-   "id": "fimp_Qst",
+   "id": "fimp_Qhe",
    "index": 371
   },
   {
-   "id": "fimp_Qsi",
+   "id": "fimp_Qbr",
    "index": 372
   },
   {
-   "id": "fimp_Qla",
+   "id": "fimp_Qli",
    "index": 373
   },
   {
-   "id": "fimp_Qsp",
+   "id": "fimp_Qki",
    "index": 374
   },
   {
-   "id": "fimp_Qpa",
+   "id": "fimp_Qst",
    "index": 375
   },
   {
-   "id": "fimp_Qmu",
+   "id": "fimp_Qsi",
    "index": 376
   },
   {
-   "id": "fimp_Qsk",
+   "id": "fimp_Qla",
    "index": 377
   },
   {
-   "id": "fimp_Qad",
+   "id": "fimp_Qsp",
    "index": 378
   },
   {
-   "id": "fimp_Qbo",
+   "id": "fimp_Qpa",
    "index": 379
   },
   {
-   "id": "fimp_Qgo",
+   "id": "fimp_Qmu",
    "index": 380
   },
   {
-   "id": "fimp_CO",
+   "id": "fimp_Qsk",
    "index": 381
   },
   {
-   "id": "fimp_GFR",
+   "id": "fimp_Qad",
    "index": 382
   },
   {
-   "id": "fimp_HCT",
+   "id": "fimp_Qbo",
    "index": 383
   },
   {
-   "id": "fimp_Mki",
+   "id": "fimp_Qgo",
    "index": 384
   },
   {
-   "id": "fimp_albumin",
+   "id": "fimp_CO",
    "index": 385
   },
   {
-   "id": "fimp_agp",
+   "id": "fimp_GFR",
    "index": 386
   },
   {
-   "id": "fimp_plasma_protein",
+   "id": "fimp_HCT",
    "index": 387
   },
   {
-   "id": "fimp_t_stomach",
+   "id": "fimp_Mki",
    "index": 388
   },
   {
-   "id": "fimp_t_si",
+   "id": "fimp_albumin",
    "index": 389
   },
   {
-   "id": "fimp_ki_slc22a6",
+   "id": "fimp_agp",
    "index": 390
   },
   {
-   "id": "Mr_ren",
+   "id": "fimp_plasma_protein",
    "index": 391
   },
   {
-   "id": "Mr_hctz",
+   "id": "fimp_t_stomach",
    "index": 392
   },
   {
-   "id": "fu_ref_hctz",
+   "id": "fimp_t_si",
    "index": 393
   },
   {
-   "id": "fu_hctz",
+   "id": "fimp_ki_slc22a6",
    "index": 394
   },
   {
-   "id": "f_reabsorbed_hctz",
+   "id": "Mr_ren",
    "index": 395
   },
   {
-   "id": "Kp_hctz",
+   "id": "Mr_hctz",
    "index": 396
   },
   {
-   "id": "ftissue_hctz",
+   "id": "fu_ref_hctz",
    "index": 397
   },
   {
-   "id": "Vti_total_ref_hctz",
+   "id": "fu_hctz",
    "index": 398
   },
   {
-   "id": "BP_hctz",
+   "id": "f_reabsorbed_hctz",
    "index": 399
   },
   {
-   "id": "k_bile",
+   "id": "Kp_hctz",
    "index": 400
   },
   {
-   "id": "ka_hctz",
+   "id": "ftissue_hctz",
    "index": 401
   },
   {
-   "id": "FED",
+   "id": "Vti_total_ref_hctz",
    "index": 402
   },
   {
-   "id": "IVDOSE_hctz",
+   "id": "BP_hctz",
    "index": 403
   },
   {
-   "id": "ti_hctz",
+   "id": "k_bile",
    "index": 404
   },
   {
-   "id": "Kiv_hctz",
+   "id": "ka_hctz",
    "index": 405
   },
   {
-   "id": "Ri_hctz",
+   "id": "FED",
    "index": 406
   },
   {
-   "id": "PODOSE_hctz",
+   "id": "IVDOSE_hctz",
    "index": 407
   },
   {
-   "id": "Ka_dis_hctz",
+   "id": "ti_hctz",
    "index": 408
   },
   {
-   "id": "SOLDOSE_hctz",
+   "id": "Kiv_hctz",
    "index": 409
   },
   {
-   "id": "Ka_sol_hctz",
+   "id": "Ri_hctz",
    "index": 410
   },
   {
-   "id": "w_arm_sk",
+   "id": "PODOSE_hctz",
    "index": 411
   },
   {
-   "id": "w_arm_mu",
+   "id": "Ka_dis_hctz",
    "index": 412
   },
   {
-   "id": "Car_free_hctz",
+   "id": "SOLDOSE_hctz",
    "index": 413
   },
   {
-   "id": "Car_blood_hctz",
+   "id": "Ka_sol_hctz",
    "index": 414
   },
   {
-   "id": "Cve_free_hctz",
+   "id": "w_arm_sk",
    "index": 415
   },
   {
-   "id": "Cve_blood_hctz",
+   "id": "w_arm_mu",
    "index": 416
   },
   {
-   "id": "Cpo_free_hctz",
+   "id": "Car_free_hctz",
    "index": 417
   },
   {
-   "id": "Cpo_blood_hctz",
+   "id": "Car_blood_hctz",
    "index": 418
   },
   {
-   "id": "Chv_hctz",
+   "id": "Cve_free_hctz",
    "index": 419
   },
   {
-   "id": "Chv_free_hctz",
+   "id": "Cve_blood_hctz",
    "index": 420
   },
   {
-   "id": "Chv_blood_hctz",
+   "id": "Cpo_free_hctz",
    "index": 421
   },
   {
-   "id": "Carm_hctz",
+   "id": "Cpo_blood_hctz",
    "index": 422
   },
   {
-   "id": "Carm_free_hctz",
+   "id": "Chv_hctz",
    "index": 423
   },
   {
-   "id": "Carm_blood_hctz",
+   "id": "Chv_free_hctz",
    "index": 424
   },
   {
-   "id": "Cout_lu_hctz",
+   "id": "Chv_blood_hctz",
    "index": 425
   },
   {
-   "id": "LU__PS_hctz",
+   "id": "Carm_hctz",
    "index": 426
   },
   {
-   "id": "LU__Cu_ti_hctz",
+   "id": "Carm_free_hctz",
    "index": 427
   },
   {
-   "id": "Cout_he_hctz",
+   "id": "Carm_blood_hctz",
    "index": 428
   },
   {
-   "id": "HE__PS_hctz",
+   "id": "Cout_lu_hctz",
    "index": 429
   },
   {
-   "id": "HE__Cu_ti_hctz",
+   "id": "LU__PS_hctz",
    "index": 430
   },
   {
-   "id": "Cout_br_hctz",
+   "id": "LU__Cu_ti_hctz",
    "index": 431
   },
   {
-   "id": "BR__PS_hctz",
+   "id": "Cout_he_hctz",
    "index": 432
   },
   {
-   "id": "BR__Cu_ti_hctz",
+   "id": "HE__PS_hctz",
    "index": 433
   },
   {
-   "id": "Cout_li_hctz",
+   "id": "HE__Cu_ti_hctz",
    "index": 434
   },
   {
-   "id": "LI__PS_hctz",
+   "id": "Cout_br_hctz",
    "index": 435
   },
   {
-   "id": "LI__Cu_ti_hctz",
+   "id": "BR__PS_hctz",
    "index": 436
   },
   {
-   "id": "Cout_ki_hctz",
+   "id": "BR__Cu_ti_hctz",
    "index": 437
   },
   {
-   "id": "KI__f_water_int",
+   "id": "Cout_li_hctz",
    "index": 438
   },
   {
-   "id": "KI__f_water_pls",
+   "id": "LI__PS_hctz",
    "index": 439
   },
   {
-   "id": "KI__r_protein_int_pls",
+   "id": "LI__Cu_ti_hctz",
    "index": 440
   },
   {
-   "id": "KI__K_int_pls_hctz",
+   "id": "Cout_ki_hctz",
    "index": 441
   },
   {
-   "id": "KI__K_cell_pls_hctz",
+   "id": "KI__f_water_int",
    "index": 442
   },
   {
-   "id": "KI__k_vas",
+   "id": "KI__f_water_pls",
    "index": 443
   },
   {
-   "id": "KI__PS_vas",
+   "id": "KI__r_protein_int_pls",
    "index": 444
   },
   {
-   "id": "KI__PS_hctz",
+   "id": "KI__K_int_pls_hctz",
    "index": 445
   },
   {
-   "id": "KI__Cu_is_hctz",
+   "id": "KI__K_cell_pls_hctz",
    "index": 446
   },
   {
-   "id": "KI__Cu_ic_hctz",
+   "id": "KI__k_vas",
    "index": 447
   },
   {
-   "id": "KI__f_slc22a6",
+   "id": "KI__PS_vas",
    "index": 448
   },
   {
-   "id": "KI__f_abcc4",
+   "id": "KI__PS_hctz",
    "index": 449
   },
   {
-   "id": "KI__f_tubular",
+   "id": "KI__Cu_is_hctz",
    "index": 450
   },
   {
-   "id": "Rurine_hctz",
+   "id": "KI__Cu_ic_hctz",
    "index": 451
   },
   {
-   "id": "KI__HCTZUP_k",
+   "id": "KI__f_slc22a6",
    "index": 452
   },
   {
-   "id": "KI__HCTZSEC_k",
+   "id": "KI__f_abcc4",
    "index": 453
   },
   {
-   "id": "Cout_st_hctz",
+   "id": "KI__f_tubular",
    "index": 454
   },
   {
-   "id": "ST__PS_hctz",
+   "id": "Rurine_hctz",
    "index": 455
   },
   {
-   "id": "ST__Cu_ti_hctz",
+   "id": "KI__HCTZUP_k",
    "index": 456
   },
   {
-   "id": "GU__Vgu",
+   "id": "KI__HCTZSEC_k",
    "index": 457
   },
   {
-   "id": "GU__f_vas_gu",
+   "id": "Cout_st_hctz",
    "index": 458
   },
   {
-   "id": "GU__T_st",
+   "id": "ST__PS_hctz",
    "index": 459
   },
   {
-   "id": "GU__T_du",
+   "id": "ST__Cu_ti_hctz",
    "index": 460
   },
   {
-   "id": "GU__f_area_du",
+   "id": "GU__Vgu",
    "index": 461
   },
   {
-   "id": "GU__T_jej1",
+   "id": "GU__f_vas_gu",
    "index": 462
   },
   {
-   "id": "GU__f_area_jej1",
+   "id": "GU__T_st",
    "index": 463
   },
   {
-   "id": "GU__T_jej2",
+   "id": "GU__T_du",
    "index": 464
   },
   {
-   "id": "GU__f_area_jej2",
+   "id": "GU__f_area_du",
    "index": 465
   },
   {
-   "id": "GU__T_ile1",
+   "id": "GU__T_jej1",
    "index": 466
   },
   {
-   "id": "GU__f_area_ile1",
+   "id": "GU__f_area_jej1",
    "index": 467
   },
   {
-   "id": "GU__T_ile2",
+   "id": "GU__T_jej2",
    "index": 468
   },
   {
-   "id": "GU__f_area_ile2",
+   "id": "GU__f_area_jej2",
    "index": 469
   },
   {
-   "id": "GU__T_cae",
+   "id": "GU__T_ile1",
    "index": 470
   },
   {
-   "id": "GU__f_area_cae",
+   "id": "GU__f_area_ile1",
    "index": 471
   },
   {
-   "id": "GU__T_asc",
+   "id": "GU__T_ile2",
    "index": 472
   },
   {
-   "id": "GU__f_area_asc",
+   "id": "GU__f_area_ile2",
    "index": 473
   },
   {
-   "id": "GU__T_tra",
+   "id": "GU__T_cae",
    "index": 474
   },
   {
-   "id": "GU__f_area_tra",
+   "id": "GU__f_area_cae",
    "index": 475
   },
   {
-   "id": "GU__T_des",
+   "id": "GU__T_asc",
    "index": 476
   },
   {
-   "id": "GU__f_area_des",
+   "id": "GU__f_area_asc",
    "index": 477
   },
   {
-   "id": "GU__T_sig",
+   "id": "GU__T_tra",
    "index": 478
   },
   {
-   "id": "GU__f_area_sig",
+   "id": "GU__f_area_tra",
    "index": 479
   },
   {
-   "id": "GU__T_rec",
+   "id": "GU__T_des",
    "index": 480
   },
   {
-   "id": "GU__f_area_rec",
+   "id": "GU__f_area_des",
    "index": 481
   },
   {
-   "id": "GU__T_st_fed",
+   "id": "GU__T_sig",
    "index": 482
   },
   {
-   "id": "Cout_si_hctz",
+   "id": "GU__f_area_sig",
    "index": 483
   },
   {
-   "id": "GU__Qgu",
+   "id": "GU__T_rec",
    "index": 484
   },
   {
-   "id": "GU__PS_hctz",
+   "id": "GU__f_area_rec",
    "index": 485
   },
   {
-   "id": "GU__Cu_ti_hctz",
+   "id": "GU__T_st_fed",
    "index": 486
   },
   {
-   "id": "T_st_eff",
+   "id": "Cout_si_hctz",
    "index": 487
   },
   {
-   "id": "Cout_sp_hctz",
+   "id": "GU__Qgu",
    "index": 488
   },
   {
-   "id": "SP__PS_hctz",
+   "id": "GU__PS_hctz",
    "index": 489
   },
   {
-   "id": "SP__Cu_ti_hctz",
+   "id": "GU__Cu_ti_hctz",
    "index": 490
   },
   {
-   "id": "Cout_pa_hctz",
+   "id": "T_st_eff",
    "index": 491
   },
   {
-   "id": "PA__PS_hctz",
+   "id": "Cout_sp_hctz",
    "index": 492
   },
   {
-   "id": "PA__Cu_ti_hctz",
+   "id": "SP__PS_hctz",
    "index": 493
   },
   {
-   "id": "Cout_mu_hctz",
+   "id": "SP__Cu_ti_hctz",
    "index": 494
   },
   {
-   "id": "MU__kps_hctz",
+   "id": "Cout_pa_hctz",
    "index": 495
   },
   {
-   "id": "MU__PS_hctz",
+   "id": "PA__PS_hctz",
    "index": 496
   },
   {
-   "id": "MU__Cu_ti_hctz",
+   "id": "PA__Cu_ti_hctz",
    "index": 497
   },
   {
-   "id": "Cout_sk_hctz",
+   "id": "Cout_mu_hctz",
    "index": 498
   },
   {
-   "id": "SK__PS_hctz",
+   "id": "MU__kps_hctz",
    "index": 499
   },
   {
-   "id": "SK__Cu_ti_hctz",
+   "id": "MU__PS_hctz",
    "index": 500
   },
   {
-   "id": "Cout_ad_hctz",
+   "id": "MU__Cu_ti_hctz",
    "index": 501
   },
   {
-   "id": "AD__PS_hctz",
+   "id": "Cout_sk_hctz",
    "index": 502
   },
   {
-   "id": "AD__Cu_ti_hctz",
+   "id": "SK__PS_hctz",
    "index": 503
   },
   {
-   "id": "Cout_bo_hctz",
+   "id": "SK__Cu_ti_hctz",
    "index": 504
   },
   {
-   "id": "BO__PS_hctz",
+   "id": "Cout_ad_hctz",
    "index": 505
   },
   {
-   "id": "BO__Cu_ti_hctz",
+   "id": "AD__PS_hctz",
    "index": 506
   },
   {
-   "id": "Cout_go_hctz",
+   "id": "AD__Cu_ti_hctz",
    "index": 507
   },
   {
-   "id": "GO__PS_hctz",
+   "id": "Cout_bo_hctz",
    "index": 508
   },
   {
-   "id": "GO__Cu_ti_hctz",
+   "id": "BO__PS_hctz",
    "index": 509
   },
   {
-   "id": "FLUID__GFR_base",
+   "id": "BO__Cu_ti_hctz",
    "index": 510
   },
   {
-   "id": "FLUID__f_TBW",
+   "id": "Cout_go_hctz",
    "index": 511
   },
   {
-   "id": "FLUID__f_ECF",
+   "id": "GO__PS_hctz",
    "index": 512
   },
   {
-   "id": "FLUID__ECF_ref",
+   "id": "GO__Cu_ti_hctz",
    "index": 513
   },
   {
-   "id": "FLUID__Psys_ref",
+   "id": "FLUID__GFR_base",
    "index": 514
   },
   {
-   "id": "FLUID__Pdia_ref",
+   "id": "FLUID__f_TBW",
    "index": 515
   },
   {
-   "id": "FLUID__bp_systolic",
+   "id": "FLUID__f_ECF",
    "index": 516
   },
   {
-   "id": "FLUID__bp_diastolic",
+   "id": "FLUID__ECF_ref",
    "index": 517
   },
   {
-   "id": "FLUID__bp_mean",
+   "id": "FLUID__Psys_ref",
    "index": 518
   },
   {
-   "id": "FLUID__Mr_nacl",
+   "id": "FLUID__Pdia_ref",
    "index": 519
   },
   {
-   "id": "FLUID__Mr_na",
+   "id": "FLUID__bp_systolic",
    "index": 520
   },
   {
-   "id": "FLUID__Mr_cl",
+   "id": "FLUID__bp_diastolic",
    "index": 521
   },
   {
-   "id": "FLUID__vin_na",
+   "id": "FLUID__bp_mean",
    "index": 522
   },
   {
-   "id": "FLUID__vin_cl",
+   "id": "FLUID__Mr_nacl",
    "index": 523
   },
   {
-   "id": "FLUID__vin_h2o",
+   "id": "FLUID__Mr_na",
    "index": 524
   },
   {
-   "id": "FLUID__vout_h2o",
+   "id": "FLUID__Mr_cl",
    "index": 525
   },
   {
-   "id": "FLUID__k_na",
+   "id": "FLUID__vin_na",
    "index": 526
   },
   {
-   "id": "FLUID__k_cl",
+   "id": "FLUID__vin_cl",
    "index": 527
   },
   {
-   "id": "FLUID__k_h2o",
+   "id": "FLUID__vin_h2o",
    "index": 528
   },
   {
-   "id": "FLUID__h2o_reabsorption",
+   "id": "FLUID__vout_h2o",
    "index": 529
   },
   {
-   "id": "FLUID__diuresis",
+   "id": "FLUID__k_na",
    "index": 530
   },
   {
-   "id": "FLUID__f_h2o_max",
+   "id": "FLUID__k_cl",
    "index": 531
   },
   {
-   "id": "FLUID__counter_gamma",
+   "id": "FLUID__k_h2o",
    "index": 532
   },
   {
-   "id": "FLUID__E50_hctz_nacl",
+   "id": "FLUID__h2o_reabsorption",
    "index": 533
   },
   {
-   "id": "FLUID__Emax_hctz_na",
+   "id": "FLUID__diuresis",
    "index": 534
   },
   {
-   "id": "FLUID__Emax_hctz_cl",
+   "id": "FLUID__f_h2o_max",
    "index": 535
   },
   {
-   "id": "FLUID__f_ECF_start",
+   "id": "FLUID__counter_gamma",
    "index": 536
   },
   {
-   "id": "FLUID__na_ref",
+   "id": "FLUID__E50_hctz_nacl",
    "index": 537
   },
   {
-   "id": "FLUID__cl_ref",
+   "id": "FLUID__Emax_hctz_na",
    "index": 538
   },
   {
-   "id": "FLUID__GFR",
+   "id": "FLUID__Emax_hctz_cl",
    "index": 539
   },
   {
-   "id": "FLUID__vout_na",
+   "id": "FLUID__f_ECF_start",
    "index": 540
   },
   {
-   "id": "FLUID__vout_cl",
+   "id": "FLUID__na_ref",
    "index": 541
   },
   {
-   "id": "FLUID__H2O_UPTAKE",
+   "id": "FLUID__cl_ref",
    "index": 542
   },
   {
-   "id": "FLUID__hctz_urine_excretion",
+   "id": "FLUID__GFR",
    "index": 543
   },
   {
-   "id": "J_iv_hctz",
+   "id": "FLUID__vout_na",
    "index": 544
   },
   {
-   "id": "LU__J_in_ve_pl_hctz",
+   "id": "FLUID__vout_cl",
    "index": 545
   },
   {
-   "id": "LU__J_out_pl_hctz",
+   "id": "FLUID__H2O_UPTAKE",
    "index": 546
   },
   {
-   "id": "LU__J_ti_hctz",
+   "id": "FLUID__hctz_urine_excretion",
    "index": 547
   },
   {
-   "id": "HE__J_in_ar_pl_hctz",
+   "id": "J_iv_hctz",
    "index": 548
   },
   {
-   "id": "HE__J_out_pl_hctz",
+   "id": "LU__J_in_ve_pl_hctz",
    "index": 549
   },
   {
-   "id": "HE__J_ti_hctz",
+   "id": "LU__J_out_pl_hctz",
    "index": 550
   },
   {
-   "id": "BR__J_in_ar_pl_hctz",
+   "id": "LU__J_ti_hctz",
    "index": 551
   },
   {
-   "id": "BR__J_out_pl_hctz",
+   "id": "HE__J_in_ar_pl_hctz",
    "index": 552
   },
   {
-   "id": "BR__J_ti_hctz",
+   "id": "HE__J_out_pl_hctz",
    "index": 553
   },
   {
-   "id": "LI__J_in_ar_pl_hctz",
+   "id": "HE__J_ti_hctz",
    "index": 554
   },
   {
-   "id": "LI__J_shunt_ar_pl_hctz",
+   "id": "BR__J_in_ar_pl_hctz",
    "index": 555
   },
   {
-   "id": "LI__J_in_po_pl_hctz",
+   "id": "BR__J_out_pl_hctz",
    "index": 556
   },
   {
-   "id": "LI__J_shunt_po_pl_hctz",
+   "id": "BR__J_ti_hctz",
    "index": 557
   },
   {
-   "id": "LI__J_out_pl_hctz",
+   "id": "LI__J_in_ar_pl_hctz",
    "index": 558
   },
   {
-   "id": "LI__J_ti_hctz",
+   "id": "LI__J_shunt_ar_pl_hctz",
    "index": 559
   },
   {
-   "id": "KI__J_in_ar_pl_hctz",
+   "id": "LI__J_in_po_pl_hctz",
    "index": 560
   },
   {
-   "id": "KI__J_out_pl_hctz",
+   "id": "LI__J_shunt_po_pl_hctz",
    "index": 561
   },
   {
-   "id": "KI__J_gfr_hctz",
+   "id": "LI__J_out_pl_hctz",
    "index": 562
   },
   {
-   "id": "KI__J_is_hctz",
+   "id": "LI__J_ti_hctz",
    "index": 563
   },
   {
-   "id": "KI__J_ic_hctz",
+   "id": "KI__J_in_ar_pl_hctz",
    "index": 564
   },
   {
-   "id": "KI__HCTZUP",
+   "id": "KI__J_out_pl_hctz",
    "index": 565
   },
   {
-   "id": "KI__HCTZSEC",
+   "id": "KI__J_gfr_hctz",
    "index": 566
   },
   {
-   "id": "ST__J_in_ar_pl_hctz",
+   "id": "KI__J_is_hctz",
    "index": 567
   },
   {
-   "id": "ST__J_out_pl_hctz",
+   "id": "KI__J_ic_hctz",
    "index": 568
   },
   {
-   "id": "ST__J_ti_hctz",
+   "id": "KI__HCTZUP",
    "index": 569
   },
   {
-   "id": "GU__J_in_ar_pl_hctz",
+   "id": "KI__HCTZSEC",
    "index": 570
   },
   {
-   "id": "GU__J_out_pl_hctz",
+   "id": "ST__J_in_ar_pl_hctz",
    "index": 571
   },
   {
-   "id": "GU__J_ti_hctz",
+   "id": "ST__J_out_pl_hctz",
    "index": 572
   },
   {
-   "id": "GU__J_tr_st_hctz",
+   "id": "ST__J_ti_hctz",
    "index": 573
   },
   {
-   "id": "GU__J_tr_du_hctz",
+   "id": "GU__J_in_ar_pl_hctz",
    "index": 574
   },
   {
-   "id": "GU__J_abs_du_hctz",
+   "id": "GU__J_out_pl_hctz",
    "index": 575
   },
   {
-   "id": "GU__J_tr_jej1_hctz",
+   "id": "GU__J_ti_hctz",
    "index": 576
   },
   {
-   "id": "GU__J_abs_jej1_hctz",
+   "id": "GU__J_tr_st_hctz",
    "index": 577
   },
   {
-   "id": "GU__J_tr_jej2_hctz",
+   "id": "GU__J_tr_du_hctz",
    "index": 578
   },
   {
-   "id": "GU__J_abs_jej2_hctz",
+   "id": "GU__J_abs_du_hctz",
    "index": 579
   },
   {
-   "id": "GU__J_tr_ile1_hctz",
+   "id": "GU__J_tr_jej1_hctz",
    "index": 580
   },
   {
-   "id": "GU__J_abs_ile1_hctz",
+   "id": "GU__J_abs_jej1_hctz",
    "index": 581
   },
   {
-   "id": "GU__J_tr_ile2_hctz",
+   "id": "GU__J_tr_jej2_hctz",
    "index": 582
   },
   {
-   "id": "GU__J_abs_ile2_hctz",
+   "id": "GU__J_abs_jej2_hctz",
    "index": 583
   },
   {
-   "id": "GU__J_tr_cae_hctz",
+   "id": "GU__J_tr_ile1_hctz",
    "index": 584
   },
   {
-   "id": "GU__J_abs_cae_hctz",
+   "id": "GU__J_abs_ile1_hctz",
    "index": 585
   },
   {
-   "id": "GU__J_tr_asc_hctz",
+   "id": "GU__J_tr_ile2_hctz",
    "index": 586
   },
   {
-   "id": "GU__J_abs_asc_hctz",
+   "id": "GU__J_abs_ile2_hctz",
    "index": 587
   },
   {
-   "id": "GU__J_tr_tra_hctz",
+   "id": "GU__J_tr_cae_hctz",
    "index": 588
   },
   {
-   "id": "GU__J_abs_tra_hctz",
+   "id": "GU__J_abs_cae_hctz",
    "index": 589
   },
   {
-   "id": "GU__J_tr_des_hctz",
+   "id": "GU__J_tr_asc_hctz",
    "index": 590
   },
   {
-   "id": "GU__J_abs_des_hctz",
+   "id": "GU__J_abs_asc_hctz",
    "index": 591
   },
   {
-   "id": "GU__J_tr_sig_hctz",
+   "id": "GU__J_tr_tra_hctz",
    "index": 592
   },
   {
-   "id": "GU__J_abs_sig_hctz",
+   "id": "GU__J_abs_tra_hctz",
    "index": 593
   },
   {
-   "id": "GU__J_tr_rec_hctz",
+   "id": "GU__J_tr_des_hctz",
    "index": 594
   },
   {
-   "id": "GU__J_abs_rec_hctz",
+   "id": "GU__J_abs_des_hctz",
    "index": 595
   },
   {
-   "id": "GU__J_bile_hctz",
+   "id": "GU__J_tr_sig_hctz",
    "index": 596
   },
   {
-   "id": "GU__J_po_hctz",
+   "id": "GU__J_abs_sig_hctz",
    "index": 597
   },
   {
-   "id": "GU__J_trs_st_hctz",
+   "id": "GU__J_tr_rec_hctz",
    "index": 598
   },
   {
-   "id": "GU__J_dis_du_hctz",
+   "id": "GU__J_abs_rec_hctz",
    "index": 599
   },
   {
-   "id": "GU__J_trs_du_hctz",
+   "id": "GU__J_bile_hctz",
    "index": 600
   },
   {
-   "id": "GU__J_dis_jej1_hctz",
+   "id": "GU__J_po_hctz",
    "index": 601
   },
   {
-   "id": "GU__J_trs_jej1_hctz",
+   "id": "GU__J_trs_st_hctz",
    "index": 602
   },
   {
-   "id": "GU__J_dis_jej2_hctz",
+   "id": "GU__J_dis_du_hctz",
    "index": 603
   },
   {
-   "id": "GU__J_trs_jej2_hctz",
+   "id": "GU__J_trs_du_hctz",
    "index": 604
   },
   {
-   "id": "GU__J_dis_ile1_hctz",
+   "id": "GU__J_dis_jej1_hctz",
    "index": 605
   },
   {
-   "id": "GU__J_trs_ile1_hctz",
+   "id": "GU__J_trs_jej1_hctz",
    "index": 606
   },
   {
-   "id": "GU__J_dis_ile2_hctz",
+   "id": "GU__J_dis_jej2_hctz",
    "index": 607
   },
   {
-   "id": "GU__J_trs_ile2_hctz",
+   "id": "GU__J_trs_jej2_hctz",
    "index": 608
   },
   {
-   "id": "GU__J_dis_cae_hctz",
+   "id": "GU__J_dis_ile1_hctz",
    "index": 609
   },
   {
-   "id": "GU__J_trs_cae_hctz",
+   "id": "GU__J_trs_ile1_hctz",
    "index": 610
   },
   {
-   "id": "GU__J_dis_asc_hctz",
+   "id": "GU__J_dis_ile2_hctz",
    "index": 611
   },
   {
-   "id": "GU__J_trs_asc_hctz",
+   "id": "GU__J_trs_ile2_hctz",
    "index": 612
   },
   {
-   "id": "GU__J_dis_tra_hctz",
+   "id": "GU__J_dis_cae_hctz",
    "index": 613
   },
   {
-   "id": "GU__J_trs_tra_hctz",
+   "id": "GU__J_trs_cae_hctz",
    "index": 614
   },
   {
-   "id": "GU__J_dis_des_hctz",
+   "id": "GU__J_dis_asc_hctz",
    "index": 615
   },
   {
-   "id": "GU__J_trs_des_hctz",
+   "id": "GU__J_trs_asc_hctz",
    "index": 616
   },
   {
-   "id": "GU__J_dis_sig_hctz",
+   "id": "GU__J_dis_tra_hctz",
    "index": 617
   },
   {
-   "id": "GU__J_trs_sig_hctz",
+   "id": "GU__J_trs_tra_hctz",
    "index": 618
   },
   {
-   "id": "GU__J_dis_rec_hctz",
+   "id": "GU__J_dis_des_hctz",
    "index": 619
   },
   {
-   "id": "GU__J_trs_rec_hctz",
+   "id": "GU__J_trs_des_hctz",
    "index": 620
   },
   {
-   "id": "GU__J_sol_hctz",
+   "id": "GU__J_dis_sig_hctz",
    "index": 621
   },
   {
-   "id": "SP__J_in_ar_pl_hctz",
+   "id": "GU__J_trs_sig_hctz",
    "index": 622
   },
   {
-   "id": "SP__J_out_pl_hctz",
+   "id": "GU__J_dis_rec_hctz",
    "index": 623
   },
   {
-   "id": "SP__J_ti_hctz",
+   "id": "GU__J_trs_rec_hctz",
    "index": 624
   },
   {
-   "id": "PA__J_in_ar_pl_hctz",
+   "id": "GU__J_sol_hctz",
    "index": 625
   },
   {
-   "id": "PA__J_out_pl_hctz",
+   "id": "SP__J_in_ar_pl_hctz",
    "index": 626
   },
   {
-   "id": "PA__J_ti_hctz",
+   "id": "SP__J_out_pl_hctz",
    "index": 627
   },
   {
-   "id": "MU__J_in_ar_pl_hctz",
+   "id": "SP__J_ti_hctz",
    "index": 628
   },
   {
-   "id": "MU__J_out_pl_hctz",
+   "id": "PA__J_in_ar_pl_hctz",
    "index": 629
   },
   {
-   "id": "MU__J_ti_hctz",
+   "id": "PA__J_out_pl_hctz",
    "index": 630
   },
   {
-   "id": "SK__J_in_ar_pl_hctz",
+   "id": "PA__J_ti_hctz",
    "index": 631
   },
   {
-   "id": "SK__J_out_pl_hctz",
+   "id": "MU__J_in_ar_pl_hctz",
    "index": 632
   },
   {
-   "id": "SK__J_ti_hctz",
+   "id": "MU__J_out_pl_hctz",
    "index": 633
   },
   {
-   "id": "AD__J_in_ar_pl_hctz",
+   "id": "MU__J_ti_hctz",
    "index": 634
   },
   {
-   "id": "AD__J_out_pl_hctz",
+   "id": "SK__J_in_ar_pl_hctz",
    "index": 635
   },
   {
-   "id": "AD__J_ti_hctz",
+   "id": "SK__J_out_pl_hctz",
    "index": 636
   },
   {
-   "id": "BO__J_in_ar_pl_hctz",
+   "id": "SK__J_ti_hctz",
    "index": 637
   },
   {
-   "id": "BO__J_out_pl_hctz",
+   "id": "AD__J_in_ar_pl_hctz",
    "index": 638
   },
   {
-   "id": "BO__J_ti_hctz",
+   "id": "AD__J_out_pl_hctz",
    "index": 639
   },
   {
-   "id": "GO__J_in_ar_pl_hctz",
+   "id": "AD__J_ti_hctz",
    "index": 640
   },
   {
-   "id": "GO__J_out_pl_hctz",
+   "id": "BO__J_in_ar_pl_hctz",
    "index": 641
   },
   {
-   "id": "GO__J_ti_hctz",
+   "id": "BO__J_out_pl_hctz",
    "index": 642
   },
   {
-   "id": "FLUID__NA_UPTAKE",
+   "id": "BO__J_ti_hctz",
    "index": 643
   },
   {
-   "id": "FLUID__CL_UPTAKE",
+   "id": "GO__J_in_ar_pl_hctz",
    "index": 644
   },
   {
-   "id": "FLUID__NA_FILTRATION",
+   "id": "GO__J_out_pl_hctz",
    "index": 645
   },
   {
-   "id": "FLUID__NA_EXCRETION",
+   "id": "GO__J_ti_hctz",
    "index": 646
   },
   {
-   "id": "FLUID__NA_REABSORPTION",
+   "id": "FLUID__NA_UPTAKE",
    "index": 647
   },
   {
-   "id": "FLUID__CL_FILTRATION",
+   "id": "FLUID__CL_UPTAKE",
    "index": 648
   },
   {
-   "id": "FLUID__CL_EXCRETION",
+   "id": "FLUID__NA_FILTRATION",
    "index": 649
   },
   {
-   "id": "FLUID__CL_REABSORPTION",
+   "id": "FLUID__NA_EXCRETION",
    "index": 650
+  },
+  {
+   "id": "FLUID__NA_REABSORPTION",
+   "index": 651
+  },
+  {
+   "id": "FLUID__CL_FILTRATION",
+   "index": 652
+  },
+  {
+   "id": "FLUID__CL_EXCRETION",
+   "index": 653
+  },
+  {
+   "id": "FLUID__CL_REABSORPTION",
+   "index": 654
   }
  ],
  "jacobian": {
@@ -6384,6 +6424,10 @@
    201,
    201,
    210,
+   222,
+   222,
+   222,
+   222,
    222,
    222,
    222,
@@ -7197,6 +7241,7 @@
   "BSA_ref": "m^2",
   "BW": "kg",
   "BW_ref": "kg",
+  "CA_severity": "dimensionless",
   "CKD_hepatic": "dimensionless",
   "CO": "l/min",
   "CO_base": "l/min",
@@ -7254,14 +7299,14 @@
   "FLUID__NA_FILTRATION": "mmol/min",
   "FLUID__NA_REABSORPTION": "mmol/min",
   "FLUID__NA_UPTAKE": "mmol/min",
-  "FLUID__Pdia_ref": "FLUID__mmHg",
-  "FLUID__Psys_ref": "FLUID__mmHg",
+  "FLUID__Pdia_ref": "FLUID__mmHg_80091a94",
+  "FLUID__Psys_ref": "FLUID__mmHg_80091a94",
   "FLUID__Vki": "litre",
   "FLUID__Vloop": "litre",
   "FLUID__Vurine": "litre",
-  "FLUID__bp_diastolic": "FLUID__mmHg",
-  "FLUID__bp_mean": "FLUID__mmHg",
-  "FLUID__bp_systolic": "FLUID__mmHg",
+  "FLUID__bp_diastolic": "FLUID__mmHg_80091a94",
+  "FLUID__bp_mean": "FLUID__mmHg_80091a94",
+  "FLUID__bp_systolic": "FLUID__mmHg_80091a94",
   "FLUID__cl": "mmol",
   "FLUID__cl_loop": "mmol",
   "FLUID__cl_ref": "mmol/l",
@@ -7759,6 +7804,9 @@
   "fage_Qli": "dimensionless",
   "fage_Qother": "dimensionless",
   "fage_Qrest": "dimensionless",
+  "fca_agp": "dimensionless",
+  "fca_albumin": "dimensionless",
+  "fca_hematocrit": "dimensionless",
   "fckd_gastric_emptying_time": "dimensionless",
   "fckd_hematocrit": "dimensionless",
   "fckd_kidney_flow": "dimensionless",
@@ -7813,7 +7861,7 @@
   "w_arm_sk": "dimensionless"
  },
  "unit_definitions": {
-  "FLUID__mmHg": "(133.322387415*pascal)"
+  "FLUID__mmHg_80091a94": "(133.322387415*pascal)"
  },
  "time_unit": "min",
  "initial_assignments": [
@@ -8005,6 +8053,9 @@
   "fhf_liver_flow",
   "fhf_kidney_flow",
   "fhf_peripheral_flow",
+  "fca_albumin",
+  "fca_agp",
+  "fca_hematocrit",
   "fimp_Qhe",
   "fimp_Qbr",
   "fimp_Qli",
@@ -8052,5 +8103,6 @@
   "BO__PS_hctz",
   "GO__PS_hctz",
   "FLUID__k_h2o"
- ]
+ ],
+ "autonomous": true
 }
