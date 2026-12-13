@@ -130,10 +130,12 @@ tr.total td { font-weight: 650; border-top: 2px solid var(--line); }
   border-radius: 6px; border: 1px solid var(--line);
   background: var(--bg); color: var(--fg); box-shadow: 0 4px 16px rgb(0 0 0 / 18%);
   font-size: 12px; font-weight: 400; line-height: 1.45; text-align: left;
-  white-space: normal; opacity: 0; visibility: hidden; transition: opacity .12s;
-  z-index: 20; pointer-events: none;
+  white-space: normal; z-index: 20; pointer-events: none;
+  /* not drawn until it is asked for: a hidden tooltip near the right edge of
+     the page would widen the page and give it a horizontal scrollbar */
+  display: none;
 }
-.hint:hover::after, .hint:focus::after { opacity: 1; visibility: visible; }
+.hint:hover::after, .hint:focus::after { display: block; }
 /* a table wider than its card, e.g. the metrics with a column per criterion,
    scrolls inside the card and not out of it; the tooltips of its header open
    downwards, into the table, since the card clips what leaves it */
@@ -150,6 +152,11 @@ tr.total td { font-weight: 650; border-top: 2px solid var(--line); }
     var(--bg-card);
 }
 .card.scroll th .hint::after { bottom: auto; top: calc(100% + 8px); }
+/* a matrix, e.g. the correlation of the parameters with a column per
+   parameter, scrolls inside its card and not the page, its heading and its
+   text stay in place; the tooltips of its header open downwards */
+.matrix { overflow-x: auto; }
+.matrix th .hint::after { bottom: auto; top: calc(100% + 8px); }
 /* a tooltip of the last columns would leave the page */
 td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; transform: none; }
 /* on a phone a wide table scrolls inside its card and not the page; the
@@ -592,13 +599,13 @@ urine [nmol/min] in 3 panels. Lines are the simulations of the model and markers
 <figure data-figure="Fig_hctz_single_iv" data-figure-spec-src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_single_iv.spec.js">
   <img loading="lazy" src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_single_iv.svg" alt="Fig_hctz_single_iv">
         <figcaption><span class="mono">Fig_hctz_single_iv</span>: HCTZ [μM], Extracellular fluid [l], Sodium ECF [mM], Chloride ECF [mM], HCTZ urine
- [μmol] and 9 other quantities over time [h] and HCTZ [μM] in 16 panels. Lines are the simulations of the model and bands the 5% to 95% quantiles of the simulations across the uncertainty.</figcaption></figure><figure data-figure="Fig_hctz_single_po" data-figure-spec-src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_single_po.spec.js">
+ [μmol] and 9 other quantities over time [h] and HCTZ [μM] in 16 panels. Lines are the simulations of the model (Placebo (fit), HCTZ 100 mg (fit), HCTZ 50 mg (fit), HCTZ 25 mg (fit) and HCTZ 12.5 mg (fit)); bands the 5% to 95% quantiles of the simulations across the uncertainty.</figcaption></figure><figure data-figure="Fig_hctz_single_po" data-figure-spec-src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_single_po.spec.js">
   <img loading="lazy" src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_single_po.svg" alt="Fig_hctz_single_po">
         <figcaption><span class="mono">Fig_hctz_single_po</span>: HCTZ [μM], Extracellular fluid [l], Sodium ECF [mM], Chloride ECF [mM], HCTZ urine
- [μmol] and 9 other quantities over time [h] and HCTZ [μM] in 16 panels. Lines are the simulations of the model and bands the 5% to 95% quantiles of the simulations across the uncertainty.</figcaption></figure><figure data-figure="Fig_hctz_multi_po" data-figure-spec-src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_multi_po.spec.js">
+ [μmol] and 9 other quantities over time [h] and HCTZ [μM] in 16 panels. Lines are the simulations of the model (Placebo (fit), HCTZ 100 mg (fit), HCTZ 50 mg (fit), HCTZ 25 mg (fit) and HCTZ 12.5 mg (fit)); bands the 5% to 95% quantiles of the simulations across the uncertainty.</figcaption></figure><figure data-figure="Fig_hctz_multi_po" data-figure-spec-src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_multi_po.spec.js">
   <img loading="lazy" src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_multi_po.svg" alt="Fig_hctz_multi_po">
         <figcaption><span class="mono">Fig_hctz_multi_po</span>: HCTZ [μM], Extracellular fluid [l], Sodium ECF [mM], Chloride ECF [mM], HCTZ urine
- [μmol] and 9 other quantities over time [h] and HCTZ [μM] in 16 panels. Lines are the simulations of the model and bands the 5% to 95% quantiles of the simulations across the uncertainty.</figcaption></figure>    </div>
+ [μmol] and 9 other quantities over time [h] and HCTZ [μM] in 16 panels. Lines are the simulations of the model (Placebo (fit), HCTZ 100 mg (fit), HCTZ 50 mg (fit), HCTZ 25 mg (fit) and HCTZ 12.5 mg (fit)); bands the 5% to 95% quantiles of the simulations across the uncertainty.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -638,7 +645,7 @@ urine [nmol/min] in 3 panels. Lines are the simulations of the model and markers
 </main>
 
 <footer>
-<br>created by sbmlsim 0.77.0</footer>
+<br>created by sbmlsim 0.79.2</footer>
 
 <div id="lightbox"></div>
 <script src="figures.js" defer></script>

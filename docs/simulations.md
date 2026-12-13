@@ -104,13 +104,13 @@ urine [nmol/min] and HCTZ urine (collection) [μmol] over time [h] in 3 panels. 
 [Report of DoseDependencyExperiment](https://matthiaskoenig.github.io/hctz-model/simulations/DoseDependencyExperiment/DoseDependencyExperiment.html)
 
 <figure class="release-figure" data-figure="simulations/DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_multi_po" data-figure-spec-src="simulations/DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_multi_po.spec.js"><img src="simulations/DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_multi_po.svg" alt="Fig_hctz_multi_po" loading="lazy"><figcaption><b>Fig_hctz_multi_po</b>: HCTZ [μM], Extracellular fluid [l], Sodium ECF [mM], Chloride ECF [mM], HCTZ urine
- [μmol] and 9 other quantities over time [h] and HCTZ [μM] in 16 panels. Lines are the simulations of the model.</figcaption></figure>
+ [μmol] and 9 other quantities over time [h] and HCTZ [μM] in 16 panels. Lines are the simulations of the model (Placebo, HCTZ 100 mg, HCTZ 50 mg, HCTZ 25 mg and HCTZ 12.5 mg).</figcaption></figure>
 
 <figure class="release-figure" data-figure="simulations/DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_single_iv" data-figure-spec-src="simulations/DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_single_iv.spec.js"><img src="simulations/DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_single_iv.svg" alt="Fig_hctz_single_iv" loading="lazy"><figcaption><b>Fig_hctz_single_iv</b>: HCTZ [μM], Extracellular fluid [l], Sodium ECF [mM], Chloride ECF [mM], HCTZ urine
- [μmol] and 9 other quantities over time [h] and HCTZ [μM] in 16 panels. Lines are the simulations of the model.</figcaption></figure>
+ [μmol] and 9 other quantities over time [h] and HCTZ [μM] in 16 panels. Lines are the simulations of the model (Placebo, HCTZ 100 mg, HCTZ 50 mg, HCTZ 25 mg and HCTZ 12.5 mg).</figcaption></figure>
 
 <figure class="release-figure" data-figure="simulations/DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_single_po" data-figure-spec-src="simulations/DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_single_po.spec.js"><img src="simulations/DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_single_po.svg" alt="Fig_hctz_single_po" loading="lazy"><figcaption><b>Fig_hctz_single_po</b>: HCTZ [μM], Extracellular fluid [l], Sodium ECF [mM], Chloride ECF [mM], HCTZ urine
- [μmol] and 9 other quantities over time [h] and HCTZ [μM] in 16 panels. Lines are the simulations of the model.</figcaption></figure>
+ [μmol] and 9 other quantities over time [h] and HCTZ [μM] in 16 panels. Lines are the simulations of the model (Placebo, HCTZ 100 mg, HCTZ 50 mg, HCTZ 25 mg and HCTZ 12.5 mg).</figcaption></figure>
 
 ## Giudicelli1987
 

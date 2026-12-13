@@ -1,13 +1,13 @@
 {
   "experiment_id": "DoseDependencyExperiment",
   "engine": "core",
-  "base_path": "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz",
+  "base_path": "../../../src/pkdb_models/models/hctz",
   "data_path": [
-    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/hydrochlorothiazide",
-    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/lisinopril",
-    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/enalapril",
-    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/aliskiren",
-    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/canagliflozin"
+    "../../../src/pkdb_models/models/hctz/data/hydrochlorothiazide",
+    "../../../src/pkdb_models/models/hctz/data/lisinopril",
+    "../../../src/pkdb_models/models/hctz/data/enalapril",
+    "../../../src/pkdb_models/models/hctz/data/aliskiren",
+    "../../../src/pkdb_models/models/hctz/data/canagliflozin"
   ],
   "models": {
     "model": {
@@ -16,8 +16,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
-        "path": "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
+        "source": "../../../src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
+        "path": "../../../src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -8404,7 +8404,7 @@
       "settings": {
         "legend_scope": "row"
       },
-      "caption": "HCTZ [\u03bcM], Extracellular fluid [l], Sodium ECF [mM], Chloride ECF [mM], HCTZ urine\n [\u03bcmol] and 9 other quantities over time [h] and HCTZ [\u03bcM] in 16 panels. Lines are the simulations of the model.",
+      "caption": "HCTZ [\u03bcM], Extracellular fluid [l], Sodium ECF [mM], Chloride ECF [mM], HCTZ urine\n [\u03bcmol] and 9 other quantities over time [h] and HCTZ [\u03bcM] in 16 panels. Lines are the simulations of the model (Placebo, HCTZ 100 mg, HCTZ 50 mg, HCTZ 25 mg and HCTZ 12.5 mg).",
       "subplots": [
         {
           "sid": null,
@@ -11923,7 +11923,7 @@
       "settings": {
         "legend_scope": "row"
       },
-      "caption": "HCTZ [\u03bcM], Extracellular fluid [l], Sodium ECF [mM], Chloride ECF [mM], HCTZ urine\n [\u03bcmol] and 9 other quantities over time [h] and HCTZ [\u03bcM] in 16 panels. Lines are the simulations of the model.",
+      "caption": "HCTZ [\u03bcM], Extracellular fluid [l], Sodium ECF [mM], Chloride ECF [mM], HCTZ urine\n [\u03bcmol] and 9 other quantities over time [h] and HCTZ [\u03bcM] in 16 panels. Lines are the simulations of the model (Placebo, HCTZ 100 mg, HCTZ 50 mg, HCTZ 25 mg and HCTZ 12.5 mg).",
       "subplots": [
         {
           "sid": null,
@@ -15442,7 +15442,7 @@
       "settings": {
         "legend_scope": "row"
       },
-      "caption": "HCTZ [\u03bcM], Extracellular fluid [l], Sodium ECF [mM], Chloride ECF [mM], HCTZ urine\n [\u03bcmol] and 9 other quantities over time [h] and HCTZ [\u03bcM] in 16 panels. Lines are the simulations of the model.",
+      "caption": "HCTZ [\u03bcM], Extracellular fluid [l], Sodium ECF [mM], Chloride ECF [mM], HCTZ urine\n [\u03bcmol] and 9 other quantities over time [h] and HCTZ [\u03bcM] in 16 panels. Lines are the simulations of the model (Placebo, HCTZ 100 mg, HCTZ 50 mg, HCTZ 25 mg and HCTZ 12.5 mg).",
       "subplots": [
         {
           "sid": null,

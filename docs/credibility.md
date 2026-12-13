@@ -284,7 +284,7 @@ The variants of the model are checked without data, the same for every context o
 | Check | Factor | Cases | Largest deviation | Result |
 | --- | --- | --- | --- | --- |
 | dose states of the model | `use_error` | 1 |  | passed |
-| mass balance | `numerical_code_verification` | 5 | 3.9e-15 | passed |
+| mass balance | `numerical_code_verification` | 5 | 3.3e-15 | passed |
 | non-negativity | `numerical_code_verification` | 64 | 5.2e-31 | passed |
 | zero dose | `numerical_code_verification` | 58 | 0 | passed |
 | steady state | `numerical_code_verification` | 65 | 4.9e-15 | passed |
