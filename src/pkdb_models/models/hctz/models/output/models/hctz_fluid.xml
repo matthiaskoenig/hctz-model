@@ -53,10 +53,10 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             </rdf:Bag>
           </dcterms:creator>
           <dcterms:created rdf:parseType="Resource">
-            <dcterms:W3CDTF>2026-12-02T19:42:09Z</dcterms:W3CDTF>
+            <dcterms:W3CDTF>2026-12-13T12:41:26Z</dcterms:W3CDTF>
           </dcterms:created>
           <dcterms:modified rdf:parseType="Resource">
-            <dcterms:W3CDTF>2026-12-02T19:42:09Z</dcterms:W3CDTF>
+            <dcterms:W3CDTF>2026-12-13T12:41:26Z</dcterms:W3CDTF>
           </dcterms:modified>
           <bqbiol:hasTaxon>
             <rdf:Bag>
@@ -587,7 +587,7 @@ without the loss the urine was the whole intake.</p>
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit PD_20261125_184142__0bd7f">
+          <distrib:uncertainty name="fit PD_20261125_184142__0bd7f">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>FLUID__k_na</code> is the result of the fit <code>PD_20261125_184142__0bd7f</code>, its uncertainty is the profile likelihood of the fit.</p>
@@ -607,9 +607,9 @@ without the loss the urine was the whole intake.</p>
 | distribution of the draws | <code>lognormal(-7.326259509958665, 0.07772233117484285, 0.00025, 0.0015)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="l_per_min" distrib:type="confidenceInterval" distrib:valueLower="0.000559641242678364" distrib:valueUpper="0.000758969718596892"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="4.42102881643463e-05" distrib:units="l_per_min" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (profile likelihood)" distrib:units="l_per_min" distrib:type="confidenceInterval" distrib:valueLower="0.000559641242678364" distrib:valueUpper="0.000758969718596892"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="4.42102881643463e-05" distrib:units="l_per_min" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -633,7 +633,7 @@ without the loss the urine was the whole intake.</p>
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit PD_20261125_184142__0bd7f">
+          <distrib:uncertainty name="fit PD_20261125_184142__0bd7f">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>FLUID__k_cl</code> is the result of the fit <code>PD_20261125_184142__0bd7f</code>, its uncertainty is the profile likelihood of the fit.</p>
@@ -653,9 +653,9 @@ without the loss the urine was the whole intake.</p>
 | distribution of the draws | <code>lognormal(-5.581843330301232, 0.18220083930338424, 0.00034, 0.007)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="l_per_min" distrib:type="confidenceInterval" distrib:valueLower="0.00248315905421398" distrib:valueUpper="0.00507205330999159"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.000551378795507923" distrib:units="l_per_min" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (profile likelihood)" distrib:units="l_per_min" distrib:type="confidenceInterval" distrib:valueLower="0.00248315905421398" distrib:valueUpper="0.00507205330999159"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.000551378795507923" distrib:units="l_per_min" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -714,7 +714,7 @@ reached.</p>
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit PD_20261125_184142__0bd7f">
+          <distrib:uncertainty name="fit PD_20261125_184142__0bd7f">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>FLUID__E50_hctz_nacl</code> is the result of the fit <code>PD_20261125_184142__0bd7f</code>, its uncertainty is the profile likelihood of the fit.</p>
@@ -734,9 +734,9 @@ reached.</p>
 | distribution of the draws | <code>lognormal(-9.504832928869547, 0.4826446816105091, 1e-06, 0.01)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="2.70274420429498e-05" distrib:valueUpper="0.000179250650481904"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="3.08579482636244e-05" distrib:units="mM" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (profile likelihood)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="2.70274420429498e-05" distrib:valueUpper="0.000179250650481904"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="3.08579482636244e-05" distrib:units="mM" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -760,7 +760,7 @@ reached.</p>
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit PD_20261125_184142__0bd7f">
+          <distrib:uncertainty name="fit PD_20261125_184142__0bd7f">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>FLUID__Emax_hctz_na</code> is the result of the fit <code>PD_20261125_184142__0bd7f</code>, its uncertainty is the profile likelihood of the fit.</p>
@@ -780,9 +780,9 @@ reached.</p>
 | distribution of the draws | <code>lognormal(0.5983060140580143, 0.14658776251418304, 0.1, 5.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="dimensionless" distrib:type="confidenceInterval" distrib:valueLower="1.37294938861535" distrib:valueUpper="2.43896735464201"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.219878574387989" distrib:units="dimensionless" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (profile likelihood)" distrib:units="dimensionless" distrib:type="confidenceInterval" distrib:valueLower="1.37294938861535" distrib:valueUpper="2.43896735464201"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.219878574387989" distrib:units="dimensionless" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -803,7 +803,7 @@ reached.</p>
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit PD_20261125_184142__0bd7f">
+          <distrib:uncertainty name="fit PD_20261125_184142__0bd7f">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>FLUID__Emax_hctz_cl</code> is the result of the fit <code>PD_20261125_184142__0bd7f</code>, its uncertainty is the profile likelihood of the fit.</p>
@@ -823,9 +823,9 @@ reached.</p>
 | distribution of the draws | <code>lognormal(-0.6731027460638146, 0.2028428086079138, 0.1, 5.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="dimensionless" distrib:type="confidenceInterval" distrib:valueLower="0.353913747520003" distrib:valueUpper="0.783822374200712"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.0867234416870825" distrib:units="dimensionless" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (profile likelihood)" distrib:units="dimensionless" distrib:type="confidenceInterval" distrib:valueLower="0.353913747520003" distrib:valueUpper="0.783822374200712"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.0867234416870825" distrib:units="dimensionless" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -1438,13 +1438,13 @@ rate of its excretion over the urine flow.</p>
       </reaction>
     </listOfReactions>
     <comp:listOfPorts>
-      <comp:port metaid="BW_port" sboTerm="SBO:0000599" comp:idRef="BW" comp:id="BW_port" comp:name="Port of BW"/>
-      <comp:port metaid="f_renal_function_port" sboTerm="SBO:0000599" comp:idRef="f_renal_function" comp:id="f_renal_function_port" comp:name="Port of f_renal_function"/>
-      <comp:port metaid="GFR_body_port" sboTerm="SBO:0000599" comp:idRef="GFR_body" comp:id="GFR_body_port" comp:name="Port of GFR_body"/>
-      <comp:port metaid="Vki_body_port" sboTerm="SBO:0000599" comp:idRef="Vki_body" comp:id="Vki_body_port" comp:name="Port of Vki_body"/>
-      <comp:port metaid="C_hctz_port" sboTerm="SBO:0000599" comp:idRef="C_hctz" comp:id="C_hctz_port" comp:name="Port of C_hctz"/>
-      <comp:port metaid="R_hctz_port" sboTerm="SBO:0000599" comp:idRef="R_hctz" comp:id="R_hctz_port" comp:name="Port of R_hctz"/>
-      <comp:port metaid="GFR_base_body_port" sboTerm="SBO:0000599" comp:idRef="GFR_base_body" comp:id="GFR_base_body_port" comp:name="Port of GFR_base_body"/>
+      <comp:port metaid="BW_port" sboTerm="SBO:0000599" id="BW_port" name="Port of BW" comp:idRef="BW"/>
+      <comp:port metaid="f_renal_function_port" sboTerm="SBO:0000599" id="f_renal_function_port" name="Port of f_renal_function" comp:idRef="f_renal_function"/>
+      <comp:port metaid="GFR_body_port" sboTerm="SBO:0000599" id="GFR_body_port" name="Port of GFR_body" comp:idRef="GFR_body"/>
+      <comp:port metaid="Vki_body_port" sboTerm="SBO:0000599" id="Vki_body_port" name="Port of Vki_body" comp:idRef="Vki_body"/>
+      <comp:port metaid="C_hctz_port" sboTerm="SBO:0000599" id="C_hctz_port" name="Port of C_hctz" comp:idRef="C_hctz"/>
+      <comp:port metaid="R_hctz_port" sboTerm="SBO:0000599" id="R_hctz_port" name="Port of R_hctz" comp:idRef="R_hctz"/>
+      <comp:port metaid="GFR_base_body_port" sboTerm="SBO:0000599" id="GFR_base_body_port" name="Port of GFR_base_body" comp:idRef="GFR_base_body"/>
     </comp:listOfPorts>
   </model>
 </sbml>

@@ -1,13 +1,13 @@
 {
   "experiment_id": "Williams1982",
   "engine": "core",
-  "base_path": "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz",
+  "base_path": "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz",
   "data_path": [
-    "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/data/hydrochlorothiazide",
-    "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/data/lisinopril",
-    "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/data/enalapril",
-    "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/data/aliskiren",
-    "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/data/canagliflozin"
+    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/hydrochlorothiazide",
+    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/lisinopril",
+    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/enalapril",
+    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/aliskiren",
+    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/canagliflozin"
   ],
   "models": {
     "model": {
@@ -16,8 +16,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
-        "path": "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
+        "source": "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
+        "path": "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -4559,6 +4559,7 @@
       "width": null,
       "height": null,
       "settings": {},
+      "caption": "HCTZ excretion\nurine [nmol/min], diuresis [ml/h], Sodium excretion\n [mmol/h], Chloride excretion\n [mmol/h], HCTZ urine (collection) [\u03bcmol] and 3 other quantities over time [h] in 8 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data.",
       "subplots": [
         {
           "sid": null,
@@ -4682,7 +4683,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig2__plot0_band1",
@@ -4700,7 +4702,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               }
             ],
             "rules": [],
@@ -4833,7 +4836,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig2__plot1_band1",
@@ -4851,7 +4855,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               }
             ],
             "rules": [],
@@ -4984,7 +4989,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig2__plot2_band1",
@@ -5002,7 +5008,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               }
             ],
             "rules": [],
@@ -5135,7 +5142,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig2__plot3_band1",
@@ -5153,7 +5161,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               }
             ],
             "rules": [],
@@ -5286,7 +5295,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig2__plot4_band1",
@@ -5304,7 +5314,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               }
             ],
             "rules": [],
@@ -5437,7 +5448,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig2__plot5_band1",
@@ -5455,7 +5467,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               }
             ],
             "rules": [],
@@ -5588,7 +5601,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig2__plot6_band1",
@@ -5606,7 +5620,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               }
             ],
             "rules": [],
@@ -5739,7 +5754,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig2__plot7_band1",
@@ -5757,7 +5773,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               }
             ],
             "rules": [],
@@ -5779,6 +5796,7 @@
       "width": null,
       "height": null,
       "settings": {},
+      "caption": "Sodium excretion\n [mmol/h] and diuresis [ml/h] over HCTZ urine\n [\u03bcM] in 2 panels. Lines are the simulations of the model and markers the measured data.",
       "subplots": [
         {
           "sid": null,
@@ -19755,6 +19773,7 @@
       "width": null,
       "height": null,
       "settings": {},
+      "caption": "Diuresis [ml/h], Sodium excretion\n [mmol/h] and Chloride excretion\n [mmol/h] over HCTZ excretion\nurine [nmol/min] in 3 panels. Lines are the simulations of the model and markers the measured data.",
       "subplots": [
         {
           "sid": null,

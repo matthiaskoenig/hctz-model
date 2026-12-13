@@ -134,6 +134,22 @@ tr.total td { font-weight: 650; border-top: 2px solid var(--line); }
   z-index: 20; pointer-events: none;
 }
 .hint:hover::after, .hint:focus::after { opacity: 1; visibility: visible; }
+/* a table wider than its card, e.g. the metrics with a column per criterion,
+   scrolls inside the card and not out of it; the tooltips of its header open
+   downwards, into the table, since the card clips what leaves it */
+.card.scroll { overflow-x: auto; }
+/* a shadow at an edge the table continues past, since an overlay scrollbar
+   shows nothing until the table is scrolled: the covers in the colour of the
+   card move with the table and hide a shadow at the edge it ends at */
+.card.scroll {
+  background:
+    linear-gradient(to right, var(--bg-card) 30%, transparent) left / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--bg-card) 30%, transparent) right / 40px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 14%), transparent) left / 14px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 14%), transparent) right / 14px 100% no-repeat scroll,
+    var(--bg-card);
+}
+.card.scroll th .hint::after { bottom: auto; top: calc(100% + 8px); }
 /* a tooltip of the last columns would leave the page */
 td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; transform: none; }
 /* on a phone a wide table scrolls inside its card and not the page; the
@@ -704,7 +720,7 @@ td.status .soft { font-size: 12.5px; }
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Numerical code verification</b><br><span class="soft">sbmlsim simulates with its engine sbmlsim-core, which passes 1754 of the 1789 timecourse cases of the SBML Test Suite (the others have a fast reaction, which it does not simulate), and runs the PEtab test suite; the agreement of the simulations of the model with other simulators is its agreement report of sbmlsim-compare (https://github.com/matthiaskoenig/sbmlsim-compare). Mass balance of 5 cases, largest deviation 2.7e-15 at male IVDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 5.2e-31 at male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 4.9e-15 at male: FLUID__cl: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.</span></td>
+          <td><b class="factor">Numerical code verification</b><br><span class="soft">sbmlsim simulates with its engine sbmlsim-core, which passes 1754 of the 1789 timecourse cases of the SBML Test Suite (the others have a fast reaction, which it does not simulate), and runs the PEtab test suite; the agreement of the simulations of the model with other simulators is its agreement report of sbmlsim-compare (https://github.com/matthiaskoenig/sbmlsim-compare). Mass balance of 5 cases, largest deviation 3.9e-15 at male SOLDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 5.2e-31 at male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 4.9e-15 at male: FLUID__cl: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
@@ -716,7 +732,7 @@ td.status .soft { font-size: 12.5px; }
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Use error</b><br><span class="soft">The variants are valid SBML with consistent units and the 688 decisive predictions are finite: passed. Dose states of the model of 1 case: passed. Plausibility of the values of 495 cases: passed.</span></td>
+          <td><b class="factor">Use error</b><br><span class="soft">The variants are valid SBML with consistent units and the 688 decisive predictions are finite: passed. Dose states of the model of 1 case: passed. Plausibility of the values of 499 cases: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state not_assessed">not assessed</span><br><span class="soft">in step 3</span></td>
@@ -1032,7 +1048,7 @@ td.status .soft { font-size: 12.5px; }
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Numerical code verification</b><br><span class="soft">sbmlsim simulates with its engine sbmlsim-core, which passes 1754 of the 1789 timecourse cases of the SBML Test Suite (the others have a fast reaction, which it does not simulate), and runs the PEtab test suite; the agreement of the simulations of the model with other simulators is its agreement report of sbmlsim-compare (https://github.com/matthiaskoenig/sbmlsim-compare). Mass balance of 5 cases, largest deviation 2.7e-15 at male IVDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 5.2e-31 at male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 4.9e-15 at male: FLUID__cl: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.</span></td>
+          <td><b class="factor">Numerical code verification</b><br><span class="soft">sbmlsim simulates with its engine sbmlsim-core, which passes 1754 of the 1789 timecourse cases of the SBML Test Suite (the others have a fast reaction, which it does not simulate), and runs the PEtab test suite; the agreement of the simulations of the model with other simulators is its agreement report of sbmlsim-compare (https://github.com/matthiaskoenig/sbmlsim-compare). Mass balance of 5 cases, largest deviation 3.9e-15 at male SOLDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 5.2e-31 at male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 4.9e-15 at male: FLUID__cl: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
@@ -1044,7 +1060,7 @@ td.status .soft { font-size: 12.5px; }
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Use error</b><br><span class="soft">The variants are valid SBML with consistent units and the 66 decisive predictions are finite: passed. Dose states of the model of 1 case: passed. Plausibility of the values of 495 cases: passed.</span></td>
+          <td><b class="factor">Use error</b><br><span class="soft">The variants are valid SBML with consistent units and the 66 decisive predictions are finite: passed. Dose states of the model of 1 case: passed. Plausibility of the values of 499 cases: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state not_assessed">not assessed</span><br><span class="soft">in step 3</span></td>
@@ -1363,7 +1379,7 @@ td.status .soft { font-size: 12.5px; }
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Numerical code verification</b><br><span class="soft">sbmlsim simulates with its engine sbmlsim-core, which passes 1754 of the 1789 timecourse cases of the SBML Test Suite (the others have a fast reaction, which it does not simulate), and runs the PEtab test suite; the agreement of the simulations of the model with other simulators is its agreement report of sbmlsim-compare (https://github.com/matthiaskoenig/sbmlsim-compare). Mass balance of 5 cases, largest deviation 2.7e-15 at male IVDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 5.2e-31 at male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 4.9e-15 at male: FLUID__cl: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.</span></td>
+          <td><b class="factor">Numerical code verification</b><br><span class="soft">sbmlsim simulates with its engine sbmlsim-core, which passes 1754 of the 1789 timecourse cases of the SBML Test Suite (the others have a fast reaction, which it does not simulate), and runs the PEtab test suite; the agreement of the simulations of the model with other simulators is its agreement report of sbmlsim-compare (https://github.com/matthiaskoenig/sbmlsim-compare). Mass balance of 5 cases, largest deviation 3.9e-15 at male SOLDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 5.2e-31 at male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 4.9e-15 at male: FLUID__cl: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
@@ -1375,7 +1391,7 @@ td.status .soft { font-size: 12.5px; }
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Use error</b><br><span class="soft">The variants are valid SBML with consistent units and the 10 decisive predictions are finite: passed. Dose states of the model of 1 case: passed. Plausibility of the values of 495 cases: passed.</span></td>
+          <td><b class="factor">Use error</b><br><span class="soft">The variants are valid SBML with consistent units and the 10 decisive predictions are finite: passed. Dose states of the model of 1 case: passed. Plausibility of the values of 499 cases: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state not_assessed">not assessed</span><br><span class="soft">in step 3</span></td>
@@ -1674,7 +1690,7 @@ td.status .soft { font-size: 12.5px; }
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Numerical code verification</b><br><span class="soft">sbmlsim simulates with its engine sbmlsim-core, which passes 1754 of the 1789 timecourse cases of the SBML Test Suite (the others have a fast reaction, which it does not simulate), and runs the PEtab test suite; the agreement of the simulations of the model with other simulators is its agreement report of sbmlsim-compare (https://github.com/matthiaskoenig/sbmlsim-compare). Mass balance of 5 cases, largest deviation 2.7e-15 at male IVDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 5.2e-31 at male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 4.9e-15 at male: FLUID__cl: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.</span></td>
+          <td><b class="factor">Numerical code verification</b><br><span class="soft">sbmlsim simulates with its engine sbmlsim-core, which passes 1754 of the 1789 timecourse cases of the SBML Test Suite (the others have a fast reaction, which it does not simulate), and runs the PEtab test suite; the agreement of the simulations of the model with other simulators is its agreement report of sbmlsim-compare (https://github.com/matthiaskoenig/sbmlsim-compare). Mass balance of 5 cases, largest deviation 3.9e-15 at male SOLDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 5.2e-31 at male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 4.9e-15 at male: FLUID__cl: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
@@ -1686,7 +1702,7 @@ td.status .soft { font-size: 12.5px; }
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Use error</b><br><span class="soft">The variants are valid SBML with consistent units and the 117 decisive predictions are finite: passed. Dose states of the model of 1 case: passed. Plausibility of the values of 495 cases: passed.</span></td>
+          <td><b class="factor">Use error</b><br><span class="soft">The variants are valid SBML with consistent units and the 117 decisive predictions are finite: passed. Dose states of the model of 1 case: passed. Plausibility of the values of 499 cases: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state not_assessed">not assessed</span><br><span class="soft">in step 3</span></td>
@@ -1975,7 +1991,7 @@ td.status .soft { font-size: 12.5px; }
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Numerical code verification</b><br><span class="soft">sbmlsim simulates with its engine sbmlsim-core, which passes 1754 of the 1789 timecourse cases of the SBML Test Suite (the others have a fast reaction, which it does not simulate), and runs the PEtab test suite; the agreement of the simulations of the model with other simulators is its agreement report of sbmlsim-compare (https://github.com/matthiaskoenig/sbmlsim-compare). Mass balance of 5 cases, largest deviation 2.7e-15 at male IVDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 5.2e-31 at male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 4.9e-15 at male: FLUID__cl: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.</span></td>
+          <td><b class="factor">Numerical code verification</b><br><span class="soft">sbmlsim simulates with its engine sbmlsim-core, which passes 1754 of the 1789 timecourse cases of the SBML Test Suite (the others have a fast reaction, which it does not simulate), and runs the PEtab test suite; the agreement of the simulations of the model with other simulators is its agreement report of sbmlsim-compare (https://github.com/matthiaskoenig/sbmlsim-compare). Mass balance of 5 cases, largest deviation 3.9e-15 at male SOLDOSE_hctz: passed. Non-negativity of 64 cases, largest deviation 5.2e-31 at male PODOSE_hctz small twice at 0: GU__Asolid_ile2_hctz: passed. Zero dose of 58 cases, largest deviation 0: passed. Steady state of 65 cases, largest deviation 4.9e-15 at male: FLUID__cl: passed. Superposition of 4 cases, largest deviation 3.2e-09 at male IVDOSE_hctz two doses: MU__Cti_hctz: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
@@ -1987,7 +2003,7 @@ td.status .soft { font-size: 12.5px; }
         </tr>
         <tr>
           <td class="status"><span class="state assessed">assessed</span></td>
-          <td><b class="factor">Use error</b><br><span class="soft">The variants are valid SBML with consistent units and the 2 decisive predictions are finite: passed. Dose states of the model of 1 case: passed. Plausibility of the values of 495 cases: passed.</span></td>
+          <td><b class="factor">Use error</b><br><span class="soft">The variants are valid SBML with consistent units and the 2 decisive predictions are finite: passed. Dose states of the model of 1 case: passed. Plausibility of the values of 499 cases: passed.</span></td>
         </tr>
         <tr>
           <td class="status"><span class="state not_assessed">not assessed</span><br><span class="soft">in step 3</span></td>
@@ -2124,8 +2140,8 @@ td.status .soft { font-size: 12.5px; }
         <td class="named">mass balance<br><span class="soft">The amounts of the substances, of their sinks and doses change by the infusion and the flows of the reactions which read no dose alone, at most 1e-06 of the largest term.</span></td>
         <td class="mono">numerical_code_verification</td>
         <td class="num">5</td>
-        <td class="num">2.69e-15</td>
-        <td class="mono wrap">male IVDOSE_hctz</td>
+        <td class="num">3.92e-15</td>
+        <td class="mono wrap">male SOLDOSE_hctz</td>
         <td><span class="state passed">passed</span></td>
       </tr>
       <tr>
@@ -2163,7 +2179,7 @@ td.status .soft { font-size: 12.5px; }
       <tr>
         <td class="named">plausibility of the values<br><span class="soft">The initial state has finite values, positive compartments and species which are not negative, and no fitted value lies within 0.001 of the range of a bound.</span></td>
         <td class="mono">use_error</td>
-        <td class="num">495</td>
+        <td class="num">499</td>
         <td class="num"></td>
         <td class="mono wrap"></td>
         <td><span class="state passed">passed</span></td>
@@ -2190,28 +2206,28 @@ td.status .soft { font-size: 12.5px; }
       <td class="mono">IVDOSE_hctz</td>
       <td class="num">0.0336</td>
       <td class="mono wrap">body 0.0262, urine 0.974</td>
-      <td class="num">2.69e-15</td>
+      <td class="num">3.51e-15</td>
     </tr>
     <tr>
       <td>male</td>
       <td class="mono">Ri_hctz</td>
       <td class="num">0.0336</td>
       <td class="mono wrap">body 0.0266, urine 0.973</td>
-      <td class="num">4.13e-16</td>
+      <td class="num">1.24e-15</td>
     </tr>
     <tr>
       <td>male</td>
       <td class="mono">PODOSE_hctz</td>
       <td class="num">0.0336</td>
       <td class="mono wrap">body 0.0889, urine 0.642, feces 0.269</td>
-      <td class="num">4.13e-16</td>
+      <td class="num">1.86e-15</td>
     </tr>
     <tr>
       <td>male</td>
       <td class="mono">SOLDOSE_hctz</td>
       <td class="num">0.0336</td>
       <td class="mono wrap">body 0.0812, urine 0.684, feces 0.235</td>
-      <td class="num">2.07e-15</td>
+      <td class="num">3.92e-15</td>
     </tr>
     </tbody>
   </table>
@@ -2482,12 +2498,12 @@ td.status .soft { font-size: 12.5px; }
       <dt>title</dt><dd>HCTZ PBPK/PD model</dd>
       <dt>adopted fits</dt><dd class="mono">PK_20261125_173251__e3e47
 PD_20261125_184142__0bd7f</dd>
-      <dt>sbmlsim</dt><dd class="mono">0.66.0</dd>
-      <dt>sbmlutils</dt><dd class="mono">0.19.1</dd>
-      <dt>sbmlsim-core</dt><dd class="mono">0.64.0</dd>
-      <dt>pkpdsim</dt><dd class="mono">0.58.0</dd>
+      <dt>sbmlsim</dt><dd class="mono">0.77.0</dd>
+      <dt>sbmlutils</dt><dd class="mono">0.23.0</dd>
+      <dt>sbmlsim-core</dt><dd class="mono">0.87.0</dd>
+      <dt>pkpdsim</dt><dd class="mono">0.66.0</dd>
       <dt>commit</dt><dd class="mono">b5b423281d768f1c93cc0c3afd1429307144cd35</dd>
-      <dt>date</dt><dd class="mono">2026-12-02T19:43:20+01:00</dd>
+      <dt>date</dt><dd class="mono">2026-12-13T12:44:09+01:00</dd>
       <dt>lock</dt><dd><span class="soft">the declaration has no lock</span></dd>
     </dl>
   </div>
@@ -2495,7 +2511,7 @@ PD_20261125_184142__0bd7f</dd>
 </main>
 
 <footer>
-created by sbmlsim 0.66.0 on 2026-12-02T19:43:20+01:00</footer>
+created by sbmlsim 0.77.0 on 2026-12-13T12:44:09+01:00</footer>
 
 <div id="lightbox"></div>
 

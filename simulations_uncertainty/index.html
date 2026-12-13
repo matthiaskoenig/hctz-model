@@ -134,6 +134,22 @@ tr.total td { font-weight: 650; border-top: 2px solid var(--line); }
   z-index: 20; pointer-events: none;
 }
 .hint:hover::after, .hint:focus::after { opacity: 1; visibility: visible; }
+/* a table wider than its card, e.g. the metrics with a column per criterion,
+   scrolls inside the card and not out of it; the tooltips of its header open
+   downwards, into the table, since the card clips what leaves it */
+.card.scroll { overflow-x: auto; }
+/* a shadow at an edge the table continues past, since an overlay scrollbar
+   shows nothing until the table is scrolled: the covers in the colour of the
+   card move with the table and hide a shadow at the edge it ends at */
+.card.scroll {
+  background:
+    linear-gradient(to right, var(--bg-card) 30%, transparent) left / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--bg-card) 30%, transparent) right / 40px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 14%), transparent) left / 14px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 14%), transparent) right / 14px 100% no-repeat scroll,
+    var(--bg-card);
+}
+.card.scroll th .hint::after { bottom: auto; top: calc(100% + 8px); }
 /* a tooltip of the last columns would leave the page */
 td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; transform: none; }
 /* on a phone a wide table scrolls inside its card and not the page; the
@@ -188,9 +204,13 @@ pre.code {
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* the figures of an experiment are thumbnails of one height, a click opens
-     a figure in full size */
-  #experiments figure img { height: 220px; object-fit: contain; }
+  /* the figures of an experiment one below the other in their own size, at
+     most the width of the page, so the legend entries and the points of an
+     interactive figure are read and hit as on the page of the experiment */
+  #experiments .grid { grid-template-columns: minmax(0, 1fr); }
+  #experiments figure img, #experiments figure svg {
+    width: auto; max-width: 100%; height: auto; display: block; margin: 0 auto;
+  }
   .chip[data-kind="passed"][aria-pressed="true"] { background: var(--training); }
   .chip[data-kind="failed"][aria-pressed="true"] { background: var(--outlier); }
 </style>
@@ -224,31 +244,22 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">6 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Anderson1961/Anderson1961_cardiac_urine.svg" alt="cardiac_urine">
-        <figcaption>cardiac_urine</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Anderson1961/Anderson1961_hepatic_urine.svg" alt="hepatic_urine">
-        <figcaption>hepatic_urine</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Anderson1961/Anderson1961_renal_urine.svg" alt="renal_urine">
-        <figcaption>renal_urine</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Anderson1961/Anderson1961_cardiac_plasma.svg" alt="cardiac_plasma">
-        <figcaption>cardiac_plasma</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Anderson1961/Anderson1961_hepatic_plasma.svg" alt="hepatic_plasma">
-        <figcaption>hepatic_plasma</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Anderson1961/Anderson1961_renal_plasma.svg" alt="renal_plasma">
-        <figcaption>renal_plasma</figcaption>
-      </figure>
-    </div>
+<figure data-figure="cardiac_urine" data-figure-spec-src="Anderson1961/Anderson1961_cardiac_urine.spec.js">
+  <img loading="lazy" src="Anderson1961/Anderson1961_cardiac_urine.svg" alt="cardiac_urine">
+        <figcaption><span class="mono">cardiac_urine</span>: HCTZ urine
+ [μmol] over time [h] in 2 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure><figure data-figure="hepatic_urine" data-figure-spec-src="Anderson1961/Anderson1961_hepatic_urine.spec.js">
+  <img loading="lazy" src="Anderson1961/Anderson1961_hepatic_urine.svg" alt="hepatic_urine">
+        <figcaption><span class="mono">hepatic_urine</span>: HCTZ urine
+ [μmol] over time [h] in 2 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure><figure data-figure="renal_urine" data-figure-spec-src="Anderson1961/Anderson1961_renal_urine.spec.js">
+  <img loading="lazy" src="Anderson1961/Anderson1961_renal_urine.svg" alt="renal_urine">
+        <figcaption><span class="mono">renal_urine</span>: HCTZ urine
+ [μmol] over time [h] in 2 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure><figure data-figure="cardiac_plasma" data-figure-spec-src="Anderson1961/Anderson1961_cardiac_plasma.spec.js">
+  <img loading="lazy" src="Anderson1961/Anderson1961_cardiac_plasma.svg" alt="cardiac_plasma">
+        <figcaption><span class="mono">cardiac_plasma</span>: HCTZ [μM] over time [h] in 2 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data.</figcaption></figure><figure data-figure="hepatic_plasma" data-figure-spec-src="Anderson1961/Anderson1961_hepatic_plasma.spec.js">
+  <img loading="lazy" src="Anderson1961/Anderson1961_hepatic_plasma.svg" alt="hepatic_plasma">
+        <figcaption><span class="mono">hepatic_plasma</span>: HCTZ [μM] over time [h] in 2 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data.</figcaption></figure><figure data-figure="renal_plasma" data-figure-spec-src="Anderson1961/Anderson1961_renal_plasma.spec.js">
+  <img loading="lazy" src="Anderson1961/Anderson1961_renal_plasma.svg" alt="renal_plasma">
+        <figcaption><span class="mono">renal_plasma</span>: HCTZ [μM] over time [h] in 2 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -256,11 +267,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Azumaya1990/Azumaya1990_Fig3.svg" alt="Fig3">
-        <figcaption>Fig3</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig3" data-figure-spec-src="Azumaya1990/Azumaya1990_Fig3.spec.js">
+  <img loading="lazy" src="Azumaya1990/Azumaya1990_Fig3.svg" alt="Fig3">
+        <figcaption><span class="mono">Fig3</span>: HCTZ [μM] over time [h]. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -268,11 +277,11 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Barbhaiya1982/Barbhaiya1982_Fig1_5.svg" alt="Fig1_5">
-        <figcaption>Fig1_5</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1_5" data-figure-spec-src="Barbhaiya1982/Barbhaiya1982_Fig1_5.spec.js">
+  <img loading="lazy" src="Barbhaiya1982/Barbhaiya1982_Fig1_5.svg" alt="Fig1_5">
+        <figcaption><span class="mono">Fig1_5</span>: HCTZ [μM], HCTZ excretion
+urine [nmol/min], HCTZ urine
+ [μmol] and HCTZ urine (collection) [μmol] over time [h] in 4 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -280,11 +289,10 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Barbhaiya1982a/Barbhaiya1982a_Tab_1___2.svg" alt="Tab_1___2">
-        <figcaption>Tab_1___2</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Tab_1___2" data-figure-spec-src="Barbhaiya1982a/Barbhaiya1982a_Tab_1___2.spec.js">
+  <img loading="lazy" src="Barbhaiya1982a/Barbhaiya1982a_Tab_1___2.svg" alt="Tab_1___2">
+        <figcaption><span class="mono">Tab_1___2</span>: HCTZ [μM] and HCTZ urine
+ [μmol] over time [h] in 2 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -292,19 +300,16 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">3 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Beermann1976/Beermann1976_Tab1.svg" alt="Tab1">
-        <figcaption>Tab1</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Beermann1976/Beermann1976_Fig2.svg" alt="Fig2">
-        <figcaption>Fig2</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Beermann1976/Beermann1976_Fig3.svg" alt="Fig3">
-        <figcaption>Fig3</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Tab1" data-figure-spec-src="Beermann1976/Beermann1976_Tab1.spec.js">
+  <img loading="lazy" src="Beermann1976/Beermann1976_Tab1.svg" alt="Tab1">
+        <figcaption><span class="mono">Tab1</span>: HCTZ urine
+ [μmol] and HCTZ feces
+ [μmol] over time [h] in 4 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data.</figcaption></figure><figure data-figure="Fig2" data-figure-spec-src="Beermann1976/Beermann1976_Fig2.spec.js">
+  <img loading="lazy" src="Beermann1976/Beermann1976_Fig2.svg" alt="Fig2">
+        <figcaption><span class="mono">Fig2</span>: HCTZ [μM] and HCTZ excretion
+urine [nmol/min] over time [h] in 2 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data.</figcaption></figure><figure data-figure="Fig3" data-figure-spec-src="Beermann1976/Beermann1976_Fig3.spec.js">
+  <img loading="lazy" src="Beermann1976/Beermann1976_Fig3.svg" alt="Fig3">
+        <figcaption><span class="mono">Fig3</span>: HCTZ [μM] over time [h]. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -312,19 +317,15 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">3 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Beermann1977a/Beermann1977a_Fig1_2.svg" alt="Fig1_2">
-        <figcaption>Fig1_2</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Beermann1977a/Beermann1977a_Fig5tc.svg" alt="Fig5tc">
-        <figcaption>Fig5tc</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Beermann1977a/Beermann1977a_Tab4.svg" alt="Tab4">
-        <figcaption>Tab4</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1_2" data-figure-spec-src="Beermann1977a/Beermann1977a_Fig1_2.spec.js">
+  <img loading="lazy" src="Beermann1977a/Beermann1977a_Fig1_2.svg" alt="Fig1_2">
+        <figcaption><span class="mono">Fig1_2</span>: HCTZ [μM], HCTZ excretion
+urine [nmol/min] and HCTZ urine (collection) [μmol] over time [h] in 3 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data.</figcaption></figure><figure data-figure="Fig5tc" data-figure-spec-src="Beermann1977a/Beermann1977a_Fig5tc.spec.js">
+  <img loading="lazy" src="Beermann1977a/Beermann1977a_Fig5tc.svg" alt="Fig5tc">
+        <figcaption><span class="mono">Fig5tc</span>: Urine volume [ml] and Sodium urine [mmol] over time [h] in 2 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure><figure data-figure="Tab4" data-figure-spec-src="Beermann1977a/Beermann1977a_Tab4.spec.js">
+  <img loading="lazy" src="Beermann1977a/Beermann1977a_Tab4.svg" alt="Tab4">
+        <figcaption><span class="mono">Tab4</span>: HCTZ urine
+ [μmol] over time [h]. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -332,15 +333,12 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">2 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Beermann1979/Beermann1979_Fig1.svg" alt="Fig1">
-        <figcaption>Fig1</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Beermann1979/Beermann1979_Tab3.svg" alt="Tab3">
-        <figcaption>Tab3</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1" data-figure-spec-src="Beermann1979/Beermann1979_Fig1.spec.js">
+  <img loading="lazy" src="Beermann1979/Beermann1979_Fig1.svg" alt="Fig1">
+        <figcaption><span class="mono">Fig1</span>: HCTZ [μM] over time [h]. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data.</figcaption></figure><figure data-figure="Tab3" data-figure-spec-src="Beermann1979/Beermann1979_Tab3.spec.js">
+  <img loading="lazy" src="Beermann1979/Beermann1979_Tab3.svg" alt="Tab3">
+        <figcaption><span class="mono">Tab3</span>: HCTZ urine
+ [μmol] over time [h]. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -348,11 +346,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Devineni2014/Devineni2014_Fig3.svg" alt="Fig3">
-        <figcaption>Fig3</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig3" data-figure-spec-src="Devineni2014/Devineni2014_Fig3.spec.js">
+  <img loading="lazy" src="Devineni2014/Devineni2014_Fig3.svg" alt="Fig3">
+        <figcaption><span class="mono">Fig3</span>: HCTZ [μM] over time [h]. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -360,11 +356,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Giudicelli1987/Giudicelli1987_Fig3.svg" alt="Fig3">
-        <figcaption>Fig3</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig3" data-figure-spec-src="Giudicelli1987/Giudicelli1987_Fig3.spec.js">
+  <img loading="lazy" src="Giudicelli1987/Giudicelli1987_Fig3.svg" alt="Fig3">
+        <figcaption><span class="mono">Fig3</span>: HCTZ [μM] over time [h] in 2 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -372,11 +366,10 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Heise2015/Heise2015_Fig3___Tab3.svg" alt="Fig3___Tab3">
-        <figcaption>Fig3___Tab3</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig3___Tab3" data-figure-spec-src="Heise2015/Heise2015_Fig3___Tab3.spec.js">
+  <img loading="lazy" src="Heise2015/Heise2015_Fig3___Tab3.svg" alt="Fig3___Tab3">
+        <figcaption><span class="mono">Fig3___Tab3</span>: HCTZ [μM] and HCTZ urine
+ [μmol] over time [h] in 2 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -384,11 +377,10 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Howes1991/Howes1991_Fig1___Tab2.svg" alt="Fig1___Tab2">
-        <figcaption>Fig1___Tab2</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1___Tab2" data-figure-spec-src="Howes1991/Howes1991_Fig1___Tab2.spec.js">
+  <img loading="lazy" src="Howes1991/Howes1991_Fig1___Tab2.svg" alt="Fig1___Tab2">
+        <figcaption><span class="mono">Fig1___Tab2</span>: HCTZ [μM] and HCTZ urine
+ [μmol] over time [h] in 2 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -396,11 +388,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Hsiao2015/Hsiao2015_Fig1.svg" alt="Fig1">
-        <figcaption>Fig1</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1" data-figure-spec-src="Hsiao2015/Hsiao2015_Fig1.spec.js">
+  <img loading="lazy" src="Hsiao2015/Hsiao2015_Fig1.svg" alt="Fig1">
+        <figcaption><span class="mono">Fig1</span>: HCTZ [μM] over time [h]. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -408,11 +398,10 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Hunninghake1986/Hunninghake1986_Fig1_2_3.svg" alt="Fig1_2_3">
-        <figcaption>Fig1_2_3</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1_2_3" data-figure-spec-src="Hunninghake1986/Hunninghake1986_Fig1_2_3.spec.js">
+  <img loading="lazy" src="Hunninghake1986/Hunninghake1986_Fig1_2_3.svg" alt="Fig1_2_3">
+        <figcaption><span class="mono">Fig1_2_3</span>: HCTZ [μM] and HCTZ urine
+ [μmol] over time [h] in 2 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -420,19 +409,16 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">3 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Jeon2012/Jeon2012_Fig3_Tab2.svg" alt="Fig3_Tab2">
-        <figcaption>Fig3_Tab2</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Jeon2012/Jeon2012_Fig_4.svg" alt="Fig_4">
-        <figcaption>Fig_4</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Jeon2012/Jeon2012_Fig_6.svg" alt="Fig_6">
-        <figcaption>Fig_6</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig3_Tab2" data-figure-spec-src="Jeon2012/Jeon2012_Fig3_Tab2.spec.js">
+  <img loading="lazy" src="Jeon2012/Jeon2012_Fig3_Tab2.svg" alt="Fig3_Tab2">
+        <figcaption><span class="mono">Fig3_Tab2</span>: HCTZ [μM] and HCTZ urine
+ [μmol] over time [h] in 2 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure><figure data-figure="Fig_4" data-figure-spec-src="Jeon2012/Jeon2012_Fig_4.spec.js">
+  <img loading="lazy" src="Jeon2012/Jeon2012_Fig_4.svg" alt="Fig_4">
+        <figcaption><span class="mono">Fig_4</span>: Urine volume (collection) [l] over time [h]. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure><figure data-figure="Fig_6" data-figure-spec-src="Jeon2012/Jeon2012_Fig_6.spec.js">
+  <img loading="lazy" src="Jeon2012/Jeon2012_Fig_6.svg" alt="Fig_6">
+        <figcaption><span class="mono">Fig_6</span>: Blood pressure systolic
+ [mmHg] and blood pressure diastolic
+ [mmHg] over time [h] in 2 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -440,15 +426,12 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">2 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Jordo1979/Jordo1979_Fig1_2.svg" alt="Fig1_2">
-        <figcaption>Fig1_2</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Jordo1979/Jordo1979_Tab2.svg" alt="Tab2">
-        <figcaption>Tab2</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1_2" data-figure-spec-src="Jordo1979/Jordo1979_Fig1_2.spec.js">
+  <img loading="lazy" src="Jordo1979/Jordo1979_Fig1_2.svg" alt="Fig1_2">
+        <figcaption><span class="mono">Fig1_2</span>: HCTZ [μM] over time [h]. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure><figure data-figure="Tab2" data-figure-spec-src="Jordo1979/Jordo1979_Tab2.spec.js">
+  <img loading="lazy" src="Jordo1979/Jordo1979_Tab2.svg" alt="Tab2">
+        <figcaption><span class="mono">Tab2</span>: HCTZ urine
+ [μmol] over time [h] in 2 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -456,15 +439,14 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">2 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Knauf1995/Knauf1995_Fig1_2.svg" alt="Fig1_2">
-        <figcaption>Fig1_2</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Knauf1995/Knauf1995_Fig3.svg" alt="Fig3">
-        <figcaption>Fig3</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1_2" data-figure-spec-src="Knauf1995/Knauf1995_Fig1_2.spec.js">
+  <img loading="lazy" src="Knauf1995/Knauf1995_Fig1_2.svg" alt="Fig1_2">
+        <figcaption><span class="mono">Fig1_2</span>: Sodium urine [mmol] and Sodium excretion
+ [mmol/h] over time [h] in 2 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data.</figcaption></figure><figure data-figure="Fig3" data-figure-spec-src="Knauf1995/Knauf1995_Fig3.spec.js">
+  <img loading="lazy" src="Knauf1995/Knauf1995_Fig3.svg" alt="Fig3">
+        <figcaption><span class="mono">Fig3</span>: Net sodium
+urine 0-12 hr [mmol] and Net chloride
+urine 0-12 hr [mmol] over Renal function (GFR / 125 ml/min) [-] in 2 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -472,11 +454,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Koytchev2004/Koytchev2004_Fig_2.svg" alt="Fig_2">
-        <figcaption>Fig_2</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig_2" data-figure-spec-src="Koytchev2004/Koytchev2004_Fig_2.spec.js">
+  <img loading="lazy" src="Koytchev2004/Koytchev2004_Fig_2.svg" alt="Fig_2">
+        <figcaption><span class="mono">Fig_2</span>: HCTZ [μM] over time [h]. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -484,11 +464,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Niemeyer1983/Niemeyer1983_Fig1.svg" alt="Fig1">
-        <figcaption>Fig1</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1" data-figure-spec-src="Niemeyer1983/Niemeyer1983_Fig1.spec.js">
+  <img loading="lazy" src="Niemeyer1983/Niemeyer1983_Fig1.svg" alt="Fig1">
+        <figcaption><span class="mono">Fig1</span>: HCTZ [μM] over time [h]. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -496,11 +474,12 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Nilsen1989/Nilsen1989_Fig4_5.svg" alt="Fig4_5">
-        <figcaption>Fig4_5</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig4_5" data-figure-spec-src="Nilsen1989/Nilsen1989_Fig4_5.spec.js">
+  <img loading="lazy" src="Nilsen1989/Nilsen1989_Fig4_5.svg" alt="Fig4_5">
+        <figcaption><span class="mono">Fig4_5</span>: HCTZ excretion
+urine [nmol/min], Sodium excretion
+ [mmol/h] and Sodium urine (collection) [mmol] over time [h] and HCTZ excretion
+urine [nmol/min] in 4 panels. Lines are the simulations of the model, bands the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -508,11 +487,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Niopas2004/Niopas2004_Fig2.svg" alt="Fig2">
-        <figcaption>Fig2</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig2" data-figure-spec-src="Niopas2004/Niopas2004_Fig2.spec.js">
+  <img loading="lazy" src="Niopas2004/Niopas2004_Fig2.svg" alt="Fig2">
+        <figcaption><span class="mono">Fig2</span>: HCTZ [μM] over time [h]. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -520,19 +497,16 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">3 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Patel1984/Patel1984_Fig1.svg" alt="Fig1">
-        <figcaption>Fig1</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Patel1984/Patel1984_Fig2.svg" alt="Fig2">
-        <figcaption>Fig2</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Patel1984/Patel1984_Tab4.svg" alt="Tab4">
-        <figcaption>Tab4</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1" data-figure-spec-src="Patel1984/Patel1984_Fig1.spec.js">
+  <img loading="lazy" src="Patel1984/Patel1984_Fig1.svg" alt="Fig1">
+        <figcaption><span class="mono">Fig1</span>: HCTZ [μM] over time [h]. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure><figure data-figure="Fig2" data-figure-spec-src="Patel1984/Patel1984_Fig2.spec.js">
+  <img loading="lazy" src="Patel1984/Patel1984_Fig2.svg" alt="Fig2">
+        <figcaption><span class="mono">Fig2</span>: HCTZ urine
+ [μmol] over time [h]. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data.</figcaption></figure><figure data-figure="Tab4" data-figure-spec-src="Patel1984/Patel1984_Tab4.spec.js">
+  <img loading="lazy" src="Patel1984/Patel1984_Tab4.svg" alt="Tab4">
+        <figcaption><span class="mono">Tab4</span>: Sodium urine
+(net increase) [mmol] and Chloride urine
+(net increase) [mmol] over time [h] in 2 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -540,15 +514,13 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">2 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Ripley2000/Ripley2000_Tab3.svg" alt="Tab3">
-        <figcaption>Tab3</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Ripley2000/Ripley2000_Fig1_2.svg" alt="Fig1_2">
-        <figcaption>Fig1_2</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Tab3" data-figure-spec-src="Ripley2000/Ripley2000_Tab3.spec.js">
+  <img loading="lazy" src="Ripley2000/Ripley2000_Tab3.svg" alt="Tab3">
+        <figcaption><span class="mono">Tab3</span>: HCTZ urine
+ [μmol] over time [h]. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure><figure data-figure="Fig1_2" data-figure-spec-src="Ripley2000/Ripley2000_Fig1_2.spec.js">
+  <img loading="lazy" src="Ripley2000/Ripley2000_Fig1_2.svg" alt="Fig1_2">
+        <figcaption><span class="mono">Fig1_2</span>: Urine Sodium
+ [mmol] over time [h]. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -556,11 +528,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Vaidyanathan2006/Vaidyanathan2006_Fig3.svg" alt="Fig3">
-        <figcaption>Fig3</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig3" data-figure-spec-src="Vaidyanathan2006/Vaidyanathan2006_Fig3.spec.js">
+  <img loading="lazy" src="Vaidyanathan2006/Vaidyanathan2006_Fig3.svg" alt="Fig3">
+        <figcaption><span class="mono">Fig3</span>: HCTZ [μM] over time [h]. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -568,11 +538,10 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Weir1998/Weir1998_Fig2_Fig3.svg" alt="Fig2_Fig3">
-        <figcaption>Fig2_Fig3</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig2_Fig3" data-figure-spec-src="Weir1998/Weir1998_Fig2_Fig3.spec.js">
+  <img loading="lazy" src="Weir1998/Weir1998_Fig2_Fig3.svg" alt="Fig2_Fig3">
+        <figcaption><span class="mono">Fig2_Fig3</span>: HCTZ [μM] and HCTZ urine
+ [μmol] over time [h] in 2 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -580,19 +549,21 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">3 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Williams1982/Williams1982_Fig2.svg" alt="Fig2">
-        <figcaption>Fig2</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Williams1982/Williams1982_Fig3.svg" alt="Fig3">
-        <figcaption>Fig3</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Williams1982/Williams1982_Fig2ABC.svg" alt="Fig2ABC">
-        <figcaption>Fig2ABC</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig2" data-figure-spec-src="Williams1982/Williams1982_Fig2.spec.js">
+  <img loading="lazy" src="Williams1982/Williams1982_Fig2.svg" alt="Fig2">
+        <figcaption><span class="mono">Fig2</span>: HCTZ excretion
+urine [nmol/min], diuresis [ml/h], Sodium excretion
+ [mmol/h], Chloride excretion
+ [mmol/h], HCTZ urine (collection) [μmol] and 3 other quantities over time [h] in 8 panels. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data.</figcaption></figure><figure data-figure="Fig3" data-figure-spec-src="Williams1982/Williams1982_Fig3.spec.js">
+  <img loading="lazy" src="Williams1982/Williams1982_Fig3.svg" alt="Fig3">
+        <figcaption><span class="mono">Fig3</span>: Sodium excretion
+ [mmol/h] and diuresis [ml/h] over HCTZ urine
+ [μM] in 2 panels. Lines are the simulations of the model and markers the measured data.</figcaption></figure><figure data-figure="Fig2ABC" data-figure-spec-src="Williams1982/Williams1982_Fig2ABC.spec.js">
+  <img loading="lazy" src="Williams1982/Williams1982_Fig2ABC.svg" alt="Fig2ABC">
+        <figcaption><span class="mono">Fig2ABC</span>: Diuresis [ml/h], Sodium excretion
+ [mmol/h] and Chloride excretion
+ [mmol/h] over HCTZ excretion
+urine [nmol/min] in 3 panels. Lines are the simulations of the model and markers the measured data.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -600,27 +571,17 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">5 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="BloodPressureExperiment/BloodPressureExperiment_Fig_blood_pressure_Reference.svg" alt="Fig_blood_pressure_Reference">
-        <figcaption>Fig_blood_pressure_Reference</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="BloodPressureExperiment/BloodPressureExperiment_Fig_blood_pressure_Increase_H2O_uptake.svg" alt="Fig_blood_pressure_Increase_H2O_uptake">
-        <figcaption>Fig_blood_pressure_Increase_H2O_uptake</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="BloodPressureExperiment/BloodPressureExperiment_Fig_blood_pressure_Increase_diuresis_via_GFR.svg" alt="Fig_blood_pressure_Increase_diuresis_via_GFR">
-        <figcaption>Fig_blood_pressure_Increase_diuresis_via_GFR</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="BloodPressureExperiment/BloodPressureExperiment_Fig_blood_pressure_Increase_ECF.svg" alt="Fig_blood_pressure_Increase_ECF">
-        <figcaption>Fig_blood_pressure_Increase_ECF</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="BloodPressureExperiment/BloodPressureExperiment_Fig_blood_pressure_Increase_HCTZ.svg" alt="Fig_blood_pressure_Increase_HCTZ">
-        <figcaption>Fig_blood_pressure_Increase_HCTZ</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig_blood_pressure_Reference" data-figure-spec-src="BloodPressureExperiment/BloodPressureExperiment_Fig_blood_pressure_Reference.spec.js">
+  <img loading="lazy" src="BloodPressureExperiment/BloodPressureExperiment_Fig_blood_pressure_Reference.svg" alt="Fig_blood_pressure_Reference">
+        <figcaption><span class="mono">Fig_blood_pressure_Reference</span>: Extracellular fluid [l], H2O uptake [l/d], Diuresis [l/d], Urine volume [l], Blood pressure [mmHg] and 4 other quantities over time [d] in 9 panels. Lines are the simulations of the model.</figcaption></figure><figure data-figure="Fig_blood_pressure_Increase_H2O_uptake" data-figure-spec-src="BloodPressureExperiment/BloodPressureExperiment_Fig_blood_pressure_Increase_H2O_uptake.spec.js">
+  <img loading="lazy" src="BloodPressureExperiment/BloodPressureExperiment_Fig_blood_pressure_Increase_H2O_uptake.svg" alt="Fig_blood_pressure_Increase_H2O_uptake">
+        <figcaption><span class="mono">Fig_blood_pressure_Increase_H2O_uptake</span>: Extracellular fluid [l], H2O uptake [l/d], Diuresis [l/d], Urine volume [l], Blood pressure [mmHg] and 4 other quantities over time [d] in 9 panels. Lines are the simulations of the model.</figcaption></figure><figure data-figure="Fig_blood_pressure_Increase_diuresis_via_GFR" data-figure-spec-src="BloodPressureExperiment/BloodPressureExperiment_Fig_blood_pressure_Increase_diuresis_via_GFR.spec.js">
+  <img loading="lazy" src="BloodPressureExperiment/BloodPressureExperiment_Fig_blood_pressure_Increase_diuresis_via_GFR.svg" alt="Fig_blood_pressure_Increase_diuresis_via_GFR">
+        <figcaption><span class="mono">Fig_blood_pressure_Increase_diuresis_via_GFR</span>: Extracellular fluid [l], H2O uptake [l/d], Diuresis [l/d], Urine volume [l], Blood pressure [mmHg] and 4 other quantities over time [d] in 9 panels. Lines are the simulations of the model.</figcaption></figure><figure data-figure="Fig_blood_pressure_Increase_ECF" data-figure-spec-src="BloodPressureExperiment/BloodPressureExperiment_Fig_blood_pressure_Increase_ECF.spec.js">
+  <img loading="lazy" src="BloodPressureExperiment/BloodPressureExperiment_Fig_blood_pressure_Increase_ECF.svg" alt="Fig_blood_pressure_Increase_ECF">
+        <figcaption><span class="mono">Fig_blood_pressure_Increase_ECF</span>: Extracellular fluid [l], H2O uptake [l/d], Diuresis [l/d], Urine volume [l], Blood pressure [mmHg] and 4 other quantities over time [d] in 9 panels. Lines are the simulations of the model.</figcaption></figure><figure data-figure="Fig_blood_pressure_Increase_HCTZ" data-figure-spec-src="BloodPressureExperiment/BloodPressureExperiment_Fig_blood_pressure_Increase_HCTZ.spec.js">
+  <img loading="lazy" src="BloodPressureExperiment/BloodPressureExperiment_Fig_blood_pressure_Increase_HCTZ.svg" alt="Fig_blood_pressure_Increase_HCTZ">
+        <figcaption><span class="mono">Fig_blood_pressure_Increase_HCTZ</span>: Extracellular fluid [l], H2O uptake [l/d], Diuresis [l/d], Urine volume [l], Blood pressure [mmHg] and 4 other quantities over time [d] in 9 panels. Lines are the simulations of the model.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -628,19 +589,16 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">3 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_single_iv.svg" alt="Fig_hctz_single_iv">
-        <figcaption>Fig_hctz_single_iv</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_single_po.svg" alt="Fig_hctz_single_po">
-        <figcaption>Fig_hctz_single_po</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_multi_po.svg" alt="Fig_hctz_multi_po">
-        <figcaption>Fig_hctz_multi_po</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig_hctz_single_iv" data-figure-spec-src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_single_iv.spec.js">
+  <img loading="lazy" src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_single_iv.svg" alt="Fig_hctz_single_iv">
+        <figcaption><span class="mono">Fig_hctz_single_iv</span>: HCTZ [μM], Extracellular fluid [l], Sodium ECF [mM], Chloride ECF [mM], HCTZ urine
+ [μmol] and 9 other quantities over time [h] and HCTZ [μM] in 16 panels. Lines are the simulations of the model and bands the 5% to 95% quantiles of the simulations across the uncertainty.</figcaption></figure><figure data-figure="Fig_hctz_single_po" data-figure-spec-src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_single_po.spec.js">
+  <img loading="lazy" src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_single_po.svg" alt="Fig_hctz_single_po">
+        <figcaption><span class="mono">Fig_hctz_single_po</span>: HCTZ [μM], Extracellular fluid [l], Sodium ECF [mM], Chloride ECF [mM], HCTZ urine
+ [μmol] and 9 other quantities over time [h] and HCTZ [μM] in 16 panels. Lines are the simulations of the model and bands the 5% to 95% quantiles of the simulations across the uncertainty.</figcaption></figure><figure data-figure="Fig_hctz_multi_po" data-figure-spec-src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_multi_po.spec.js">
+  <img loading="lazy" src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_hctz_multi_po.svg" alt="Fig_hctz_multi_po">
+        <figcaption><span class="mono">Fig_hctz_multi_po</span>: HCTZ [μM], Extracellular fluid [l], Sodium ECF [mM], Chloride ECF [mM], HCTZ urine
+ [μmol] and 9 other quantities over time [h] and HCTZ [μM] in 16 panels. Lines are the simulations of the model and bands the 5% to 95% quantiles of the simulations across the uncertainty.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -648,55 +606,31 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">12 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_timecourse__pk__renal_scan.svg" alt="timecourse__pk__renal_scan">
-        <figcaption>timecourse__pk__renal_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_timecourse__pk__hepatic_scan.svg" alt="timecourse__pk__hepatic_scan">
-        <figcaption>timecourse__pk__hepatic_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_timecourse__pk__cardiac_scan.svg" alt="timecourse__pk__cardiac_scan">
-        <figcaption>timecourse__pk__cardiac_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_timecourse__pk__dose_scan.svg" alt="timecourse__pk__dose_scan">
-        <figcaption>timecourse__pk__dose_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_pk_renal_scan.svg" alt="pk_renal_scan">
-        <figcaption>pk_renal_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_pk_hepatic_scan.svg" alt="pk_hepatic_scan">
-        <figcaption>pk_hepatic_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_pk_cardiac_scan.svg" alt="pk_cardiac_scan">
-        <figcaption>pk_cardiac_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_pk_dose_scan.svg" alt="pk_dose_scan">
-        <figcaption>pk_dose_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_pd_renal_scan.svg" alt="pd_renal_scan">
-        <figcaption>pd_renal_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_pd_hepatic_scan.svg" alt="pd_hepatic_scan">
-        <figcaption>pd_hepatic_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_pd_cardiac_scan.svg" alt="pd_cardiac_scan">
-        <figcaption>pd_cardiac_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_pd_dose_scan.svg" alt="pd_dose_scan">
-        <figcaption>pd_dose_scan</figcaption>
-      </figure>
-    </div>
+<figure data-figure="timecourse__pk__renal_scan" data-figure-spec-src="HCTZParameterScan/HCTZParameterScan_timecourse__pk__renal_scan.spec.js">
+  <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_timecourse__pk__renal_scan.svg" alt="timecourse__pk__renal_scan">
+        <figcaption><span class="mono">timecourse__pk__renal_scan</span></figcaption></figure><figure data-figure="timecourse__pk__hepatic_scan" data-figure-spec-src="HCTZParameterScan/HCTZParameterScan_timecourse__pk__hepatic_scan.spec.js">
+  <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_timecourse__pk__hepatic_scan.svg" alt="timecourse__pk__hepatic_scan">
+        <figcaption><span class="mono">timecourse__pk__hepatic_scan</span></figcaption></figure><figure data-figure="timecourse__pk__cardiac_scan" data-figure-spec-src="HCTZParameterScan/HCTZParameterScan_timecourse__pk__cardiac_scan.spec.js">
+  <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_timecourse__pk__cardiac_scan.svg" alt="timecourse__pk__cardiac_scan">
+        <figcaption><span class="mono">timecourse__pk__cardiac_scan</span></figcaption></figure><figure data-figure="timecourse__pk__dose_scan" data-figure-spec-src="HCTZParameterScan/HCTZParameterScan_timecourse__pk__dose_scan.spec.js">
+  <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_timecourse__pk__dose_scan.svg" alt="timecourse__pk__dose_scan">
+        <figcaption><span class="mono">timecourse__pk__dose_scan</span></figcaption></figure><figure data-figure="pk_renal_scan" data-figure-spec-src="HCTZParameterScan/HCTZParameterScan_pk_renal_scan.spec.js">
+  <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_pk_renal_scan.svg" alt="pk_renal_scan">
+        <figcaption><span class="mono">pk_renal_scan</span></figcaption></figure><figure data-figure="pk_hepatic_scan" data-figure-spec-src="HCTZParameterScan/HCTZParameterScan_pk_hepatic_scan.spec.js">
+  <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_pk_hepatic_scan.svg" alt="pk_hepatic_scan">
+        <figcaption><span class="mono">pk_hepatic_scan</span></figcaption></figure><figure data-figure="pk_cardiac_scan" data-figure-spec-src="HCTZParameterScan/HCTZParameterScan_pk_cardiac_scan.spec.js">
+  <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_pk_cardiac_scan.svg" alt="pk_cardiac_scan">
+        <figcaption><span class="mono">pk_cardiac_scan</span></figcaption></figure><figure data-figure="pk_dose_scan" data-figure-spec-src="HCTZParameterScan/HCTZParameterScan_pk_dose_scan.spec.js">
+  <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_pk_dose_scan.svg" alt="pk_dose_scan">
+        <figcaption><span class="mono">pk_dose_scan</span></figcaption></figure><figure data-figure="pd_renal_scan" data-figure-spec-src="HCTZParameterScan/HCTZParameterScan_pd_renal_scan.spec.js">
+  <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_pd_renal_scan.svg" alt="pd_renal_scan">
+        <figcaption><span class="mono">pd_renal_scan</span></figcaption></figure><figure data-figure="pd_hepatic_scan" data-figure-spec-src="HCTZParameterScan/HCTZParameterScan_pd_hepatic_scan.spec.js">
+  <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_pd_hepatic_scan.svg" alt="pd_hepatic_scan">
+        <figcaption><span class="mono">pd_hepatic_scan</span></figcaption></figure><figure data-figure="pd_cardiac_scan" data-figure-spec-src="HCTZParameterScan/HCTZParameterScan_pd_cardiac_scan.spec.js">
+  <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_pd_cardiac_scan.svg" alt="pd_cardiac_scan">
+        <figcaption><span class="mono">pd_cardiac_scan</span></figcaption></figure><figure data-figure="pd_dose_scan" data-figure-spec-src="HCTZParameterScan/HCTZParameterScan_pd_dose_scan.spec.js">
+  <img loading="lazy" src="HCTZParameterScan/HCTZParameterScan_pd_dose_scan.svg" alt="pd_dose_scan">
+        <figcaption><span class="mono">pd_dose_scan</span></figcaption></figure>    </div>
   </div>
   <p class="empty hidden" data-empty>No experiment matches the search.</p>
 </section>
@@ -704,10 +638,10 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 </main>
 
 <footer>
-<br>created by sbmlsim 0.66.0</footer>
+<br>created by sbmlsim 0.77.0</footer>
 
 <div id="lightbox"></div>
-
+<script src="figures.js" defer></script>
 <script>
 (function () {
   "use strict";

@@ -134,6 +134,22 @@ tr.total td { font-weight: 650; border-top: 2px solid var(--line); }
   z-index: 20; pointer-events: none;
 }
 .hint:hover::after, .hint:focus::after { opacity: 1; visibility: visible; }
+/* a table wider than its card, e.g. the metrics with a column per criterion,
+   scrolls inside the card and not out of it; the tooltips of its header open
+   downwards, into the table, since the card clips what leaves it */
+.card.scroll { overflow-x: auto; }
+/* a shadow at an edge the table continues past, since an overlay scrollbar
+   shows nothing until the table is scrolled: the covers in the colour of the
+   card move with the table and hide a shadow at the edge it ends at */
+.card.scroll {
+  background:
+    linear-gradient(to right, var(--bg-card) 30%, transparent) left / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--bg-card) 30%, transparent) right / 40px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 14%), transparent) left / 14px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 14%), transparent) right / 14px 100% no-repeat scroll,
+    var(--bg-card);
+}
+.card.scroll th .hint::after { bottom: auto; top: calc(100% + 8px); }
 /* a tooltip of the last columns would leave the page */
 td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; transform: none; }
 /* on a phone a wide table scrolls inside its card and not the page; the
@@ -253,9 +269,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">
 <a href="Koytchev2004_Fig_2.svg">svg</a><a href="Koytchev2004_Fig_2.json">spec</a>      </span>
     </header>
-    <figure data-figure="Fig_2">
-  <img loading="lazy" src="Koytchev2004_Fig_2.svg" alt="Fig_2" width="504" height="360">  <script type="application/json" data-figure-spec="Fig_2">{"contract":"figure/1","width":504.0,"height":360.0,"title":"Koytchev2004 Fig 2","fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"time","unit":"h","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"HCTZ","unit":"\u03bcM","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Sim","legend":"Sim","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0330693,0.0513109,0.0850175,0.122556,0.155402,0.225787,0.300864,0.432525,0.736662,0.899341,1.07974,1.26015,1.35566,1.45116,1.55728,1.65823,1.7539,1.86551,1.91334,1.97712,2.0409,2.07279,2.10468,2.13657,2.16846,2.24818,2.32791,2.41563,2.58312,2.77453,3.109499762240161,3.90038,4.2966,4.72884,5.16108,5.61176,6.04747,6.26533,6.53765,6.80996,7.08228,7.40907,7.73585,8.06263,8.44388,8.82512,9.26183,9.67155,10.0813,10.491,10.9827,11.3924,11.8842,12.3761,12.6221,12.991,13.483,14.0979,14.7128,15.0818,15.4507,15.8197,16.1886,16.9265,17.2955,17.7874,18.6495,19.5749,20.6854,21.7958,23.0914,24.572,26.2376,28.4585,30.8645,33.6407,36.1393,38.6379,40.8589,43.0798,45.3008,47.5218,50.0204,52.2414,54.74,57.381,59.8869,62.8104,65.7339,69.07502230024889,72.4162,80.0],"y":[0.0,1.46935e-05,8.84954e-05,0.000533027,0.00170063,0.00342095,0.00944429,0.0191467,0.0422021,0.105194,0.135982,0.164671,0.187218,0.196777,0.204808,0.212067,0.21748,0.221385,0.224577,0.225533,0.226454,0.226995,0.227132,0.227184986642946,0.227156,0.227049,0.226459,0.225447,0.223898,0.219865,0.213901,0.201225,0.167951,0.152243,0.136735,0.123037,0.110563,0.100051,0.095298,0.089776,0.0846782,0.0799641,0.074763,0.0700084,0.0656538,0.061026,0.056834,0.0525084,0.0488616,0.0455699,0.0425961,0.0394015,0.0370175,0.0344517,0.032172,0.0311288,0.029674,0.0279209,0.0259941,0.0243209,0.023423,0.0225957,0.0218326,0.0211278,0.019872,0.0193116,0.0186252,0.0175661,0.0165955,0.0156057,0.0147585,0.0138998,0.0130366,0.0121642,0.0111006,0.0100267,0.00885929,0.00787072,0.00694708,0.00618675,0.0054879,0.00485272,0.00428139,0.00371281,0.0032698,0.00283613,0.00244483,0.00212967,0.00182129,0.00156661,0.00132915,0.00113733,0.000822396]},{"id":"e1","kind":"curve","label":"12.5 mg + LIS20 A (n=24)","legend":"12.5 mg + LIS20 A (n=24)","axis":"y","style":{"color":"#ff7f0e","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ff7f0e","edge":"#000000","edge_width":1.0}},"x":[0.5,1.0,1.5,2.0,2.5,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0,36.0,48.0],"y":[0.0451772,0.155219,0.214296,0.21430353710195438,0.195772,0.177821,0.141921,0.111812,0.0909701,0.0660809,0.0492999,0.0383097,0.0146514,0.00663019,0.0032435172340058624]},{"id":"e2","kind":"curve","label":"12.5 mg + LIS20 B (n=24)","legend":"12.5 mg + LIS20 B (n=24)","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#1f77b4","edge":"#000000","edge_width":1.0}},"x":[0.5,1.0,1.5,2.0,2.5,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0,36.0,48.0],"y":[0.0515492,0.18881,0.2253,0.2264631315370565,0.214304,0.191141,0.152925,0.118182,0.0932867,0.0718725,0.0527748,0.0388882,0.016968,0.00778849,0.003822016377918711]}]}]}</script></figure>
-  </div>
+<figure data-figure="Fig_2" data-figure-spec-src="Koytchev2004_Fig_2.spec.js">
+  <img loading="lazy" src="Koytchev2004_Fig_2.svg" alt="Fig_2" width="504" height="360">
+<figcaption>HCTZ [μM] over time [h]. Lines are the simulations of the model and markers the measured data.</figcaption></figure>  </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
 

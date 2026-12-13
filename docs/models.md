@@ -5,7 +5,7 @@ The models are distributed in [SBML](http://sbml.org) format.
 ## hctz_body
 
 * Model: [`hctz_body.xml`](https://raw.githubusercontent.com/matthiaskoenig/hctz-model/main/models/hctz_body.xml)
-* Report: [SBML4humans](https://sbml4humans.de/report?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmatthiaskoenig%2Fhctz-model%2Fmain%2Fmodels%2Fhctz_body.xml)
+* Report: [SBML4humans](https://sbml4humans.de/#/report?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmatthiaskoenig%2Fhctz-model%2Fmain%2Fmodels%2Fhctz_body.xml)
 
 ![hctz_body_body](images/hctz_body_body.svg){ style="width: 100%" }
 
@@ -15,12 +15,12 @@ The models are distributed in [SBML](http://sbml.org) format.
 
 * Model: [`hctz_body_flat.xml`](https://raw.githubusercontent.com/matthiaskoenig/hctz-model/main/models/hctz_body_flat.xml)
 * Equations: [`hctz_body_flat.md`](https://github.com/matthiaskoenig/hctz-model/blob/main/models/hctz_body_flat.md)
-* Report: [SBML4humans](https://sbml4humans.de/report?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmatthiaskoenig%2Fhctz-model%2Fmain%2Fmodels%2Fhctz_body_flat.xml)
+* Report: [SBML4humans](https://sbml4humans.de/#/report?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmatthiaskoenig%2Fhctz-model%2Fmain%2Fmodels%2Fhctz_body_flat.xml)
 
 ## hctz_fluid
 
 * Model: [`hctz_fluid.xml`](https://raw.githubusercontent.com/matthiaskoenig/hctz-model/main/models/hctz_fluid.xml)
-* Report: [SBML4humans](https://sbml4humans.de/report?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmatthiaskoenig%2Fhctz-model%2Fmain%2Fmodels%2Fhctz_fluid.xml)
+* Report: [SBML4humans](https://sbml4humans.de/#/report?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmatthiaskoenig%2Fhctz-model%2Fmain%2Fmodels%2Fhctz_fluid.xml)
 
 ## COMBINE archive
 

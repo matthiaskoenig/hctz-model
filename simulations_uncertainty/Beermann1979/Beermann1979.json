@@ -1,13 +1,13 @@
 {
   "experiment_id": "Beermann1979",
   "engine": "core",
-  "base_path": "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz",
+  "base_path": "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz",
   "data_path": [
-    "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/data/hydrochlorothiazide",
-    "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/data/lisinopril",
-    "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/data/enalapril",
-    "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/data/aliskiren",
-    "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/data/canagliflozin"
+    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/hydrochlorothiazide",
+    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/lisinopril",
+    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/enalapril",
+    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/aliskiren",
+    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/canagliflozin"
   ],
   "models": {
     "model": {
@@ -16,8 +16,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
-        "path": "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
+        "source": "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
+        "path": "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -12461,6 +12461,7 @@
       "width": null,
       "height": null,
       "settings": {},
+      "caption": "HCTZ [\u03bcM] over time [h]. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data.",
       "subplots": [
         {
           "sid": null,
@@ -12584,7 +12585,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig1__plot0_band1",
@@ -12602,7 +12604,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               }
             ],
             "rules": [],
@@ -12626,6 +12629,7 @@
       "settings": {
         "legend_scope": "row"
       },
+      "caption": "HCTZ urine\n [\u03bcmol] over time [h]. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.",
       "subplots": [
         {
           "sid": null,
@@ -12919,7 +12923,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Tab3__plot0_band1",
@@ -12937,7 +12942,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               },
               {
                 "sid": "Tab3__plot0_band2",
@@ -12955,7 +12961,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 5
+                "order": 5,
+                "noise": null
               },
               {
                 "sid": "Tab3__plot0_band3",
@@ -12973,7 +12980,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 7
+                "order": 7,
+                "noise": null
               },
               {
                 "sid": "Tab3__plot0_band4",
@@ -12991,7 +12999,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 9
+                "order": 9,
+                "noise": null
               },
               {
                 "sid": "Tab3__plot0_band5",
@@ -13009,7 +13018,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 11
+                "order": 11,
+                "noise": null
               }
             ],
             "rules": [],

@@ -1,13 +1,13 @@
 {
   "experiment_id": "DoseDependencyExperiment",
   "engine": "core",
-  "base_path": "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz",
+  "base_path": "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz",
   "data_path": [
-    "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/data/hydrochlorothiazide",
-    "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/data/lisinopril",
-    "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/data/enalapril",
-    "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/data/aliskiren",
-    "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/data/canagliflozin"
+    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/hydrochlorothiazide",
+    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/lisinopril",
+    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/enalapril",
+    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/aliskiren",
+    "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/data/canagliflozin"
   ],
   "models": {
     "model": {
@@ -16,8 +16,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
-        "path": "/home/mkoenig/git/hctz-model-rel0153-release-0.15.3/repository/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
+        "source": "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
+        "path": "/datam2/worktrees/hctz-model-core-0.87/src/pkdb_models/models/hctz/models/output/models/hctz_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -32644,6 +32644,7 @@
       "settings": {
         "legend_scope": "row"
       },
+      "caption": "HCTZ [\u03bcM], Extracellular fluid [l], Sodium ECF [mM], Chloride ECF [mM], HCTZ urine\n [\u03bcmol] and 9 other quantities over time [h] and HCTZ [\u03bcM] in 16 panels. Lines are the simulations of the model and bands the 5% to 95% quantiles of the simulations across the uncertainty.",
       "subplots": [
         {
           "sid": null,
@@ -32698,7 +32699,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot0_band1",
@@ -32716,7 +32718,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot0_band2",
@@ -32734,7 +32737,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot0_band3",
@@ -32752,7 +32756,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot0_band4",
@@ -32770,7 +32775,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -32834,7 +32840,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot1_band1",
@@ -32852,7 +32859,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot1_band2",
@@ -32870,7 +32878,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot1_band3",
@@ -32888,7 +32897,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot1_band4",
@@ -32906,7 +32916,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -32970,7 +32981,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot2_band1",
@@ -32988,7 +33000,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot2_band2",
@@ -33006,7 +33019,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot2_band3",
@@ -33024,7 +33038,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot2_band4",
@@ -33042,7 +33057,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -33106,7 +33122,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot3_band1",
@@ -33124,7 +33141,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot3_band2",
@@ -33142,7 +33160,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot3_band3",
@@ -33160,7 +33179,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot3_band4",
@@ -33178,7 +33198,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -33242,7 +33263,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot4_band1",
@@ -33260,7 +33282,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot4_band2",
@@ -33278,7 +33301,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot4_band3",
@@ -33296,7 +33320,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot4_band4",
@@ -33314,7 +33339,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -33378,7 +33404,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot5_band1",
@@ -33396,7 +33423,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot5_band2",
@@ -33414,7 +33442,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot5_band3",
@@ -33432,7 +33461,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot5_band4",
@@ -33450,7 +33480,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -33514,7 +33545,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot6_band1",
@@ -33532,7 +33564,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot6_band2",
@@ -33550,7 +33583,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot6_band3",
@@ -33568,7 +33602,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot6_band4",
@@ -33586,7 +33621,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -33650,7 +33686,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot7_band1",
@@ -33668,7 +33705,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot7_band2",
@@ -33686,7 +33724,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot7_band3",
@@ -33704,7 +33743,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot7_band4",
@@ -33722,7 +33762,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -33786,7 +33827,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot8_band1",
@@ -33804,7 +33846,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot8_band2",
@@ -33822,7 +33865,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot8_band3",
@@ -33840,7 +33884,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot8_band4",
@@ -33858,7 +33903,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -33922,7 +33968,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot9_band1",
@@ -33940,7 +33987,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot9_band2",
@@ -33958,7 +34006,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot9_band3",
@@ -33976,7 +34025,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot9_band4",
@@ -33994,7 +34044,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -34058,7 +34109,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot10_band1",
@@ -34076,7 +34128,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot10_band2",
@@ -34094,7 +34147,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot10_band3",
@@ -34112,7 +34166,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot10_band4",
@@ -34130,7 +34185,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -34194,7 +34250,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot11_band1",
@@ -34212,7 +34269,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot11_band2",
@@ -34230,7 +34288,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot11_band3",
@@ -34248,7 +34307,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot11_band4",
@@ -34266,7 +34326,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -34330,7 +34391,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot12_band1",
@@ -34348,7 +34410,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot12_band2",
@@ -34366,7 +34429,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot12_band3",
@@ -34384,7 +34448,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot12_band4",
@@ -34402,7 +34467,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -34466,7 +34532,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot13_band1",
@@ -34484,7 +34551,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot13_band2",
@@ -34502,7 +34570,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot13_band3",
@@ -34520,7 +34589,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_iv__plot13_band4",
@@ -34538,7 +34608,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -69000,6 +69071,7 @@
       "settings": {
         "legend_scope": "row"
       },
+      "caption": "HCTZ [\u03bcM], Extracellular fluid [l], Sodium ECF [mM], Chloride ECF [mM], HCTZ urine\n [\u03bcmol] and 9 other quantities over time [h] and HCTZ [\u03bcM] in 16 panels. Lines are the simulations of the model and bands the 5% to 95% quantiles of the simulations across the uncertainty.",
       "subplots": [
         {
           "sid": null,
@@ -69054,7 +69126,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot0_band1",
@@ -69072,7 +69145,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot0_band2",
@@ -69090,7 +69164,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot0_band3",
@@ -69108,7 +69183,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot0_band4",
@@ -69126,7 +69202,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -69190,7 +69267,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot1_band1",
@@ -69208,7 +69286,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot1_band2",
@@ -69226,7 +69305,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot1_band3",
@@ -69244,7 +69324,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot1_band4",
@@ -69262,7 +69343,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -69326,7 +69408,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot2_band1",
@@ -69344,7 +69427,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot2_band2",
@@ -69362,7 +69446,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot2_band3",
@@ -69380,7 +69465,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot2_band4",
@@ -69398,7 +69484,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -69462,7 +69549,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot3_band1",
@@ -69480,7 +69568,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot3_band2",
@@ -69498,7 +69587,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot3_band3",
@@ -69516,7 +69606,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot3_band4",
@@ -69534,7 +69625,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -69598,7 +69690,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot4_band1",
@@ -69616,7 +69709,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot4_band2",
@@ -69634,7 +69728,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot4_band3",
@@ -69652,7 +69747,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot4_band4",
@@ -69670,7 +69766,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -69734,7 +69831,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot5_band1",
@@ -69752,7 +69850,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot5_band2",
@@ -69770,7 +69869,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot5_band3",
@@ -69788,7 +69888,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot5_band4",
@@ -69806,7 +69907,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -69870,7 +69972,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot6_band1",
@@ -69888,7 +69991,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot6_band2",
@@ -69906,7 +70010,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot6_band3",
@@ -69924,7 +70029,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot6_band4",
@@ -69942,7 +70048,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -70006,7 +70113,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot7_band1",
@@ -70024,7 +70132,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot7_band2",
@@ -70042,7 +70151,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot7_band3",
@@ -70060,7 +70170,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot7_band4",
@@ -70078,7 +70189,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -70142,7 +70254,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot8_band1",
@@ -70160,7 +70273,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot8_band2",
@@ -70178,7 +70292,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot8_band3",
@@ -70196,7 +70311,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot8_band4",
@@ -70214,7 +70330,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -70278,7 +70395,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot9_band1",
@@ -70296,7 +70414,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot9_band2",
@@ -70314,7 +70433,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot9_band3",
@@ -70332,7 +70452,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot9_band4",
@@ -70350,7 +70471,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -70414,7 +70536,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot10_band1",
@@ -70432,7 +70555,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot10_band2",
@@ -70450,7 +70574,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot10_band3",
@@ -70468,7 +70593,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot10_band4",
@@ -70486,7 +70612,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -70550,7 +70677,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot11_band1",
@@ -70568,7 +70696,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot11_band2",
@@ -70586,7 +70715,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot11_band3",
@@ -70604,7 +70734,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot11_band4",
@@ -70622,7 +70753,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -70686,7 +70818,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot12_band1",
@@ -70704,7 +70837,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot12_band2",
@@ -70722,7 +70856,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot12_band3",
@@ -70740,7 +70875,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot12_band4",
@@ -70758,7 +70894,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -70822,7 +70959,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot13_band1",
@@ -70840,7 +70978,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot13_band2",
@@ -70858,7 +70997,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot13_band3",
@@ -70876,7 +71016,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_single_po__plot13_band4",
@@ -70894,7 +71035,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -105356,6 +105498,7 @@
       "settings": {
         "legend_scope": "row"
       },
+      "caption": "HCTZ [\u03bcM], Extracellular fluid [l], Sodium ECF [mM], Chloride ECF [mM], HCTZ urine\n [\u03bcmol] and 9 other quantities over time [h] and HCTZ [\u03bcM] in 16 panels. Lines are the simulations of the model and bands the 5% to 95% quantiles of the simulations across the uncertainty.",
       "subplots": [
         {
           "sid": null,
@@ -105410,7 +105553,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot0_band1",
@@ -105428,7 +105572,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot0_band2",
@@ -105446,7 +105591,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot0_band3",
@@ -105464,7 +105610,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot0_band4",
@@ -105482,7 +105629,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -105546,7 +105694,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot1_band1",
@@ -105564,7 +105713,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot1_band2",
@@ -105582,7 +105732,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot1_band3",
@@ -105600,7 +105751,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot1_band4",
@@ -105618,7 +105770,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -105682,7 +105835,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot2_band1",
@@ -105700,7 +105854,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot2_band2",
@@ -105718,7 +105873,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot2_band3",
@@ -105736,7 +105892,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot2_band4",
@@ -105754,7 +105911,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -105818,7 +105976,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot3_band1",
@@ -105836,7 +105995,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot3_band2",
@@ -105854,7 +106014,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot3_band3",
@@ -105872,7 +106033,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot3_band4",
@@ -105890,7 +106052,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -105954,7 +106117,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot4_band1",
@@ -105972,7 +106136,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot4_band2",
@@ -105990,7 +106155,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot4_band3",
@@ -106008,7 +106174,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot4_band4",
@@ -106026,7 +106193,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -106090,7 +106258,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot5_band1",
@@ -106108,7 +106277,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot5_band2",
@@ -106126,7 +106296,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot5_band3",
@@ -106144,7 +106315,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot5_band4",
@@ -106162,7 +106334,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -106226,7 +106399,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot6_band1",
@@ -106244,7 +106418,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot6_band2",
@@ -106262,7 +106437,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot6_band3",
@@ -106280,7 +106456,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot6_band4",
@@ -106298,7 +106475,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -106362,7 +106540,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot7_band1",
@@ -106380,7 +106559,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot7_band2",
@@ -106398,7 +106578,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot7_band3",
@@ -106416,7 +106597,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot7_band4",
@@ -106434,7 +106616,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -106498,7 +106681,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot8_band1",
@@ -106516,7 +106700,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot8_band2",
@@ -106534,7 +106719,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot8_band3",
@@ -106552,7 +106738,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot8_band4",
@@ -106570,7 +106757,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -106634,7 +106822,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot9_band1",
@@ -106652,7 +106841,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot9_band2",
@@ -106670,7 +106860,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot9_band3",
@@ -106688,7 +106879,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot9_band4",
@@ -106706,7 +106898,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -106770,7 +106963,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot10_band1",
@@ -106788,7 +106982,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot10_band2",
@@ -106806,7 +107001,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot10_band3",
@@ -106824,7 +107020,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot10_band4",
@@ -106842,7 +107039,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -106906,7 +107104,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot11_band1",
@@ -106924,7 +107123,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot11_band2",
@@ -106942,7 +107142,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot11_band3",
@@ -106960,7 +107161,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot11_band4",
@@ -106978,7 +107180,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -107042,7 +107245,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot12_band1",
@@ -107060,7 +107264,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot12_band2",
@@ -107078,7 +107283,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot12_band3",
@@ -107096,7 +107302,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot12_band4",
@@ -107114,7 +107321,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
@@ -107178,7 +107386,8 @@
                 "fill": "0.75",
                 "alpha": 0.4,
                 "yaxis_position": null,
-                "order": -1
+                "order": -1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot13_band1",
@@ -107196,7 +107405,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot13_band2",
@@ -107214,7 +107424,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot13_band3",
@@ -107232,7 +107443,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Fig_hctz_multi_po__plot13_band4",
@@ -107250,7 +107462,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],

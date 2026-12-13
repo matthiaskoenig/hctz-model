@@ -10,6 +10,10 @@ copyright = "Copyright &copy; 2024-2026 Amanda Schwaiger and Matthias König"
 # the site (`simulations/`, `fit/`) do not replace the pages of the same name
 use_directory_urls = false
 
+# the style of the figures of the pages, which the script of the figures draws
+# as interactive SVGs
+extra_css = ["stylesheets/figures.css"]
+
 repo_url = "https://github.com/matthiaskoenig/hctz-model"
 repo_name = "matthiaskoenig/hctz-model"
 

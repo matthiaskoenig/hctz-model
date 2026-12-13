@@ -343,6 +343,7 @@ FitSettings:
 	data_at_change: before
 	objective: least_squares
 	count_weighting: smallest
+	error_model: None
 Engine: core
 Mappings: 160 (96 training, 64 validation)
 Data
