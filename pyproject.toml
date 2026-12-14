@@ -29,7 +29,7 @@ classifiers = [
 dependencies = [
     "pymetadata>=0.10.0",
     "sbmlutils>=0.23.0",
-    "sbmlsim-core>=0.88.0",
+    "sbmlsim-core>=0.91.0",
     "sbmlsim>=0.79.2",
     "pkpdutils>=2.0.2",
     "pkpdsim>=0.67.0",
@@ -152,7 +152,7 @@ constraint-dependencies = [
     "ruff==0.17.6",
     "sbmlmath==0.6.0",
     "sbmlsim==0.79.2",
-    "sbmlsim-core==0.88.0",
+    "sbmlsim-core==0.91.0",
     "sbmlutils==0.23.0",
     "scikit-learn==1.9.1",
     "scipy==1.18.1",
